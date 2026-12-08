@@ -1,7 +1,7 @@
 ---
 category: Transportation
-definition: Programs and activities protecting users of public transit systems across
-  all transportation modes.
+definition: Programs and activities intended to improve the safety of public transit
+  systems across all transportation modes.
 focus_area: Multi–modal Transportation
 largest_program:
   expenditure_amount: 148500000.0

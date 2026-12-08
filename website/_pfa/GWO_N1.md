@@ -1,7 +1,7 @@
 ---
 category: Income Security and Social Services
-definition: Programs and activities providing burial benefits, including burial assistance
-  and memorial services, to eligible veterans and their families.
+definition: Programs and activities intended to provide burial benefits, including
+  burial assistance and memorial services, to eligible veterans and their families.
 focus_area: Burial Benefits
 largest_program:
   expenditure_amount: 837329797.0

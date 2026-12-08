@@ -1,7 +1,7 @@
 ---
 category: Education
-definition: Programs and activities focusing on student achievement across primary
-  and secondary education, or increasing high school graduation rates.
+definition: Programs and activities intended to support primary and secondary education,
+  increase high school graduation rates, or support K-12 enrollment or attendance.
 focus_area: K–12 Education
 largest_program:
   expenditure_amount: 18278309710.3
@@ -15,7 +15,7 @@ smallest_program:
   permalink: /program/84.368
 title: K-12 Programs
 total_agencies: 5
-total_expenditure: 27741012299.03
+total_expenditure: 24833210090.74
 where_used:
 - agency: Department of Agriculture
   expenditure_amount: 0.0
@@ -99,11 +99,6 @@ where_used:
   permalink: /program/15.149
   program_type: assistance_listing
 - agency: Department of Education
-  expenditure_amount: 367303816.29
-  name: Gaining Early Awareness and Readiness for Undergraduate Programs
-  permalink: /program/84.334
-  program_type: assistance_listing
-- agency: Department of Education
   expenditure_amount: 366968031.11
   name: Grants for State Assessments and Related Activities
   permalink: /program/84.369
@@ -165,35 +160,15 @@ where_used:
   name: Migrant Education State Grant Program
   permalink: /program/84.011
   program_type: assistance_listing
-- agency: Department of Defense
-  expenditure_amount: 164319069.88
-  name: National Guard ChalleNGe Program
-  permalink: /program/12.404
-  program_type: assistance_listing
-- agency: Department of the Interior
-  expenditure_amount: 0.0
-  name: Native Language Immersion Grant
-  permalink: /program/15.161
-  program_type: assistance_listing
 - agency: Department of State
   expenditure_amount: 0.0
   name: Overseas Schools Program
   permalink: /program/19.023
   program_type: assistance_listing
 - agency: Department of Education
-  expenditure_amount: 0.0
-  name: Ready-To-Learn Television
-  permalink: /program/84.295
-  program_type: assistance_listing
-- agency: Department of Education
   expenditure_amount: 48412100.62
   name: Research in Special Education
   permalink: /program/84.324
-  program_type: assistance_listing
-- agency: Department of Education
-  expenditure_amount: 209783034.17
-  name: Rural Education
-  permalink: /program/84.358
   program_type: assistance_listing
 - agency: Department of Education
   expenditure_amount: 47645706.89
@@ -210,12 +185,6 @@ where_used:
   expenditure_amount: 1363112132.46
   name: Student Support and Academic Enrichment Program
   permalink: /program/84.424
-  program_type: assistance_listing
-- agency: Department of Education
-  expenditure_amount: 2166396287.95
-  name: Supporting Effective Instruction State Grants (formerly Improving Teacher
-    Quality State Grants)
-  permalink: /program/84.367
   program_type: assistance_listing
 - agency: Department of Education
   expenditure_amount: 18278309710.3

@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting maternal health and well-being, or
-  infants and children in early-stage development.
+definition: Programs and activities intended to support maternal health and well-being,
+  or infants and children in early-stage development.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 570438350.9

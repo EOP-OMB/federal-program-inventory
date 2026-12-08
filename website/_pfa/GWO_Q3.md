@@ -1,6 +1,6 @@
 ---
 category: Natural Resources
-definition: Programs and activities supporting the ecological health, management,
+definition: Programs and activities intended to support the ecological health, management,
   protection, biodiversity, or restoration of forests and other lands.
 focus_area: Conservation and Land Management
 largest_program:

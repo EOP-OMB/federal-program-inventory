@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting patient experience or care within healthcare
-  systems.
+definition: Programs and activities intended to support patient experience or care
+  within healthcare systems.
 focus_area: Healthcare Quality and Delivery
 largest_program:
   expenditure_amount: 377514643.02
@@ -14,7 +14,7 @@ smallest_program:
   expenditure_amount: -1749565.85
   name: Public Health Training Centers Program
   permalink: /program/93.516
-title: Quality of Care Provided by Healthcare Systems
+title: Health System Care
 total_agencies: 3
 total_expenditure: 1711213029.5
 where_used:

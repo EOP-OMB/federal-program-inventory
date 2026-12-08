@@ -1,7 +1,7 @@
 ---
 category: Arts and Humanities
-definition: Programs and activities supporting the identification, preservation, or
-  awareness of historic sites, monuments, artifacts, or heritage assets.
+definition: Programs and activities intended to support the identification, preservation,
+  or awareness of historic sites, monuments, artifacts, or heritage assets.
 focus_area: Preservation
 largest_program:
   expenditure_amount: 770000000.0

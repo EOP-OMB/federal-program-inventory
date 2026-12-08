@@ -1,6 +1,9 @@
 ---
 category: Education
-definition: Programs and activities providing financing opportunities for higher education.
+definition: Programs and activities intended to provide financing opportunities for
+  higher education. Programs and activities intended to support the completion of
+  a college degree, certificate, or credentialing program. Programs and activities
+  intended to support student entry into post-secondary programs or schooling.
 focus_area: Post–Secondary Education
 largest_program:
   expenditure_amount: 39959352172.65
@@ -14,7 +17,7 @@ smallest_program:
   permalink: /program/84.021
 title: Post-Secondary Programs
 total_agencies: 11
-total_expenditure: 78756847004.57
+total_expenditure: 77704557109.15
 where_used:
 - agency: Department of the Interior
   expenditure_amount: 128905157.0
@@ -41,20 +44,15 @@ where_used:
   name: Centers for International Business Education
   permalink: /program/84.220
   program_type: assistance_listing
-- agency: Department of Health and Human Services
-  expenditure_amount: 41186367.06
-  name: Chafee Education and Training Vouchers Program (ETV)
-  permalink: /program/93.599
-  program_type: assistance_listing
 - agency: Department of Education
   expenditure_amount: 69826642.97
   name: Child Care Access Means Parents in School
   permalink: /program/84.335
   program_type: assistance_listing
-- agency: Department of Agriculture
-  expenditure_amount: 0.0
-  name: Conservation Outreach, Education and Technical Assistance
-  permalink: /program/10.938
+- agency: Department of Defense
+  expenditure_amount: 44412.5
+  name: DOD, NDEP, DOTC-STEM Education Outreach Implementation
+  permalink: /program/12.560
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: -16275.61
@@ -109,14 +107,14 @@ where_used:
   permalink: /program/84.116
   program_type: assistance_listing
 - agency: Department of Education
+  expenditure_amount: 367303816.29
+  name: Gaining Early Awareness and Readiness for Undergraduate Programs
+  permalink: /program/84.334
+  program_type: assistance_listing
+- agency: Department of Education
   expenditure_amount: 21493069.66
   name: Graduate Assistance in Areas of National Need
   permalink: /program/84.200
-  program_type: assistance_listing
-- agency: Department of Education
-  expenditure_amount: 1368094656.17
-  name: Higher Education Institutional Aid
-  permalink: /program/84.031
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: 2952686.88
@@ -193,12 +191,6 @@ where_used:
   permalink: /program/84.408
   program_type: assistance_listing
 - agency: Department of Agriculture
-  expenditure_amount: -122566.88
-  name: Resident Instruction, Agriculture, and Food Science Facilities and Equipment
-    Grants
-  permalink: /program/10.308
-  program_type: assistance_listing
-- agency: Department of Agriculture
   expenditure_amount: 11519199.19
   name: Scholarships for Students at 1890 Institutions
   permalink: /program/10.524
@@ -270,16 +262,6 @@ where_used:
   expenditure_amount: 1345716.9
   name: U.S. Nuclear Regulatory Commission Scholarship and Fellowship Program
   permalink: /program/77.008
-  program_type: assistance_listing
-- agency: Department of Education
-  expenditure_amount: -30440.43
-  name: Undergraduate International Studies and Foreign Language Programs
-  permalink: /program/84.016
-  program_type: assistance_listing
-- agency: Department of Agriculture
-  expenditure_amount: 10510108.29
-  name: Veterinary Medicine Loan Repayment Program
-  permalink: /program/10.313
   program_type: assistance_listing
 - agency: Department of State
   expenditure_amount: 0.0

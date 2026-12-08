@@ -1,6 +1,6 @@
 ---
 category: Housing
-definition: Programs and activities supporting opportunities for homeownership.
+definition: Programs and activities intended to support opportunities for homeownership.
 focus_area: Housing and Homelessness
 largest_program:
   expenditure_amount: 1368994572.0

@@ -456,11 +456,14 @@ ALL_PFA_ROWS = [
         'definition': 'Increase educational attainment across the population',
         'focus_area': 'Higher Education',
         'category': 'Education',
+        'subcategory': 'Higher Education',
     },
     {
         'id': 'GWO.9#9',
         'title': 'Unassigned PFA',
         'definition': 'A program focus area with no program mapping',
+        'category': None,
+        'subcategory': None,
     },
 ]
 ASSIGNED_PFA_ID_ROWS = [{'pfa_id': ALL_PFA_ROWS[0]['id']}]
@@ -1100,6 +1103,8 @@ def _shared_data_fetchall(sql, params=None):
 
 
 def _taxonomy_page_fetchall(sql, params=None):
+    if 'JOIN program_to_pfa' in sql:
+        return [ALL_PFA_ROWS[0]]
     if 'FROM program_to_pfa' in sql:
         return ASSIGNED_PFA_ID_ROWS
     if 'FROM pfa' in sql:
@@ -1260,7 +1265,7 @@ class TestGenerateTaxonomyPage:
 
     def test_generate_taxonomy_page(self):
         """
-        Test writing the taxonomy page with permalinks only for assigned PFAs.
+        Test writing the taxonomy page with only PFAs that have a program assignment.
         """
         with tempfile.TemporaryDirectory() as output_dir:
             output_path = os.path.join(output_dir, 'taxonomy.md')
@@ -1272,7 +1277,6 @@ class TestGenerateTaxonomyPage:
 
             page = _load_program_markdown(output_path)
             assigned_pfa = ALL_PFA_ROWS[0]
-            unassigned_pfa = ALL_PFA_ROWS[1]
             assert page == {
                 'layout': 'taxonomy',
                 'title': 'FPI Taxonomy',
@@ -1281,12 +1285,9 @@ class TestGenerateTaxonomyPage:
                 'pfa_options': [
                     {
                         'title': assigned_pfa['title'],
-                        'definition': assigned_pfa['definition'],
+                        'category': assigned_pfa['category'],
+                        'subcategory': assigned_pfa['subcategory'],
                         'permalink': '/pfa/GWO_1_2',
-                    },
-                    {
-                        'title': unassigned_pfa['title'],
-                        'definition': unassigned_pfa['definition'],
                     },
                 ],
             }
@@ -1316,6 +1317,7 @@ class TestGenerateAboutMarkdownFiles:
                 'layout': 'about-fpi',
                 'permalink': '/about/fpi',
                 'fiscal_year': fiscal_year,
+                'current_fiscal_year': constants.CURRENT_FISCAL_YEAR,
                 'spending_total': GOVERNMENT_WIDE_SPENDING_TOTAL,
             }
 
@@ -1323,10 +1325,9 @@ class TestGenerateAboutMarkdownFiles:
                 os.path.join(output_dir, 'about-terms.md')
             )
             assert about_terms == {
-                'title': 'FPI Data, Terms & Concepts',
-                'layout': 'about-terms',
+                'layout': 'redirect',
                 'permalink': '/about/terms',
-                'pfa_count': len(ALL_PFA_ROWS),
+                'redirect_to': '/about/fpi#terms',
             }
 
 

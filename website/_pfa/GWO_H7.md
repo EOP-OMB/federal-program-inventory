@@ -1,6 +1,8 @@
 ---
 category: Employment and Labor
-definition: ''
+definition: Programs and activities intended to provide skills training or competencies
+  needed to secure, maintain, or advance professionally. Programs and activities intended
+  to support adult learners in the areas of reading, writing, numeracy, and comprehension.
 focus_area: Workforce Development
 largest_program:
   expenditure_amount: 914282969.58
@@ -13,18 +15,23 @@ smallest_program:
   name: H-1B Job Training Grants
   permalink: /program/17.268
 title: Technical and Skills Training and Development
-total_agencies: 12
-total_expenditure: 3605475636.67
+total_agencies: 13
+total_expenditure: 4463980916.5
 where_used:
 - agency: The Institute of Museum and Library Services
   expenditure_amount: 2499655.0
   name: 21st Century Museum Professional Program
   permalink: /program/45.032
   program_type: assistance_listing
-- agency: Department of State
-  expenditure_amount: 4177735.0
-  name: Academic Exchange Programs - English Language Programs
-  permalink: /program/19.421
+- agency: Department of Education
+  expenditure_amount: 712768965.51
+  name: Adult Education - Basic Grants to States
+  permalink: /program/84.002
+  program_type: assistance_listing
+- agency: Department of Education
+  expenditure_amount: 0.0
+  name: Adult Education National Leadership Activities
+  permalink: /program/84.191
   program_type: assistance_listing
 - agency: Department of Transportation
   expenditure_amount: 0.0
@@ -67,20 +74,10 @@ where_used:
   name: Community Project Funding/Congressionally Directed Spending
   permalink: /program/17.289
   program_type: assistance_listing
-- agency: Department of Agriculture
-  expenditure_amount: 18939020.54
-  name: Crop Protection and Pest Management Competitive Grants Program
-  permalink: /program/10.329
-  program_type: assistance_listing
 - agency: Department of Labor
   expenditure_amount: 27187094.6
   name: Disability Employment Policy Development
   permalink: /program/17.720
-  program_type: assistance_listing
-- agency: Department of the Interior
-  expenditure_amount: 0.0
-  name: Educational Outreach
-  permalink: /program/15.569
   program_type: assistance_listing
 - agency: Department of Labor
   expenditure_amount: 706878796.3
@@ -112,6 +109,11 @@ where_used:
   expenditure_amount: -19926943.01
   name: H-1B Job Training Grants
   permalink: /program/17.268
+  program_type: assistance_listing
+- agency: Department of the Interior
+  expenditure_amount: 4945127.74
+  name: Indian Adult Education
+  permalink: /program/15.026
   program_type: assistance_listing
 - agency: Department of the Interior
   expenditure_amount: 180415845.81
@@ -159,10 +161,20 @@ where_used:
   name: Morris K. Udall Native American Congressional Internship Program
   permalink: /program/85.402
   program_type: assistance_listing
+- agency: Environmental Protection Agency
+  expenditure_amount: 2370750.0
+  name: National Environmental Education Training Program
+  permalink: /program/66.950
+  program_type: assistance_listing
 - agency: Department of Labor
   expenditure_amount: 96128692.08
   name: National Farmworker Jobs Program
   permalink: /program/17.264
+  program_type: assistance_listing
+- agency: Department of Defense
+  expenditure_amount: 164319069.88
+  name: National Guard ChalleNGe Program
+  permalink: /program/12.404
   program_type: assistance_listing
 - agency: Department of Labor
   expenditure_amount: 55987888.6
@@ -209,20 +221,10 @@ where_used:
   name: Senior Community Service Employment Program
   permalink: /program/17.235
   program_type: assistance_listing
-- agency: Department of Agriculture
-  expenditure_amount: 2781877.76
-  name: Sun Grant Program
-  permalink: /program/10.320
-  program_type: assistance_listing
 - agency: Department of Transportation
   expenditure_amount: 7392878.75
   name: Technical Assistance and Workforce Development
   permalink: /program/20.531
-  program_type: assistance_listing
-- agency: Department of Agriculture
-  expenditure_amount: 0.0
-  name: Technical Assistance to Cooperatives
-  permalink: /program/10.350
   program_type: assistance_listing
 - agency: Department of State
   expenditure_amount: 5363480.0

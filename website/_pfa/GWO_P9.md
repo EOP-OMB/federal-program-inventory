@@ -1,7 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities combatting criminal networks or syndicates that
-  operate across international borders.
+definition: Programs and activities intended to combat criminal networks or syndicates
+  that operate across international borders.
 focus_area: Border Security
 largest_program:
   expenditure_amount: 170186419.63

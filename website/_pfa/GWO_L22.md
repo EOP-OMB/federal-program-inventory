@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting the health and well-being of veterans
-  and their families.
+definition: Programs and activities intended to support the health and well-being
+  of veterans and their families.
 focus_area: Veteran Health
 largest_program:
   expenditure_amount: 2016329458.37

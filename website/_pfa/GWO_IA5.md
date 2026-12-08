@@ -1,7 +1,7 @@
 ---
 category: International Affairs
-definition: Programs and activities encompassing economic opportunities that advance
-  conditions for growth abroad in partner nations.
+definition: Programs and activities encompassing economic opportunities that are intended
+  to advance conditions for growth abroad in partner nations.
 focus_area: International Relations and Foreign Affairs
 largest_program:
   expenditure_amount: 8156835691.0

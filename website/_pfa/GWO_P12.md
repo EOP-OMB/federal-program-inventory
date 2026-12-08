@@ -1,7 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities protecting American interests against digital
-  or cyber threats on our networks, infrastructure, or workforce capabilities.
+definition: Programs and activities intended to protect American interests against
+  digital or cyber threats on our networks, infrastructure, or workforce capabilities.
 focus_area: Cybersecurity
 largest_program:
   expenditure_amount: 2714598797.66

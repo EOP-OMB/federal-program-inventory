@@ -1,8 +1,8 @@
 ---
 category: Arts and Humanities
-definition: Programs and activities providing opportunities to participate in the
-  field of humanities education programming – learning about histories, traditions,
-  cultures, or languages.
+definition: Programs and activities intended to provide opportunities in the field
+  of humanities education programming – learning about histories, traditions, cultures,
+  or languages.
 focus_area: Promotion and Appreciation
 largest_program:
   expenditure_amount: 136392037.36
@@ -11,13 +11,18 @@ largest_program:
 permalink: /pfa/GWO_E3
 pfa_id: GWO.E3
 smallest_program:
-  expenditure_amount: 0.0
-  name: American Latino Museum Internship and Fellowship Initiative
-  permalink: /program/45.031
+  expenditure_amount: -30440.43
+  name: Undergraduate International Studies and Foreign Language Programs
+  permalink: /program/84.016
 title: Humanities Education and Programming
-total_agencies: 6
-total_expenditure: 208384725.82
+total_agencies: 7
+total_expenditure: 212532020.39
 where_used:
+- agency: Department of State
+  expenditure_amount: 4177735.0
+  name: Academic Exchange Programs - English Language Programs
+  permalink: /program/19.421
+  program_type: assistance_listing
 - agency: Department of Education
   expenditure_amount: 42843589.3
   name: Alaska Native Educational Programs
@@ -70,6 +75,11 @@ where_used:
   name: Native Hawaiian and Alaska Native Culture and Arts Development
   permalink: /program/15.071
   program_type: assistance_listing
+- agency: Department of the Interior
+  expenditure_amount: 0.0
+  name: Native Language Immersion Grant
+  permalink: /program/15.161
+  program_type: assistance_listing
 - agency: Department of Health and Human Services
   expenditure_amount: 0.0
   name: Promote the Survival and Continuing Vitality of Native American Languages
@@ -80,5 +90,10 @@ where_used:
   name: Promotion of the Humanities Teaching and Learning Resources and Curriculum
     Development
   permalink: /program/45.162
+  program_type: assistance_listing
+- agency: Department of Education
+  expenditure_amount: -30440.43
+  name: Undergraduate International Studies and Foreign Language Programs
+  permalink: /program/84.016
   program_type: assistance_listing
 ---

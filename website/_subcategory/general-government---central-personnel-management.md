@@ -1,6 +1,6 @@
 ---
-agencies: '[{"title":"Department of Health and Human Services","total_num_programs":1,"total_obs":0.0}]'
-applicant_types: '[{"title":"Unrestricted by Entity Type","total_num_programs":1}]'
+agencies: '[]'
+applicant_types: '[]'
 categories_subcategories:
 - permalink: /category/agricultural
   subcategories:
@@ -42,21 +42,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -156,7 +154,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -173,11 +171,10 @@ fiscal_year: '2025'
 parent_permalink: /category/general-government
 parent_title: General Government
 permalink: /category/general-government/central-personnel-management
-programs: '[{"cfda":"93.A92","permalink":"/program/93.A92","title":"HHS OIG Hotline","popular_name":null,"agency":"Department
-  of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"}]'
+programs: '[]'
 title: Central Personnel Management
-total_num_agencies: 1
-total_num_applicant_types: 1
-total_num_programs: 1
+total_num_agencies: 0
+total_num_applicant_types: 0
+total_num_programs: 0
 total_obs: 0.0
 ---

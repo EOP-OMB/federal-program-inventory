@@ -4,27 +4,27 @@ agencies: '[{"title":"Department of Labor","total_num_programs":30,"total_obs":4
   of Veterans Affairs","total_num_programs":6,"total_obs":1423595459.0},{"title":"Corporation
   for National and Community Service","total_num_programs":10,"total_obs":511695840.58},{"title":"Department
   of Health and Human Services","total_num_programs":31,"total_obs":469810459.51},{"title":"Department
-  of the Interior","total_num_programs":12,"total_obs":292163825.3},{"title":"Department
-  of Defense","total_num_programs":1,"total_obs":101156414.0},{"title":"National Aeronautics
-  and Space Administration","total_num_programs":2,"total_obs":88604095.84},{"title":"Department
-  of Agriculture","total_num_programs":13,"total_obs":28306919.73},{"title":"Social
+  of the Interior","total_num_programs":11,"total_obs":292163825.3},{"title":"Department
+  of Defense","total_num_programs":2,"total_obs":265475483.88},{"title":"National
+  Aeronautics and Space Administration","total_num_programs":2,"total_obs":88604095.84},{"title":"Social
   Security Administration","total_num_programs":1,"total_obs":20000000.0},{"title":"Department
-  of State","total_num_programs":3,"total_obs":15103735.0},{"title":"Department of
-  Transportation","total_num_programs":7,"total_obs":7470753.13},{"title":"Environmental
-  Protection Agency","total_num_programs":4,"total_obs":7051638.0},{"title":"The Institute
-  of Museum and Library Services","total_num_programs":2,"total_obs":6945893.53},{"title":"Department
+  of State","total_num_programs":2,"total_obs":10926000.0},{"title":"Environmental
+  Protection Agency","total_num_programs":5,"total_obs":9422388.0},{"title":"Department
+  of Transportation","total_num_programs":7,"total_obs":7470753.13},{"title":"The
+  Institute of Museum and Library Services","total_num_programs":2,"total_obs":6945893.53},{"title":"Department
+  of Agriculture","total_num_programs":10,"total_obs":6586021.43},{"title":"Department
   of Energy","total_num_programs":2,"total_obs":2970553.8899999997},{"title":"U.S.
   Election Assistance Commission","total_num_programs":1,"total_obs":0.0},{"title":"Small
   Business Administration","total_num_programs":1,"total_obs":0.0},{"title":"Morris
   K. Udall Scholarship and Excellence in National Environmental Policy Foundation","total_num_programs":1,"total_obs":0.0},{"title":"Department
   of Commerce","total_num_programs":1,"total_obs":0.0},{"title":"Department of Housing
   and Urban Development","total_num_programs":1,"total_obs":-951973.67}]'
-applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":58},{"title":"State","total_num_programs":43},{"title":"Federally
-  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":40},{"title":"U.S.
-  State Government (including the District of Columbia)","total_num_programs":40},{"title":"Not-for-Profit
-  Organization","total_num_programs":34},{"title":"Other","total_num_programs":26},{"title":"For-Profit
-  Organization","total_num_programs":25},{"title":"Local","total_num_programs":25},{"title":"U.S.
-  Territory (or Possession) Government (including freely-associated states)","total_num_programs":23},{"title":"Tribal","total_num_programs":20},{"title":"County
+applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":56},{"title":"State","total_num_programs":42},{"title":"U.S.
+  State Government (including the District of Columbia)","total_num_programs":41},{"title":"Federally
+  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":39},{"title":"Not-for-Profit
+  Organization","total_num_programs":34},{"title":"Local","total_num_programs":25},{"title":"Other","total_num_programs":25},{"title":"For-Profit
+  Organization","total_num_programs":24},{"title":"U.S. Territory (or Possession)
+  Government (including freely-associated states)","total_num_programs":24},{"title":"Tribal","total_num_programs":20},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
   with geographic regional control and authority)","total_num_programs":18},{"title":"Department
   or Agency of a U.S. State Government","total_num_programs":18},{"title":"Other Local
@@ -33,15 +33,15 @@ applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":58},{"
   Government","total_num_programs":15},{"title":"Territorial","total_num_programs":15},{"title":"Municipality
   or Township government (inclusive of cities, towns, boroughs (except in Alaska),
   and villages)","total_num_programs":14},{"title":"Public nonprofit institution/organization
-  (includes institutions of higher education and hospitals)","total_num_programs":14},{"title":"Private
+  (includes institutions of higher education and hospitals)","total_num_programs":13},{"title":"Private
   nonprofit institution/organization (includes institutions of higher education and
-  hospitals)","total_num_programs":12},{"title":"Indian/Native American/Alaska Native
+  hospitals)","total_num_programs":11},{"title":"Indian/Native American/Alaska Native
   Tribal Government (Other than Federally Recognized)","total_num_programs":8},{"title":"Interstate
   Organization","total_num_programs":8},{"title":"Local (includes State-designated
   Indian Tribes, excludes institutions of higher education and hospitals","total_num_programs":8},{"title":"Other
-  private institutions/organizations","total_num_programs":8},{"title":"Small Business
-  Person","total_num_programs":8},{"title":"Other public institution/organization","total_num_programs":7},{"title":"School
-  District","total_num_programs":7},{"title":"State (includes District of Columbia,
+  private institutions/organizations","total_num_programs":8},{"title":"Other public
+  institution/organization","total_num_programs":7},{"title":"School District","total_num_programs":7},{"title":"Small
+  Business Person","total_num_programs":7},{"title":"State (includes District of Columbia,
   public institutions of higher education and hospitals)","total_num_programs":7},{"title":"Foreign
   Non-Government Nonprofit Organization","total_num_programs":6},{"title":"Foreign
   Non-Government Not-for-Profit Organization","total_num_programs":6},{"title":"Foreign
@@ -107,21 +107,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -221,7 +219,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -236,12 +234,12 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/employment-and-labor
-sub_cats: '[{"title":"Occupational\u00a0 Health and Safety","permalink":"/category/employment-and-labor/occupational--health-and-safety","total_num_programs":11,"total_obs":231128597.26999998},{"title":"Workforce
-  Development","permalink":"/category/employment-and-labor/workforce-development","total_num_programs":128,"total_obs":12220987413.52}]'
+sub_cats: '[{"title":"Occupational\u00a0Health and Safety","permalink":"/category/employment-and-labor/occupational-health-and-safety","total_num_programs":11,"total_obs":231128597.26999998},{"title":"Workforce
+  Development","permalink":"/category/employment-and-labor/workforce-development","total_num_programs":125,"total_obs":12361778600.1}]'
 title: Employment and Labor
 total_num_agencies: 20
 total_num_applicant_types: 74
-total_num_programs: 139
+total_num_programs: 136
 total_num_sub_cats: 2
-total_obs: 12452116010.79
+total_obs: 12592907197.369997
 ---

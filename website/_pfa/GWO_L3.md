@@ -1,6 +1,6 @@
 ---
 category: Health
-definition: Programs and activities focusing on substance use disorder prevention
+definition: Programs and activities intended to support substance use disorder prevention
   or recovery.
 focus_area: Health and Wellbeing
 largest_program:

@@ -1,7 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities safeguarding constitutional freedoms or civil
-  rights to ensure equal protection and fair treatment under the law.
+definition: Programs and activities intended to protect constitutional freedoms or
+  civil rights.
 focus_area: Legal Services
 largest_program:
   expenditure_amount: 40408396.61
@@ -13,7 +13,7 @@ smallest_program:
   expenditure_amount: -32201306.15
   name: Case Management Pilot Program
   permalink: /program/97.102
-title: Constitutional and Civil Rights
+title: Legal Services and Election Administration
 total_agencies: 10
 total_expenditure: 87939111.83
 where_used:

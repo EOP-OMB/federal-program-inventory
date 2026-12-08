@@ -2,10 +2,10 @@
 agencies: '[{"title":"Federal Communications Commission","total_num_programs":2,"total_obs":2714598797.66},{"title":"Department
   of Justice","total_num_programs":146,"total_obs":2665116777.1599984},{"title":"Department
   of the Interior","total_num_programs":19,"total_obs":2091814585.8499997},{"title":"Department
+  of Health and Human Services","total_num_programs":14,"total_obs":1508811327.69},{"title":"Department
   of Homeland Security","total_num_programs":24,"total_obs":822885440.4900002},{"title":"Department
   of State","total_num_programs":18,"total_obs":389311072.15999997},{"title":"Executive
   Office of the President","total_num_programs":1,"total_obs":271657675.6},{"title":"Department
-  of Health and Human Services","total_num_programs":13,"total_obs":270467960.73},{"title":"Department
   of the Treasury","total_num_programs":2,"total_obs":70898202.94},{"title":"Social
   Security Administration","total_num_programs":2,"total_obs":40408396.61},{"title":"Department
   of Defense","total_num_programs":3,"total_obs":38811188.519999996},{"title":"Department
@@ -23,25 +23,24 @@ applicant_types: '[{"title":"Other","total_num_programs":96},{"title":"Federally
   (includes State-designated Indian Tribes, excludes institutions of higher education
   and hospitals","total_num_programs":36},{"title":"Public nonprofit institution/organization
   (includes institutions of higher education and hospitals)","total_num_programs":32},{"title":"State
-  (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":32},{"title":"State","total_num_programs":30},{"title":"Native
-  American Organizations (includes Indian groups, cooperatives, corporations, partnerships,
-  associations)","total_num_programs":24},{"title":"Nonprofit Organization","total_num_programs":24},{"title":"Other
-  public institution/organization","total_num_programs":21},{"title":"U.S. State Government
-  (including the District of Columbia)","total_num_programs":15},{"title":"Not-for-Profit
-  Organization","total_num_programs":14},{"title":"Specialized group (e.g. health
-  professionals, students, veterans)","total_num_programs":12},{"title":"Federally
-  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":11},{"title":"Other
-  private institutions/organizations","total_num_programs":11},{"title":"Profit organization","total_num_programs":11},{"title":"For-Profit
-  Organization","total_num_programs":10},{"title":"U.S. Territories and possessions","total_num_programs":10},{"title":"U.S.
+  (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":32},{"title":"State","total_num_programs":31},{"title":"Nonprofit
+  Organization","total_num_programs":25},{"title":"Native American Organizations (includes
+  Indian groups, cooperatives, corporations, partnerships, associations)","total_num_programs":24},{"title":"Other
+  public institution/organization","total_num_programs":21},{"title":"Not-for-Profit
+  Organization","total_num_programs":15},{"title":"U.S. State Government (including
+  the District of Columbia)","total_num_programs":15},{"title":"Specialized group
+  (e.g. health professionals, students, veterans)","total_num_programs":12},{"title":"Federally
+  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":11},{"title":"For-Profit
+  Organization","total_num_programs":11},{"title":"Other private institutions/organizations","total_num_programs":11},{"title":"Profit
+  organization","total_num_programs":11},{"title":"U.S. Territories and possessions","total_num_programs":10},{"title":"U.S.
   Territories and possessions (includes institutions of higher education and hospitals)","total_num_programs":10},{"title":"Quasi-public
   nonprofit institution/organization","total_num_programs":9},{"title":"Non-Government
   - General","total_num_programs":8},{"title":"U.S. Territory (or Possession) Government
   (including freely-associated states)","total_num_programs":8},{"title":"Foreign
-  Non-Government Nonprofit Organization","total_num_programs":7},{"title":"Government
+  Non-Government Nonprofit Organization","total_num_programs":7},{"title":"Local","total_num_programs":7},{"title":"Tribal","total_num_programs":7},{"title":"Government
   - General","total_num_programs":6},{"title":"Individual/Family","total_num_programs":6},{"title":"International
-  Organization","total_num_programs":6},{"title":"Local","total_num_programs":6},{"title":"Tribal","total_num_programs":6},{"title":"County
-  Government","total_num_programs":5},{"title":"Indian/Native American/Alaska Native
-  Tribal Government (Other than Federally Recognized)","total_num_programs":5},{"title":"Federal","total_num_programs":4},{"title":"Foreign
+  Organization","total_num_programs":6},{"title":"County Government","total_num_programs":5},{"title":"Indian/Native
+  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":5},{"title":"Federal","total_num_programs":4},{"title":"Foreign
   Non-Government Not-for-Profit Organization","total_num_programs":4},{"title":"Anyone/general
   public","total_num_programs":3},{"title":"City or Township Government","total_num_programs":3},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
@@ -101,21 +100,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -215,7 +212,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -230,15 +227,15 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/law--justice--and-legal-services
-sub_cats: '[{"title":"Border Security","permalink":"/category/law--justice--and-legal-services/border-security","total_num_programs":20,"total_obs":-505905005.81000006},{"title":"Cybersecurity","permalink":"/category/law--justice--and-legal-services/cybersecurity","total_num_programs":15,"total_obs":3137282648.8799996},{"title":"Domestic
+sub_cats: '[{"title":"Border Security","permalink":"/category/law--justice--and-legal-services/border-security","total_num_programs":21,"total_obs":732438361.1499999},{"title":"Cybersecurity","permalink":"/category/law--justice--and-legal-services/cybersecurity","total_num_programs":15,"total_obs":3137282648.8799996},{"title":"Domestic
   Threats and Hazards","permalink":"/category/law--justice--and-legal-services/domestic-threats-and-hazards","total_num_programs":9,"total_obs":727294423.6},{"title":"Law
-  Enforcement Support","permalink":"/category/law--justice--and-legal-services/law-enforcement-support","total_num_programs":158,"total_obs":3998660400.19},{"title":"Legal
+  Enforcement Support","permalink":"/category/law--justice--and-legal-services/law-enforcement-support","total_num_programs":158,"total_obs":3998660400.189999},{"title":"Legal
   Services","permalink":"/category/law--justice--and-legal-services/legal-services","total_num_programs":14,"total_obs":87939111.83000001},{"title":"Tribal
   Independence and Autonomy","permalink":"/category/law--justice--and-legal-services/tribal-independence-and-autonomy","total_num_programs":31,"total_obs":2045155032.6799998}]'
 title: Law, Justice, and Legal Services
 total_num_agencies: 18
 total_num_applicant_types: 68
-total_num_programs: 247
+total_num_programs: 248
 total_num_sub_cats: 6
-total_obs: 9490426611.369997
+total_obs: 10728769978.330002
 ---

@@ -1,7 +1,7 @@
 ---
 category: Business and Commerce
-definition: Programs and activities for accelerating the creation and market entry
-  of new commercial products and technologies.
+definition: Programs and activities intended to accelerate the creation and market
+  entry of new commercial products and technologies.
 focus_area: Economic Development
 largest_program:
   expenditure_amount: 6159542778.74

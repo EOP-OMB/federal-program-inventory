@@ -1,7 +1,7 @@
 ---
 category: General Government
-definition: Programs and activities supporting the collection of government fees,
-  taxes, or receipts in full compliance with the law.
+definition: Programs and activities intended to support the collection of government
+  fees, taxes, or receipts in full compliance with the law.
 focus_area: Fees and Receipts
 largest_program:
   expenditure_amount: 0.0

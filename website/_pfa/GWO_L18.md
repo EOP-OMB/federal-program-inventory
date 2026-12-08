@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting the ability of healthcare systems to
-  meet patient and community needs.
+definition: Programs and activities intended to improve the ability of healthcare
+  systems to meet patient and community needs.
 focus_area: Healthcare Quality and Delivery
 largest_program:
   expenditure_amount: 3800951210.0

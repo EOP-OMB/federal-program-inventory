@@ -1,7 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities supporting physical or hardened security of critical
-  infrastructure facilities and systems.
+definition: Programs and activities intended to support physical or hardened security
+  of critical infrastructure facilities and systems.
 focus_area: Domestic Threats and Hazards
 largest_program:
   expenditure_amount: 467446601.79

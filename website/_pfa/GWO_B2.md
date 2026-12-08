@@ -1,7 +1,7 @@
 ---
 category: Business and Commerce
-definition: Programs and activities providing businesses with technical assistance
-  to stay competitive in U.S. or global markets.
+definition: Programs and activities intended to provide businesses with technical
+  assistance to stay competitive in U.S. or global markets.
 focus_area: Business Development
 largest_program:
   expenditure_amount: 69250000000.0

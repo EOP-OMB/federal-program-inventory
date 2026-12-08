@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting public health through safe drinking
-  water and systems.
+definition: Programs and activities intended to support public health through safe
+  drinking water and systems.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 5998545426.0

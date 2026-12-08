@@ -830,6 +830,7 @@ def generate_about_markdown_files(cursor: sqlite3.Cursor, output_path: str, prog
         'layout': 'about-fpi',
         'permalink': '/about/fpi',
         'fiscal_year': fiscal_year,
+        'current_fiscal_year': constants.CURRENT_FISCAL_YEAR,
         'spending_total': spending_total,
     }
 
@@ -839,20 +840,11 @@ def generate_about_markdown_files(cursor: sqlite3.Cursor, output_path: str, prog
         yaml.dump(page, file, allow_unicode=True)
         file.write('---\n')
 
-    cursor.execute("SELECT COUNT(*) AS ct FROM pfa")
-    pfa_count = cursor.fetchone()['ct']
-
-
-    page = {
-        'title': 'FPI Data, Terms & Concepts',
-        'layout': 'about-terms',
-        'permalink': '/about/terms',
-        'pfa_count': pfa_count,
-    }
-
     with open(os.path.join(output_path, 'about-terms.md'), 'w', encoding='utf-8') as file:
         file.write('---\n')
-        yaml.dump(page, file, allow_unicode=True)
+        file.write('layout: redirect\n')
+        file.write('permalink: /about/terms\n')
+        file.write('redirect_to: "/about/fpi#terms"\n')
         file.write('---\n')
 
     print("Successfully generated about pages")
@@ -1279,7 +1271,7 @@ def generate_shared_data(cursor: sqlite3.Cursor) -> Dict[str, Any]:
         JOIN program_taxonomy_lookup ON
             taxonomy_category.id = program_taxonomy_lookup.taxonomy_category_id
         LEFT JOIN taxonomy_focus_area ON
-            taxonomy_category.id = taxonomy_focus_area.category_id
+            taxonomy_focus_area.id = program_taxonomy_lookup.taxonomy_focus_area_id
         ORDER BY taxonomy_category.category, taxonomy_focus_area.focus_area
     """)
     
@@ -1420,30 +1412,32 @@ def generate_search_page(output_path: str, shared_data: Dict[str, Any], fiscal_y
     print("Successfully generated search page")
 
 def generate_taxonomy_page(cursor: sqlite3.Cursor, output_path: str, shared_data: Dict[str, Any]):
-    """Generate the taxonomy page with all program focus areas from the crosswalk,
-    but only with permalinks for those with program assignments."""
+    """Generate the taxonomy page with program focus areas that have a category,
+    subcategory, and program assignment."""
     cursor.execute("""
-        SELECT DISTINCT pfa_id
-        FROM program_to_pfa
-    """)
-    assigned_pfa_ids = {row['pfa_id'] for row in cursor.fetchall()}
-
-    cursor.execute("""
-        SELECT pfa.id, pfa.pfa as title, pfa.pfa_definition as definition
+        SELECT DISTINCT
+            pfa.id,
+            pfa.pfa AS title,
+            taxonomy_category.category AS category,
+            taxonomy_focus_area.focus_area AS subcategory
         FROM pfa
+        JOIN program_to_pfa
+            ON pfa.id = program_to_pfa.pfa_id
+        JOIN taxonomy_focus_area
+            ON pfa.focus_area_id = taxonomy_focus_area.id
+        JOIN taxonomy_category
+            ON taxonomy_focus_area.category_id = taxonomy_category.id
         ORDER BY pfa.pfa
     """)
     all_pfa_options = []
     for row in cursor.fetchall():
-        pfa_entry = {
+        url_friendly_id = row['id'].replace('#', '_').replace('.', '_')
+        all_pfa_options.append({
             'title': row['title'],
-            'definition': row['definition']
-        }
-        # Only include permalinks for focus areas with program assignments
-        if row['id'] in assigned_pfa_ids:
-            url_friendly_id = row['id'].replace('#', '_').replace('.', '_')
-            pfa_entry['permalink'] = f"/pfa/{url_friendly_id}"
-        all_pfa_options.append(pfa_entry)
+            'category': row['category'],
+            'subcategory': row['subcategory'],
+            'permalink': f"/pfa/{url_friendly_id}",
+        })
 
     taxonomy_page = {
         'layout': 'taxonomy',

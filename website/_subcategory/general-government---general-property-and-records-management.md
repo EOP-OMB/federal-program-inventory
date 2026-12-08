@@ -1,5 +1,6 @@
 ---
-agencies: '[{"title":"General Services Administration","total_num_programs":3,"total_obs":0.0}]'
+agencies: '[{"title":"General Services Administration","total_num_programs":3,"total_obs":0.0},{"title":"Department
+  of Health and Human Services","total_num_programs":1,"total_obs":0.0}]'
 applicant_types: '[{"title":"Individual/Family","total_num_programs":1},{"title":"Local","total_num_programs":1},{"title":"Local
   (includes State-designated Indian Tribes, excludes institutions of higher education
   and hospitals","total_num_programs":1},{"title":"Nonprofit Organization","total_num_programs":1},{"title":"Other","total_num_programs":1},{"title":"Other
@@ -7,7 +8,8 @@ applicant_types: '[{"title":"Individual/Family","total_num_programs":1},{"title"
   institution/organization (includes institutions of higher education and hospitals)","total_num_programs":1},{"title":"Public
   nonprofit institution/organization (includes institutions of higher education and
   hospitals)","total_num_programs":1},{"title":"State","total_num_programs":1},{"title":"State
-  (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":1}]'
+  (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":1},{"title":"Unrestricted
+  by Entity Type","total_num_programs":1}]'
 categories_subcategories:
 - permalink: /category/agricultural
   subcategories:
@@ -49,21 +51,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -163,7 +163,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -183,12 +183,13 @@ permalink: /category/general-government/general-property-and-records-management
 programs: '[{"cfda":"39.002","permalink":"/program/39.002","title":"Disposal of Federal
   Surplus Real Property","popular_name":null,"agency":"General Services Administration","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"39.003","permalink":"/program/39.003","title":"Donation
   of Federal Surplus Personal Property","popular_name":"Federal Surplus Personal Property
-  Donation Program","agency":"General Services Administration","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"39.007","permalink":"/program/39.007","title":"Sale
+  Donation Program","agency":"General Services Administration","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.A92","permalink":"/program/93.A92","title":"HHS
+  OIG Hotline","popular_name":null,"agency":"Department of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"39.007","permalink":"/program/39.007","title":"Sale
   of Federal Surplus Personal Property","popular_name":"(Sales Program)","agency":"General
   Services Administration","total_obs":0.0,"program_type":"assistance_listing"}]'
 title: General Property and Records Management
-total_num_agencies: 1
-total_num_applicant_types: 15
-total_num_programs: 3
+total_num_agencies: 2
+total_num_applicant_types: 16
+total_num_programs: 4
 total_obs: 0.0
 ---

@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting public health through hygienic sanitation
-  services.
+definition: Programs and activities intended to support public health through hygienic
+  sanitation services.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 441613443.45

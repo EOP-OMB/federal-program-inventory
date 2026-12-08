@@ -1,7 +1,7 @@
 ---
 category: Disaster Prevention and Relief
-definition: Programs and activities supporting prevention, detection, response, or
-  recovery from public health emergencies.
+definition: Programs and activities intended to support prevention, detection, response,
+  or recovery from public health emergencies.
 focus_area: Disaster Readiness, Response, and Relief
 largest_program:
   expenditure_amount: 325064616.84

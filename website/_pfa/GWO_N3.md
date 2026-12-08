@@ -1,6 +1,7 @@
 ---
 category: Income Security and Social Services
-definition: Programs and activities providing income security or financial assistance.
+definition: Programs and activities intended to provide income security or financial
+  assistance.
 focus_area: Personal Financial Health
 largest_program:
   expenditure_amount: 1296300942394.0

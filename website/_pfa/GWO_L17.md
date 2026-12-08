@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting medical research and innovation in
-  diagnostics, practices, treatments, or preventions.
+definition: Programs and activities intended to support medical research and innovation
+  in diagnostics, practices, treatments, or preventions.
 focus_area: Healthcare Innovation
 largest_program:
   expenditure_amount: 4181886495.5

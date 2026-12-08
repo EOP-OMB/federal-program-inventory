@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting efforts that improve the physical or
-  mental health, independence, or quality of life of those living with disabilities.
+definition: Programs and activities intended to improve the physical or mental health,
+  independence, or quality of life of those living with disabilities.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 567065283.0

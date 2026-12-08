@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities promoting healthier lives and behaviors that improve
-  overall health and wellness.
+definition: Programs and activities intended to promote behaviors that improve overall
+  health and wellness.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 0.0

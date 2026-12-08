@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting lower prescription costs for drugs
-  or medical care.
+definition: Programs and activities intended to support lower prescription costs for
+  drugs or medical care.
 focus_area: Healthcare Access
 largest_program:
   expenditure_amount: 3998000.0

@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities for reducing medical errors or safeguarding the
-  privacy of protected personal health information.
+definition: Programs and activities intended to reduce medical errors or safeguard
+  the privacy of protected personal health information.
 focus_area: Healthcare Quality and Delivery
 largest_program:
   expenditure_amount: 21376788.48

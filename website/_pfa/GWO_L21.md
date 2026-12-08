@@ -1,6 +1,6 @@
 ---
 category: Health
-definition: Programs and activities supporting public health education, information,
+definition: Programs and activities intended to support public health education, information,
   and dissemination efforts.
 focus_area: Healthcare Quality and Delivery
 largest_program:

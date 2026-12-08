@@ -1,7 +1,7 @@
 ---
 category: National Defense
-definition: Programs and activities supporting the operational readiness of U.S. forces
-  to respond to domestic and foreign threats.
+definition: Programs and activities intended to support the operational readiness
+  of U.S. forces to respond to domestic and foreign threats.
 focus_area: Military Personnel and Readiness
 largest_program:
   expenditure_amount: 36170896402.0

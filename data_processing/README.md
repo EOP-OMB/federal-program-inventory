@@ -50,7 +50,7 @@ Other aspects of extract data quality should be enforced by the transformed data
 
 ### Global fiscal year and date variables
 
-The pipeline now eliminates hardcoded fiscal year and date values. All global fiscal year and date variables are defined centrally in `constants.py`. To update these values on the website, use the `export_global_dates_to_yml()` function in `load.py`. Running this function will automatically generate or update the `constants_global_dates.yml` file in the `website/_data` directory. The website then uses this YAML file to provide current fiscal year and date information to the website including the Program, PFA, and About the Data pages. This ensures all date-related variables are managed and updated consistently across the project.
+The pipeline now eliminates hardcoded fiscal year and date values. All global fiscal year and date variables are defined centrally in `constants.py`. To update these values on the website, use the `export_global_dates_to_yml()` function in `load.py`. Running this function will automatically generate or update the `constants_global_dates.yml` file in the `website/_data` directory. The website then uses this YAML file to provide current fiscal year and date information to the website including the Program, PFA, and About the FPI pages. This ensures all date-related variables are managed and updated consistently across the project.
 
 To update the fiscal year and date values:
 1. Edit the fiscal year or date variables in `constants.py` as needed.

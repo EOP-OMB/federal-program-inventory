@@ -15,7 +15,7 @@ describe('Header Component', () => {
     cy.get('header.usa-header', { timeout: 10000 }).should('exist');
     
     // Verify navigation links are displayed
-    cy.get('.custom-accordion-button').should('be.visible');
+    cy.contains('.usa-nav__primary-item a', 'About the FPI').should('have.attr', 'href', '/about/fpi');
     cy.contains('.usa-nav__primary-item', 'Program search').should('be.visible');
     cy.contains('.usa-nav__primary-item', /Explore FY \d{4} spending/).should('be.visible');
     cy.contains('.usa-nav__primary-item', 'About the FPI').should('be.visible');
@@ -40,12 +40,10 @@ describe('Header Component', () => {
       }
     });
     
-    // Click to expand the About the FPI accordion
-    cy.get('.custom-accordion-button').click();
-    
-    // Wait for the accordion content to expand and be visible
-    cy.get('.usa-nav__submenu').should('be.visible');
-    
+    cy.contains('.usa-nav__primary-item a', 'About the FPI')
+      .should('be.visible')
+      .and('have.attr', 'href', '/about/fpi');
+
     // Take a snapshot of just the navigation area (excluding the logo/header)
     cy.get('nav.usa-nav').compareSnapshot('header_narrow_expanded');
   });

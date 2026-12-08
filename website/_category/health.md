@@ -1,24 +1,24 @@
 ---
-agencies: '[{"title":"Department of Health and Human Services","total_num_programs":497,"total_obs":1942179743605.8105},{"title":"Department
+agencies: '[{"title":"Department of Health and Human Services","total_num_programs":497,"total_obs":1940982586605.9106},{"title":"Department
   of the Treasury","total_num_programs":8,"total_obs":111360000000.0},{"title":"Environmental
   Protection Agency","total_num_programs":13,"total_obs":7114111997.0},{"title":"Department
   of Veterans Affairs","total_num_programs":15,"total_obs":4219576974.5299997},{"title":"Department
   of Defense","total_num_programs":8,"total_obs":1631761524.63},{"title":"Department
   of the Interior","total_num_programs":24,"total_obs":946574887.9799999},{"title":"Department
   of Agriculture","total_num_programs":15,"total_obs":512322573.78},{"title":"Department
-  of Housing and Urban Development","total_num_programs":3,"total_obs":251699643.36},{"title":"Department
-  of Education","total_num_programs":10,"total_obs":133203562.10000002},{"title":"Corporation
-  for National and Community Service","total_num_programs":1,"total_obs":51497542.63},{"title":"Department
+  of Housing and Urban Development","total_num_programs":3,"total_obs":251699643.36},{"title":"Corporation
+  for National and Community Service","total_num_programs":2,"total_obs":156844444.42000002},{"title":"Department
+  of Education","total_num_programs":10,"total_obs":133203562.10000002},{"title":"Department
   of State","total_num_programs":1,"total_obs":50124369.06},{"title":"Executive Office
   of the President","total_num_programs":6,"total_obs":16955999.0},{"title":"Department
   of Energy","total_num_programs":1,"total_obs":0.0},{"title":"Federal Communications
   Commission","total_num_programs":2,"total_obs":-2188960.88}]'
 applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":276},{"title":"Federally
-  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":206},{"title":"U.S.
-  State Government (including the District of Columbia)","total_num_programs":201},{"title":"State","total_num_programs":170},{"title":"U.S.
-  Territory (or Possession) Government (including freely-associated states)","total_num_programs":164},{"title":"For-Profit
-  Organization","total_num_programs":150},{"title":"Not-for-Profit Organization","total_num_programs":143},{"title":"Local","total_num_programs":138},{"title":"Indian/Native
-  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":96},{"title":"Other","total_num_programs":95},{"title":"Tribal","total_num_programs":84},{"title":"County
+  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":208},{"title":"U.S.
+  State Government (including the District of Columbia)","total_num_programs":202},{"title":"State","total_num_programs":170},{"title":"U.S.
+  Territory (or Possession) Government (including freely-associated states)","total_num_programs":166},{"title":"For-Profit
+  Organization","total_num_programs":149},{"title":"Not-for-Profit Organization","total_num_programs":142},{"title":"Local","total_num_programs":137},{"title":"Indian/Native
+  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":97},{"title":"Other","total_num_programs":96},{"title":"Tribal","total_num_programs":84},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
   with geographic regional control and authority)","total_num_programs":74},{"title":"Municipality
   or Township government (inclusive of cities, towns, boroughs (except in Alaska),
@@ -98,21 +98,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -212,7 +210,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -227,16 +225,16 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/health
-sub_cats: '[{"title":"Child Welfare","permalink":"/category/health/child-welfare","total_num_programs":25,"total_obs":11753973271.089996},{"title":"Health
-  and Wellbeing","permalink":"/category/health/health-and-wellbeing","total_num_programs":215,"total_obs":22959201726.21},{"title":"Healthcare
-  Access","permalink":"/category/health/healthcare-access","total_num_programs":34,"total_obs":1978437861360.6802},{"title":"Healthcare
+sub_cats: '[{"title":"Child Welfare","permalink":"/category/health/child-welfare","total_num_programs":26,"total_obs":10662163172.979998},{"title":"Health
+  and Wellbeing","permalink":"/category/health/health-and-wellbeing","total_num_programs":215,"total_obs":22959201726.209995},{"title":"Healthcare
+  Access","permalink":"/category/health/healthcare-access","total_num_programs":34,"total_obs":1978437861360.68},{"title":"Healthcare
   Innovation","permalink":"/category/health/healthcare-innovation","total_num_programs":177,"total_obs":37351248671.329994},{"title":"Healthcare
-  Quality and Delivery","permalink":"/category/health/healthcare-quality-and-delivery","total_num_programs":140,"total_obs":13777621659.13},{"title":"Veteran
+  Quality and Delivery","permalink":"/category/health/healthcare-quality-and-delivery","total_num_programs":140,"total_obs":13777621659.130005},{"title":"Veteran
   Health","permalink":"/category/health/veteran-health","total_num_programs":13,"total_obs":4185477030.56}]'
 title: Health
 total_num_agencies: 14
 total_num_applicant_types: 75
-total_num_programs: 604
+total_num_programs: 605
 total_num_sub_cats: 6
-total_obs: 2068465383719.001
+total_obs: 2067373573620.8906
 ---

@@ -1,9 +1,9 @@
 ---
 category: Health
-definition: Programs and activities for improving quality, access, or availability
-  of healthcare coverage options for consumers, financial assistance for health insurance,
-  enforcing consumer protections that stabilize health insurance markets, or facilitating
-  care for vulnerable populations like seniors, people with disabilities, or children.
+definition: Programs and activities intended to improve quality, access, or availability
+  of healthcare coverage options for consumers, provide financial assistance for health
+  insurance, enforce consumer protections that stabilize health insurance markets,
+  or facilitate care for populations like seniors, people with disabilities, or children.
 focus_area: Healthcare Access
 largest_program:
   expenditure_amount: 666131123061.05

@@ -1,6 +1,7 @@
 ---
 category: Food and Nutrition
-definition: Programs and activities providing food and nutrition benefits or assistance.
+definition: Programs and activities intended to provide food and nutrition benefits
+  or assistance.
 focus_area: Food and Nutrition Assistance
 largest_program:
   expenditure_amount: 87123680426.75
@@ -14,12 +15,17 @@ smallest_program:
   permalink: /program/97.024
 title: Food and Nutrition Benefits
 total_agencies: 3
-total_expenditure: 137046350460.12
+total_expenditure: 137043815411.96
 where_used:
 - agency: Department of Agriculture
   expenditure_amount: 56397000.0
   name: CNMI Nutrition Assistance
   permalink: /program/10.539
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: -969372.74
+  name: Child Nutrition Discretionary Grants Limited Availability
+  permalink: /program/10.579
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: 58754821.06
@@ -123,6 +129,11 @@ where_used:
   permalink: /program/10.553
   program_type: assistance_listing
 - agency: Department of Agriculture
+  expenditure_amount: 0.0
+  name: School Nutrition Training Grants
+  permalink: /program/10.532
+  program_type: assistance_listing
+- agency: Department of Agriculture
   expenditure_amount: 18003296.02
   name: Senior Farmers Market Nutrition Program
   permalink: /program/10.576
@@ -180,6 +191,11 @@ where_used:
   name: Supplemental Nutrition Assistance Program, Process and Technology Improvement
     Grants
   permalink: /program/10.580
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: -1565675.42
+  name: Team Nutrition Grants
+  permalink: /program/10.574
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: 0.0

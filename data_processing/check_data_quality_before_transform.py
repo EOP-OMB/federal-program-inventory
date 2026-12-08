@@ -90,7 +90,6 @@ EXPECTED_CSV_HEADERS = {
         "Category",
         "Sub-Category",
         "Program Focus Area",
-        "Program FA Definition",
     ),
     "Taxonomy_PFA_crosswalk.csv": (
         "Category",

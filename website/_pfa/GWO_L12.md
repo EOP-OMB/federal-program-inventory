@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities reducing the prevalence or severity of chronic
-  diseases and associated risk factors.
+definition: Programs and activities intended to reduce the prevalence or severity
+  of chronic diseases and associated risk factors.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 1289037812.3

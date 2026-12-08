@@ -13,8 +13,6 @@ describe('Accessibility checks', () => {
     '/',
     '/search',
     '/about/fpi',
-    '/about/terms',
-    '/about/taxonomy',
     '/category',
   ]
 
@@ -133,7 +131,7 @@ describe('Accessibility checks', () => {
     cy.checkA11yPage(null, a11yOptions)
   })
 
-  it('checks mobile nav with About submenu expanded for 508 issues', () => {
+  it('checks mobile nav with About link for 508 issues', () => {
     cy.viewport('iphone-8')
     cy.visit('/')
     cy.waitForPageLoad()
@@ -148,15 +146,14 @@ describe('Accessibility checks', () => {
     // Do not leave bare <a> tags (no href) — ANDI flags those as mouse-only links.
     cy.get('a:not([href])').should('not.exist')
 
-    cy.get('.custom-accordion-button').should('be.visible').click()
-    cy.get('.usa-nav__submenu').should('be.visible').and('not.have.attr', 'hidden')
+    cy.contains('nav.usa-nav a', 'About the FPI').should('be.visible').and('have.attr', 'href', '/about/fpi')
     cy.assertNoFocusableUnderAriaHidden()
 
     cy.checkA11yPage(null, a11yOptions)
   })
 
-  it('checks /about/taxonomy filters, sort, and pagination for 508 issues', () => {
-    cy.visit('/about/taxonomy')
+  it('checks About the FPI taxonomy filters, sort, and pagination for 508 issues', () => {
+    cy.visit('/about/fpi#fpi-taxonomy')
     cy.waitForPageLoad()
 
     cy.get('#taxonomy-filter-panels', { timeout: 10000 }).should('be.visible')

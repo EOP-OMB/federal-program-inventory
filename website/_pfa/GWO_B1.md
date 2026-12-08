@@ -1,7 +1,7 @@
 ---
 category: Business and Commerce
-definition: Programs and activities providing businesses with access to capital and
-  investment opportunities.
+definition: Programs and activities intended to provide businesses with access to
+  capital and investment opportunities.
 focus_area: Business Development
 largest_program:
   expenditure_amount: 40064097.85

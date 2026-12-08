@@ -119,14 +119,13 @@ categories:
   - title: Disaster Readiness, Response, and Relief
   title: Disaster Prevention and Relief
 - sub_categories:
-  - title: Early Childhood Education and Childcare
+  - title: Early Learning and Childcare
   - title: Educational Environments
   - title: K–12 Education
   - title: Post–Secondary Education
-  - title: STEM Education
   title: Education
 - sub_categories:
-  - title: Occupational  Health and Safety
+  - title: Occupational Health and Safety
   - title: Workforce Development
   title: Employment and Labor
 - sub_categories:
@@ -139,12 +138,9 @@ categories:
   - title: Food and Nutrition Assistance
   title: Food and Nutrition
 - sub_categories:
-  - title: Central Personnel Management
   - title: Debt Service
   - title: Fees and Receipts
   - title: General Property and Records Management
-  - title: Judiciary Branch Functions
-  - title: Legislative Branch Functions
   title: General Government
 - sub_categories:
   - title: Child Welfare
@@ -182,7 +178,7 @@ categories:
   - title: Water Resources
   title: Natural Resources
 - sub_categories:
-  - title: General science and basic research
+  - title: General Science and Basic Research
   title: Science and Technology
 - sub_categories:
   - title: Air Transportation
@@ -427,7 +423,7 @@ other_agencies:
   - title: United States International Development Finance Corporation
   title: United States International Development Finance Corporation
 permalink: /
-pfa_count: '123 '
+pfa_count: '109 '
 program_types:
 - title: Advisory Services and Counseling
 - title: Direct Loans
