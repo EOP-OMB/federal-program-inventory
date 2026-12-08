@@ -1,23 +1,24 @@
 ---
-agencies: '[{"title":"Department of Labor","total_num_programs":6,"total_obs":194905871.29},{"title":"Department
-  of Health and Human Services","total_num_programs":3,"total_obs":35804851.6},{"title":"Environmental
-  Protection Agency","total_num_programs":1,"total_obs":340000.0},{"title":"Department
-  of Transportation","total_num_programs":1,"total_obs":77874.38}]'
-applicant_types: '[{"title":"U.S. State Government (including the District of Columbia)","total_num_programs":7},{"title":"Nonprofit
-  Organization","total_num_programs":5},{"title":"Federally Recognized Indian/Native
-  American/Alaska Native Tribal Government","total_num_programs":4},{"title":"For-Profit
-  Organization","total_num_programs":4},{"title":"Not-for-Profit Organization","total_num_programs":3},{"title":"County
+agencies: '[{"title":"Department of Health and Human Services","total_num_programs":4,"total_obs":22863925456.24},{"title":"Department
+  of the Treasury","total_num_programs":3,"total_obs":4630000000.0},{"title":"Department
+  of the Interior","total_num_programs":1,"total_obs":17335650.12},{"title":"Department
+  of Education","total_num_programs":1,"total_obs":0.0},{"title":"Department of Agriculture","total_num_programs":1,"total_obs":0.0}]'
+applicant_types: '[{"title":"U.S. Territory (or Possession) Government (including
+  freely-associated states)","total_num_programs":4},{"title":"U.S. State Government
+  (including the District of Columbia)","total_num_programs":3},{"title":"Federally
+  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":2},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
-  with geographic regional control and authority)","total_num_programs":2},{"title":"Department
-  or Agency of a U.S. State Government","total_num_programs":2},{"title":"Department
-  or Agency of a U.S. Territorial Government","total_num_programs":2},{"title":"Indian/Native
-  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":2},{"title":"Local","total_num_programs":2},{"title":"Municipality
+  with geographic regional control and authority)","total_num_programs":1},{"title":"Federally
+  Recognized Indian Tribal Governments","total_num_programs":1},{"title":"For-Profit
+  Organization","total_num_programs":1},{"title":"Indian/Native American/Alaska Native
+  Tribal Government (Other than Federally Recognized)","total_num_programs":1},{"title":"Municipality
   or Township government (inclusive of cities, towns, boroughs (except in Alaska),
-  and villages)","total_num_programs":2},{"title":"Other","total_num_programs":2},{"title":"Other
+  and villages)","total_num_programs":1},{"title":"Native American Organizations (includes
+  Indian groups, cooperatives, corporations, partnerships, associations)","total_num_programs":1},{"title":"Nonprofit
+  Organization","total_num_programs":1},{"title":"Other","total_num_programs":1},{"title":"Other
   Local Government Consortium, Regional Organization (Intrastate), or Other Local
-  Government Combination","total_num_programs":2},{"title":"State","total_num_programs":2},{"title":"Territorial","total_num_programs":2},{"title":"Tribal","total_num_programs":2},{"title":"U.S.
-  Territory (or Possession) Government (including freely-associated states)","total_num_programs":2},{"title":"Small
-  Business Person","total_num_programs":1}]'
+  Government Combination","total_num_programs":1},{"title":"Other public institution/organization","total_num_programs":1},{"title":"School
+  District","total_num_programs":1},{"title":"State","total_num_programs":1}]'
 categories_subcategories:
 - permalink: /category/agricultural
   subcategories:
@@ -59,21 +60,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -173,7 +172,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -187,35 +186,28 @@ categories_subcategories:
     title: Water Transportation
   title: Transportation
 fiscal_year: '2025'
-parent_permalink: /category/employment-and-labor
-parent_title: Employment and Labor
-permalink: /category/employment-and-labor/occupational--health-and-safety
-programs: '[{"cfda":"17.503","permalink":"/program/17.503","title":"Occupational Safety
-  and Health State Program","popular_name":"Occupational Safety and Health State Program
-  23(g)","agency":"Department of Labor","total_obs":116609636.3,"program_type":"assistance_listing"},{"cfda":"17.504","permalink":"/program/17.504","title":"Consultation
-  Agreements","popular_name":"OSHA''s 21(d) On-Site Consultation Program","agency":"Department
-  of Labor","total_obs":60914647.13,"program_type":"assistance_listing"},{"cfda":"93.142","permalink":"/program/93.142","title":"NIEHS
-  Hazardous Waste Worker Health and Safety Training","popular_name":"Superfund Worker
-  Training Program (WTP)","agency":"Department of Health and Human Services","total_obs":35804851.6,"program_type":"assistance_listing"},{"cfda":"17.600","permalink":"/program/17.600","title":"Mine
-  Health and Safety Grants","popular_name":"Mine Health and Safety State Grants","agency":"Department
-  of Labor","total_obs":8807216.73,"program_type":"assistance_listing"},{"cfda":"17.502","permalink":"/program/17.502","title":"Occupational
-  Safety and Health Susan Harwood Training Grants","popular_name":"Susan Harwood Training
-  Grant Program","agency":"Department of Labor","total_obs":8590683.13,"program_type":"assistance_listing"},{"cfda":"66.720","permalink":"/program/66.720","title":"PRIA
-  5: Farm Worker and Health Care Provider Training and Education Grants","popular_name":"Pesticide
-  Registration Improvement Act 5","agency":"Environmental Protection Agency","total_obs":340000.0,"program_type":"assistance_listing"},{"cfda":"17.604","permalink":"/program/17.604","title":"Safety
-  and Health Grants","popular_name":null,"agency":"Department of Labor","total_obs":90000.0,"program_type":"assistance_listing"},{"cfda":"20.707","permalink":"/program/20.707","title":"Hazardous
-  Materials State Inspection (HMSI) Grant","popular_name":"Hazardous Materials State
-  Inspection Grant","agency":"Department of Transportation","total_obs":77874.38,"program_type":"assistance_listing"},{"cfda":"93.WTP","permalink":"/program/93.WTP","title":"Hazardous
-  Waste Worker Health and Safety Training Program  \u2013 Other Research","popular_name":"National
-  Institute of Environmental Health Sciences Worker Training Program","agency":"Department
-  of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.WTS","permalink":"/program/93.WTS","title":"Hazardous
-  Waste Worker Health and Safety Training Program \u2013 SBIR","popular_name":"National
-  Institute of Environmental Health Sciences Worker Training Program","agency":"Department
-  of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"17.603","permalink":"/program/17.603","title":"Brookwood-Sago
-  Grant","popular_name":null,"agency":"Department of Labor","total_obs":-106312.0,"program_type":"assistance_listing"}]'
-title: Occupational  Health and Safety
-total_num_agencies: 4
-total_num_applicant_types: 18
-total_num_programs: 11
-total_obs: 231128597.26999998
+parent_permalink: /category/education
+parent_title: Education
+permalink: /category/education/early-learning-and-childcare
+programs: '[{"cfda":"93.600","permalink":"/program/93.600","title":"Head Start","popular_name":"Head
+  Start","agency":"Department of Health and Human Services","total_obs":11761751679.61,"program_type":"assistance_listing"},{"cfda":"93.575","permalink":"/program/93.575","title":"Child
+  Care and Development Block Grant","popular_name":"Child Care and Development Fund
+  (CCDF)","agency":"Department of Health and Human Services","total_obs":8579785378.81,"program_type":"assistance_listing"},{"cfda":"TC.123","permalink":"/program/TC.123","title":"Credit
+  for child and dependent care expenses","popular_name":null,"agency":"Department
+  of the Treasury","total_obs":3660000000.0,"program_type":"tax_expenditure"},{"cfda":"93.596","permalink":"/program/93.596","title":"Child
+  Care Mandatory and Matching Funds of the Child Care and Development Fund","popular_name":"Child
+  Care and Development Fund (CCDF)","agency":"Department of Health and Human Services","total_obs":2214992400.52,"program_type":"assistance_listing"},{"cfda":"TC.118","permalink":"/program/TC.118","title":"Employer
+  provided child care exclusion","popular_name":null,"agency":"Department of the Treasury","total_obs":950000000.0,"program_type":"tax_expenditure"},{"cfda":"93.434","permalink":"/program/93.434","title":"Every
+  Student Succeeds Act/Preschool Development Grants","popular_name":"Preschool Development
+  Grants Birth Through 5","agency":"Department of Health and Human Services","total_obs":307395997.3,"program_type":"assistance_listing"},{"cfda":"TC.119","permalink":"/program/TC.119","title":"Employer-provided
+  child care credit","popular_name":null,"agency":"Department of the Treasury","total_obs":20000000.0,"program_type":"tax_expenditure"},{"cfda":"15.043","permalink":"/program/15.043","title":"Indian
+  Child and Family Education","popular_name":"(FACE)","agency":"Department of the
+  Interior","total_obs":17335650.12,"program_type":"assistance_listing"},{"cfda":"10.286","permalink":"/program/10.286","title":"Early
+  Learning Matters","popular_name":null,"agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"84.295","permalink":"/program/84.295","title":"Ready-To-Learn
+  Television","popular_name":null,"agency":"Department of Education","total_obs":0.0,"program_type":"assistance_listing"}]'
+title: Early Learning and Childcare
+total_num_agencies: 5
+total_num_applicant_types: 17
+total_num_programs: 10
+total_obs: 27511261106.36
 ---

@@ -1,7 +1,7 @@
 ---
 category: Business and Commerce
-definition: Programs and activities supporting efforts of domestic producers or businesses
-  to gain access to domestic or international markets.
+definition: Programs and activities intended to support efforts of domestic producers
+  or businesses to gain access to domestic or international markets.
 focus_area: Economic Development
 largest_program:
   expenditure_amount: 37140000000.0

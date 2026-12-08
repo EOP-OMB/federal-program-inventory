@@ -1,7 +1,7 @@
 ---
 category: Natural Resources
-definition: Programs and activities supporting the management or protection of water
-  resources and ecosystems to safeguard their long-term health and availability.
+definition: Programs and activities intended to support the management or protection
+  of water resources and ecosystems.
 focus_area: Water Resources
 largest_program:
   expenditure_amount: 1467827108.11
@@ -96,6 +96,11 @@ where_used:
   expenditure_amount: 800000.0
   name: Dry-Redwater Rural Water Project Feasibility Study
   permalink: /program/15.582
+  program_type: assistance_listing
+- agency: Department of the Interior
+  expenditure_amount: 0.0
+  name: Educational Outreach
+  permalink: /program/15.569
   program_type: assistance_listing
 - agency: Department of Commerce
   expenditure_amount: 0.0

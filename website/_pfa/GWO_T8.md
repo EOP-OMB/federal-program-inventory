@@ -1,7 +1,7 @@
 ---
 category: Transportation
-definition: Programs and activities combatting surface transportation-related deaths
-  or serious injuries and improving the safety and reliability of public roadways.
+definition: Programs and activities intended to reduce surface transportation-related
+  deaths or serious injuries and improve the safety and reliability of public roadways.
 focus_area: Ground Transportation
 largest_program:
   expenditure_amount: 467018145.21

@@ -1,27 +1,27 @@
 ---
-agencies: '[{"title":"Department of Agriculture","total_num_programs":53,"total_obs":134427773176.47998},{"title":"Department
+agencies: '[{"title":"Department of Agriculture","total_num_programs":56,"total_obs":134425238128.31998},{"title":"Department
   of Health and Human Services","total_num_programs":4,"total_obs":1015769975.38},{"title":"Department
-  of State","total_num_programs":1,"total_obs":63236066.66},{"title":"Department of
-  Homeland Security","total_num_programs":1,"total_obs":-134590333.26}]'
-applicant_types: '[{"title":"Department or Agency of a U.S. State Government","total_num_programs":26},{"title":"Department
-  or Agency of a U.S. Territorial Government","total_num_programs":22},{"title":"Federally
-  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":19},{"title":"Nonprofit
-  Organization","total_num_programs":18},{"title":"Other","total_num_programs":11},{"title":"Indian/Native
-  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":6},{"title":"U.S.
+  of Homeland Security","total_num_programs":1,"total_obs":-134590333.26}]'
+applicant_types: '[{"title":"Department or Agency of a U.S. State Government","total_num_programs":28},{"title":"Department
+  or Agency of a U.S. Territorial Government","total_num_programs":24},{"title":"Federally
+  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":21},{"title":"Nonprofit
+  Organization","total_num_programs":20},{"title":"Other","total_num_programs":12},{"title":"Indian/Native
+  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":7},{"title":"U.S.
   Territory (or Possession) Government (including freely-associated states)","total_num_programs":6},{"title":"For-Profit
-  Organization","total_num_programs":5},{"title":"U.S. State Government (including
-  the District of Columbia)","total_num_programs":5},{"title":"Local","total_num_programs":3},{"title":"School
-  District","total_num_programs":3},{"title":"State","total_num_programs":3},{"title":"U.S.
-  Federal Government","total_num_programs":3},{"title":"International Organization","total_num_programs":2},{"title":"Not-for-Profit
-  Organization","total_num_programs":2},{"title":"Small Business Person","total_num_programs":2},{"title":"County
+  Organization","total_num_programs":5},{"title":"School District","total_num_programs":5},{"title":"U.S.
+  State Government (including the District of Columbia)","total_num_programs":5},{"title":"Local","total_num_programs":3},{"title":"State","total_num_programs":3},{"title":"U.S.
+  Federal Government","total_num_programs":3},{"title":"Not-for-Profit Organization","total_num_programs":2},{"title":"Small
+  Business Person","total_num_programs":2},{"title":"Tribal","total_num_programs":2},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
   with geographic regional control and authority)","total_num_programs":1},{"title":"Foreign
-  Government","total_num_programs":1},{"title":"Other Local Government Consortium,
+  Government","total_num_programs":1},{"title":"International Organization","total_num_programs":1},{"title":"Municipality
+  or Township government (inclusive of cities, towns, boroughs (except in Alaska),
+  and villages)","total_num_programs":1},{"title":"Other Local Government Consortium,
   Regional Organization (Intrastate), or Other Local Government Combination","total_num_programs":1},{"title":"Private
   nonprofit institution/organization (includes institutions of higher education and
   hospitals)","total_num_programs":1},{"title":"Public nonprofit institution/organization
   (includes institutions of higher education and hospitals)","total_num_programs":1},{"title":"Quasi-public
-  nonprofit institution/organization","total_num_programs":1},{"title":"Tribal","total_num_programs":1},{"title":"Unrestricted
+  nonprofit institution/organization","total_num_programs":1},{"title":"Unrestricted
   by Individual Type","total_num_programs":1}]'
 categories_subcategories:
 - permalink: /category/agricultural
@@ -64,21 +64,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -178,7 +176,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -225,9 +223,7 @@ programs: '[{"cfda":"10.551","permalink":"/program/10.551","title":"Supplemental
   Food and Nutrition Education Program","popular_name":"EFNEP","agency":"Department
   of Agriculture","total_obs":69631154.15,"program_type":"assistance_listing"},{"cfda":"10.565","permalink":"/program/10.565","title":"Commodity
   Supplemental Food Program","popular_name":"Commodity Supplemental Food Program","agency":"Department
-  of Agriculture","total_obs":65714306.14,"program_type":"assistance_listing"},{"cfda":"19.087","permalink":"/program/19.087","title":"International
-  Fisheries Commissions","popular_name":"International Fisheries Commissions","agency":"Department
-  of State","total_obs":63236066.66,"program_type":"assistance_listing"},{"cfda":"10.541","permalink":"/program/10.541","title":"Child
+  of Agriculture","total_obs":65714306.14,"program_type":"assistance_listing"},{"cfda":"10.541","permalink":"/program/10.541","title":"Child
   Nutrition-Technology Innovation Grant","popular_name":"Child Nutrition-Technology
   Innovation Grant","agency":"Department of Agriculture","total_obs":58754821.06,"program_type":"assistance_listing"},{"cfda":"10.539","permalink":"/program/10.539","title":"CNMI
   Nutrition Assistance","popular_name":"CNMI Nutrition Assistance","agency":"Department
@@ -294,7 +290,9 @@ programs: '[{"cfda":"10.551","permalink":"/program/10.551","title":"Supplemental
   Food System Infrastructure Program","popular_name":"Resilient Food System Infrastructure
   Program","agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.553","permalink":"/program/10.553","title":"School
   Breakfast Program","popular_name":"School Breakfast Program","agency":"Department
-  of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.556","permalink":"/program/10.556","title":"Special
+  of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.532","permalink":"/program/10.532","title":"School
+  Nutrition Training Grants","popular_name":"Supporting the Use of Traditional Indigenous
+  Foods in the Child Nutrition Programs","agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.556","permalink":"/program/10.556","title":"Special
   Milk Program for Children","popular_name":"Special Milk Program for Children","agency":"Department
   of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.244","permalink":"/program/10.244","title":"Special
   Supplemental Nutrition Program for Women, Infants, and Children \u2013 National
@@ -304,9 +302,13 @@ programs: '[{"cfda":"10.551","permalink":"/program/10.551","title":"Supplemental
   Food Sovereignty","popular_name":null,"agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.533","permalink":"/program/10.533","title":"SNAP-Ed
   Toolkit","popular_name":"SNAP-Ed Toolkit","agency":"Department of Agriculture","total_obs":-4944.3,"program_type":"assistance_listing"},{"cfda":"10.645","permalink":"/program/10.645","title":"Farm
   to School State Formula Grant","popular_name":"Farm to School State Formula Grant","agency":"Department
-  of Agriculture","total_obs":-743946.46,"program_type":"assistance_listing"},{"cfda":"10.575","permalink":"/program/10.575","title":"Farm
+  of Agriculture","total_obs":-743946.46,"program_type":"assistance_listing"},{"cfda":"10.579","permalink":"/program/10.579","title":"Child
+  Nutrition Discretionary Grants Limited Availability","popular_name":"Child Nutrition
+  Discretionary Grants Limited Availability","agency":"Department of Agriculture","total_obs":-969372.74,"program_type":"assistance_listing"},{"cfda":"10.575","permalink":"/program/10.575","title":"Farm
   to School Grant Program","popular_name":"Farm to School Grant Program","agency":"Department
-  of Agriculture","total_obs":-1197599.62,"program_type":"assistance_listing"},{"cfda":"10.535","permalink":"/program/10.535","title":"SNAP
+  of Agriculture","total_obs":-1197599.62,"program_type":"assistance_listing"},{"cfda":"10.574","permalink":"/program/10.574","title":"Team
+  Nutrition Grants","popular_name":"Team Nutrition Grants","agency":"Department of
+  Agriculture","total_obs":-1565675.42,"program_type":"assistance_listing"},{"cfda":"10.535","permalink":"/program/10.535","title":"SNAP
   Fraud Framework Implementation Grant","popular_name":"SNAP Fraud Framework Implementation
   Grant","agency":"Department of Agriculture","total_obs":-33464849.28,"program_type":"assistance_listing"},{"cfda":"97.024","permalink":"/program/97.024","title":"Emergency
   Food and Shelter National Board Program","popular_name":"(EFSP)","agency":"Department
@@ -316,8 +318,8 @@ programs: '[{"cfda":"10.551","permalink":"/program/10.551","title":"Supplemental
   Food for Schools Cooperative Agreement Program","popular_name":"LFS","agency":"Department
   of Agriculture","total_obs":-1110788124.91,"program_type":"assistance_listing"}]'
 title: Food and Nutrition Assistance
-total_num_agencies: 4
-total_num_applicant_types: 25
-total_num_programs: 59
-total_obs: 135372188885.25998
+total_num_agencies: 3
+total_num_applicant_types: 26
+total_num_programs: 61
+total_obs: 135306417770.43997
 ---

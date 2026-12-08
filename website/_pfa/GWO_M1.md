@@ -1,8 +1,8 @@
 ---
 category: Housing
-definition: Programs and activities focusing on homelessness or access to housing;
-  Programs and activities focusing on the physical condition or safety of residential
-  structures.
+definition: Programs and activities intended to reduce homelessness or access to housing
+  programs intended to improve the physical condition or safety of residential structures.
+  Programs and activities intended to support affordable housing efforts.
 focus_area: Housing and Homelessness
 largest_program:
   expenditure_amount: 37575126180.7

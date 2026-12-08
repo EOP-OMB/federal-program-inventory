@@ -1,7 +1,7 @@
 ---
 category: Consumer Protection
-definition: Programs and activities protecting the public from unsafe products or
-  services to increase consumer confidence and safety.
+definition: Programs and activities intended to protect the public from unsafe products
+  or services to increase consumer confidence and safety.
 focus_area: Consumer Safety
 largest_program:
   expenditure_amount: 54057041.56

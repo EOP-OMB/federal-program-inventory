@@ -220,7 +220,6 @@ The static-page traffic always rotates through this fixed circular list:
 - `/`
 - `/category`
 - `/about/fpi`
-- `/about/terms`
 - `/program/96.002`
 - `/pfa/GWO_N3`
 

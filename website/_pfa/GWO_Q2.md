@@ -1,7 +1,7 @@
 ---
 category: Natural Resources
-definition: Programs and activities supporting the protection, restoration, biodiversity,
-  or management of wildlife populations, habitats, or natural resource ecosystems.
+definition: Programs and activities intended to support the management of wildlife
+  populations, habitats, or natural resource ecosystems.
 focus_area: Conservation and Land Management
 largest_program:
   expenditure_amount: 128879254.89
@@ -14,8 +14,8 @@ smallest_program:
   name: Cooperative Endangered Species Conservation Fund
   permalink: /program/15.615
 title: Conservation of Wildlife and Natural Resources
-total_agencies: 7
-total_expenditure: 813021429.46
+total_agencies: 8
+total_expenditure: 876257496.12
 where_used:
 - agency: Department of the Interior
   expenditure_amount: 24585975.8
@@ -162,6 +162,11 @@ where_used:
   expenditure_amount: 8693413.65
   name: Interjurisdictional Fisheries Act of 1986
   permalink: /program/11.407
+  program_type: assistance_listing
+- agency: Department of State
+  expenditure_amount: 63236066.66
+  name: International Fisheries Commissions
+  permalink: /program/19.087
   program_type: assistance_listing
 - agency: Department of the Interior
   expenditure_amount: 2087337.0

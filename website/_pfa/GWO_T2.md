@@ -1,6 +1,7 @@
 ---
 category: Transportation
-definition: Programs and activities supporting rail systems, networks, or infrastructure.
+definition: Programs and activities intended to support rail systems, networks, or
+  infrastructure.
 focus_area: Ground Transportation
 largest_program:
   expenditure_amount: 10596068003.67

@@ -14,40 +14,52 @@ categories:
   - title: Unmapped Sub
 pfa_options:
 - title: Alpha Objective
-  definition: First government-wide objective.
+  category: Education
+  subcategory: K-12 Education
   permalink: /gwo/GWO_ALPHA
 - title: Bravo Objective
-  definition: Second government-wide objective.
+  category: Education
+  subcategory: Post-Secondary Education
   permalink: /gwo/GWO_BRAVO
 - title: Charlie Objective
-  definition: Third government-wide objective.
+  category: Health
+  subcategory: Healthcare Access
   permalink: /gwo/GWO_CHARLIE
 - title: Delta Unmapped Objective
-  definition: Objective with no program mapping.
+  category: Unmapped Category
+  subcategory: Unmapped Sub
   permalink: ''
 - title: Echo Objective
-  definition: Pagination filler echo.
+  category: Arts
+  subcategory: Museums
   permalink: /gwo/GWO_ECHO
 - title: Foxtrot Objective
-  definition: Pagination filler foxtrot.
+  category: Arts
+  subcategory: Museums
   permalink: /gwo/GWO_FOXTROT
 - title: Golf Objective
-  definition: Pagination filler golf.
+  category: Business
+  subcategory: Commerce
   permalink: /gwo/GWO_GOLF
 - title: Hotel Objective
-  definition: Pagination filler hotel.
+  category: Business
+  subcategory: Commerce
   permalink: /gwo/GWO_HOTEL
 - title: India Objective
-  definition: Pagination filler india.
+  category: Community
+  subcategory: Development
   permalink: /gwo/GWO_INDIA
 - title: Juliet Objective
-  definition: Pagination filler juliet.
+  category: Community
+  subcategory: Development
   permalink: /gwo/GWO_JULIET
 - title: Kilo Objective
-  definition: Pagination filler kilo.
+  category: Disaster
+  subcategory: Relief
   permalink: /gwo/GWO_KILO
 - title: Lima Objective
-  definition: Pagination filler lima.
+  category: Zoology
+  subcategory: Wildlife
   permalink: /gwo/GWO_LIMA
 program_pfa:
 - category: Education

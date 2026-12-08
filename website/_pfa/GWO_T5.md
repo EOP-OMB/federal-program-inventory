@@ -1,7 +1,7 @@
 ---
 category: Transportation
-definition: Programs and activities supporting U.S. waterway systems, networks, infrastructure,
-  or port facilities.
+definition: Programs and activities intended to support U.S. waterway systems, networks,
+  infrastructure, or port facilities.
 focus_area: Water Transportation
 largest_program:
   expenditure_amount: 102968657.0

@@ -1,7 +1,7 @@
 ---
 category: Employment and Labor
-definition: Programs and activities supporting re-entry or reintegration to the workforce
-  and labor market.
+definition: Programs and activities intended to support re-entry or reintegration
+  to the workforce and labor market.
 focus_area: Workforce Development
 largest_program:
   expenditure_amount: 3928720837.8
@@ -13,7 +13,7 @@ smallest_program:
   expenditure_amount: -131649045.54
   name: Trade Adjustment Assistance
   permalink: /program/17.245
-title: Returning to the Workforce
+title: Workforce Transition and Participation
 total_agencies: 6
 total_expenditure: 6758591943.85
 where_used:

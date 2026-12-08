@@ -1,41 +1,42 @@
 ---
 agencies: '[{"title":"Department of the Treasury","total_num_programs":1,"total_obs":770000000.0},{"title":"Department
-  of the Interior","total_num_programs":24,"total_obs":266187183.42999998},{"title":"The
+  of the Interior","total_num_programs":25,"total_obs":266187183.42999998},{"title":"The
   Institute of Museum and Library Services","total_num_programs":8,"total_obs":239025739.62},{"title":"Department
-  of Education","total_num_programs":5,"total_obs":216193204.71},{"title":"National
+  of Education","total_num_programs":6,"total_obs":216162764.28000003},{"title":"National
   Endowment for the Arts","total_num_programs":3,"total_obs":116320336.16},{"title":"National
   Endowment for the Humanities","total_num_programs":12,"total_obs":70713516.11},{"title":"Department
   of Homeland Security","total_num_programs":2,"total_obs":9514042.68},{"title":"Department
-  of Veterans Affairs","total_num_programs":1,"total_obs":1920025.72},{"title":"National
+  of State","total_num_programs":1,"total_obs":4177735.0},{"title":"Department of
+  Veterans Affairs","total_num_programs":1,"total_obs":1920025.72},{"title":"National
   Archives and Records Administration","total_num_programs":2,"total_obs":1738523.8},{"title":"Library
   of Congress","total_num_programs":2,"total_obs":0.0},{"title":"Department of Transportation","total_num_programs":1,"total_obs":0.0},{"title":"Department
   of Health and Human Services","total_num_programs":1,"total_obs":0.0},{"title":"Department
   of Defense","total_num_programs":1,"total_obs":0.0}]'
 applicant_types: '[{"title":"Public nonprofit institution/organization (includes institutions
-  of higher education and hospitals)","total_num_programs":22},{"title":"Private nonprofit
-  institution/organization (includes institutions of higher education and hospitals)","total_num_programs":21},{"title":"State","total_num_programs":20},{"title":"Local
+  of higher education and hospitals)","total_num_programs":23},{"title":"Private nonprofit
+  institution/organization (includes institutions of higher education and hospitals)","total_num_programs":22},{"title":"State","total_num_programs":20},{"title":"Local
   (includes State-designated Indian Tribes, excludes institutions of higher education
   and hospitals","total_num_programs":19},{"title":"Federally Recognized Indian/Native
   American/Alaska Native Tribal Government","total_num_programs":18},{"title":"State
-  (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":16},{"title":"U.S.
-  Territory (or Possession) Government (including freely-associated states)","total_num_programs":15},{"title":"County
+  (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":17},{"title":"Federally
+  Recognized Indian Tribal Governments","total_num_programs":15},{"title":"U.S. Territory
+  (or Possession) Government (including freely-associated states)","total_num_programs":15},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
-  with geographic regional control and authority)","total_num_programs":14},{"title":"Federally
-  Recognized Indian Tribal Governments","total_num_programs":14},{"title":"Municipality
+  with geographic regional control and authority)","total_num_programs":14},{"title":"Municipality
   or Township government (inclusive of cities, towns, boroughs (except in Alaska),
   and villages)","total_num_programs":14},{"title":"Not-for-Profit Organization","total_num_programs":14},{"title":"U.S.
   State Government (including the District of Columbia)","total_num_programs":14},{"title":"Other
   Local Government Consortium, Regional Organization (Intrastate), or Other Local
   Government Combination","total_num_programs":12},{"title":"Native American Organizations
-  (includes Indian groups, cooperatives, corporations, partnerships, associations)","total_num_programs":10},{"title":"Nonprofit
-  Organization","total_num_programs":10},{"title":"Other private institutions/organizations","total_num_programs":8},{"title":"Other
+  (includes Indian groups, cooperatives, corporations, partnerships, associations)","total_num_programs":11},{"title":"Nonprofit
+  Organization","total_num_programs":11},{"title":"Other private institutions/organizations","total_num_programs":8},{"title":"Other
   public institution/organization","total_num_programs":8},{"title":"U.S. Territories
   and possessions (includes institutions of higher education and hospitals)","total_num_programs":7},{"title":"Local","total_num_programs":5},{"title":"Tribal","total_num_programs":5},{"title":"Anyone/general
-  public","total_num_programs":4},{"title":"Department or Agency of a U.S. State Government","total_num_programs":4},{"title":"Federal","total_num_programs":4},{"title":"City
-  or Township Government","total_num_programs":3},{"title":"Department or Agency of
-  a U.S. Territorial Government","total_num_programs":3},{"title":"Interstate","total_num_programs":3},{"title":"Quasi-public
-  nonprofit institution/organization","total_num_programs":3},{"title":"Small business
-  (less than 500 employees)","total_num_programs":3},{"title":"County Government","total_num_programs":2},{"title":"Individual/Family","total_num_programs":2},{"title":"Intrastate","total_num_programs":2},{"title":"Minority
+  public","total_num_programs":4},{"title":"Department or Agency of a U.S. State Government","total_num_programs":4},{"title":"Federal","total_num_programs":4},{"title":"Quasi-public
+  nonprofit institution/organization","total_num_programs":4},{"title":"City or Township
+  Government","total_num_programs":3},{"title":"Department or Agency of a U.S. Territorial
+  Government","total_num_programs":3},{"title":"Interstate","total_num_programs":3},{"title":"Small
+  business (less than 500 employees)","total_num_programs":3},{"title":"County Government","total_num_programs":2},{"title":"Individual/Family","total_num_programs":2},{"title":"Intrastate","total_num_programs":2},{"title":"Minority
   group","total_num_programs":2},{"title":"Nonprofit with 501C3 IRS Status (Other
   than Institution of Higher Education)","total_num_programs":2},{"title":"Other","total_num_programs":2},{"title":"Profit
   organization","total_num_programs":2},{"title":"Specialized group (e.g. health professionals,
@@ -89,21 +90,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -203,7 +202,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -219,11 +218,11 @@ categories_subcategories:
 fiscal_year: '2025'
 permalink: /category/arts-and-humanities
 sub_cats: '[{"title":"Preservation","permalink":"/category/arts-and-humanities/preservation","total_num_programs":28,"total_obs":1049371429.47},{"title":"Promotion
-  and Appreciation","permalink":"/category/arts-and-humanities/promotion-and-appreciation","total_num_programs":35,"total_obs":642241142.76}]'
+  and Appreciation","permalink":"/category/arts-and-humanities/promotion-and-appreciation","total_num_programs":38,"total_obs":646388437.33}]'
 title: Arts and Humanities
-total_num_agencies: 13
+total_num_agencies: 14
 total_num_applicant_types: 65
-total_num_programs: 63
+total_num_programs: 66
 total_num_sub_cats: 2
-total_obs: 1691612572.2300003
+total_obs: 1695759866.7999997
 ---

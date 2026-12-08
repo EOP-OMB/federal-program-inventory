@@ -1,7 +1,7 @@
 ---
 category: Natural Resources
-definition: Programs and activities protecting forests, lands, and natural resources
-  through prevention, response, or recovery efforts from wildfires.
+definition: Programs and activities intended to protect forests, lands, and natural
+  resources through prevention, response, or recovery efforts from wildfires.
 focus_area: Conservation and Land Management
 largest_program:
   expenditure_amount: 601888259.43

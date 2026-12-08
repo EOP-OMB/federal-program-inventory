@@ -1,7 +1,7 @@
 ---
 category: National Defense
-definition: Programs and activities advancing military innovation or technology to
-  maintain America’s strategic advantage.
+definition: Programs and activities intended to improve military innovation or technology
+  to maintain America’s strategic advantage.
 focus_area: Defense Science and Technology
 largest_program:
   expenditure_amount: 669476937.28

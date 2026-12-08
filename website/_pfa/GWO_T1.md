@@ -1,6 +1,6 @@
 ---
 category: Transportation
-definition: Programs and activities supporting the infrastructure that transports,
+definition: Programs and activities intended to support the infrastructure that transports,
   stores, or delivers goods from suppliers to markets.
 focus_area: Multi–modal Transportation
 largest_program:

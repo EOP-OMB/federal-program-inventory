@@ -1,7 +1,7 @@
 ---
 category: Arts and Humanities
-definition: Programs and activities providing opportunities to participate in the
-  field of arts education programming and artistic skills development.
+definition: Programs and activities intended to provide opportunities in the field
+  of arts education programming and artistic skills development.
 focus_area: Promotion and Appreciation
 largest_program:
   expenditure_amount: 69971857.32

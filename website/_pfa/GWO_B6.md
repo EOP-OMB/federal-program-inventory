@@ -1,7 +1,7 @@
 ---
 category: Business and Commerce
-definition: Programs and activities supporting the creation of new jobs, workforce
-  participation, or pathways to sustained or gainful employment.
+definition: Programs and activities intended to support the creation of new jobs,
+  workforce participation, or pathways to sustained or gainful employment.
 focus_area: Economic Development
 largest_program:
   expenditure_amount: 49642920.0

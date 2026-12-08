@@ -47,7 +47,7 @@ outlays: null
 permalink: /program/TC.109.html
 pfa:
   permalink: /pfa/GWO_G3
-  pfa: School Safety and Learning Quality
+  pfa: School Safety and Facilities
 popular_name: ''
 program_type: tax_expenditure
 results: []

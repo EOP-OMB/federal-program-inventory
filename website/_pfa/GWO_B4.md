@@ -1,7 +1,7 @@
 ---
 category: Business and Commerce
-definition: Programs and activities supporting compliance efforts with U.S. trade
-  laws and regulations.
+definition: Programs and activities intended to support compliance efforts with U.S.
+  trade laws and regulations.
 focus_area: Economic Development
 largest_program:
   expenditure_amount: 0.0

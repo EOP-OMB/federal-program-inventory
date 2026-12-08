@@ -1,9 +1,9 @@
 ---
 category: Education
-definition: Programs and activities supporting the successful completion of degrees,
-  certificates, or credentials / skills programs in the science, technology, engineering
-  or mathematics-related career fields.
-focus_area: STEM Education
+definition: Programs and activities intended to support the successful completion
+  of degrees, certificates, or credentials / skills programs in the science, technology,
+  engineering or mathematics-related career fields.
+focus_area: Post–Secondary Education
 largest_program:
   expenditure_amount: 1437374721.0
   name: STEM Education (formerly Education and Human Resources)
@@ -14,9 +14,9 @@ smallest_program:
   expenditure_amount: -506823.79
   name: Capacity Building for Non-Land Grant Colleges of Agriculture (NLGCA)
   permalink: /program/10.326
-title: Completion of STEM Degrees, Certificates, Credentialing, and Training
+title: STEM Degrees, Certificates, Credentialing, and Training
 total_agencies: 10
-total_expenditure: 1639724169.13
+total_expenditure: 1623420143.37
 where_used:
 - agency: Department of the Interior
   expenditure_amount: 47000.0
@@ -90,11 +90,6 @@ where_used:
   name: Educational Partnership Program
   permalink: /program/11.481
   program_type: assistance_listing
-- agency: Department of Agriculture
-  expenditure_amount: 4794775.89
-  name: Equipment Grants Program (EGP)
-  permalink: /program/10.519
-  program_type: assistance_listing
 - agency: Department of Transportation
   expenditure_amount: 0.0
   name: Highway Training & Education Research Fellowships 504(c)
@@ -104,6 +99,11 @@ where_used:
   expenditure_amount: 0.0
   name: Intramural Research Training Award
   permalink: /program/93.140
+  program_type: assistance_listing
+- agency: Department of Defense
+  expenditure_amount: 178293.0
+  name: Mathematical Sciences Grants
+  permalink: /program/12.901
   program_type: assistance_listing
 - agency: Department of Health and Human Services
   expenditure_amount: 0.0
@@ -217,10 +217,11 @@ where_used:
     Transfer (STTR) Program
   permalink: /program/10.212
   program_type: assistance_listing
-- agency: Department of Agriculture
-  expenditure_amount: 27343657.42
-  name: Specialty Crop Research Initiative
-  permalink: /program/10.309
+- agency: Department of Commerce
+  expenditure_amount: 0.0
+  name: Standards Coordination Office Curricula Development Cooperative Agreement
+    Program
+  permalink: /program/11.057
   program_type: assistance_listing
 - agency: Department of Transportation
   expenditure_amount: 89670521.17
@@ -233,6 +234,11 @@ where_used:
     (TETDDP) 504(f)
   permalink: /program/20.297
   program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: 5146006.26
+  name: Tribal Colleges Education Equity Grants
+  permalink: /program/10.221
+  program_type: assistance_listing
 - agency: Department of Transportation
   expenditure_amount: 81006.0
   name: U.S. Merchant Marine Academy
@@ -242,6 +248,11 @@ where_used:
   expenditure_amount: 0.0
   name: U.S. Nuclear Regulatory Commission Minority Serving Institutions Program (MSIP)
   permalink: /program/77.007
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: 10510108.29
+  name: Veterinary Medicine Loan Repayment Program
+  permalink: /program/10.313
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: 1825187.38

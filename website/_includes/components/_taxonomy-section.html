@@ -1,16 +1,33 @@
-<h2 id="fpi-taxonomy">FPI Taxonomy</h2>
-<div class="usa-prose">
-  <p>
-    The FPI Taxonomy is a classification system designed to provide a more systematic framework for logically organizing
-    Federal programs and the information associated with those programs. Components of the classification system include
-    Categories, Sub-Categories, Government-wide Objectives, and Program Outcomes. There are currently 123
-    Government-wide Objectives in the taxonomy. Each program in the FPI is mapped to a Government-wide Objective, and up
-    to three Program Outcome(s) to which they are best aligned. A small number of GWOs are currently not mapped to any
-    programs. Click below to explore the program alignments.
-  </p>
-</div>
+{% assign taxonomy_categories = page.categories %}
+{% assign taxonomy_pfa_options = page.pfa_options %}
+{% unless taxonomy_pfa_options %}
+  {% for site_page in site.pages %}
+    {% if site_page.permalink == "/about/taxonomy" or site_page.url == "/about/taxonomy" or site_page.url == "/about/taxonomy/" %}
+      {% assign taxonomy_categories = site_page.categories %}
+      {% assign taxonomy_pfa_options = site_page.pfa_options %}
+    {% endif %}
+  {% endfor %}
+{% endunless %}
+<div class="taxonomy-intro">
+  <div class="taxonomy-intro__copy">
+    <div class="usa-prose">
+      <p>
+        The FPI Taxonomy is a classification system designed to provide a more systematic framework for logically organizing and
+        comparing Federal programs and the information associated with those programs. Components of the classification system
+        include Categories, Sub-Categories, and Program Focus Areas.
+      </p>
+    </div>
+    <div class="usa-prose">
+      <p>
+        The taxonomy makes it easier to find programs that contribute to a common, shared purpose while improving public
+        understanding about what Federal programs currently operate, and how programs link to budget, performance, and other
+        information. These linkages also provide important context for agency activities. Each program in the FPI is mapped to
+        the Program Focus Area to which they are best aligned based on the program’s authorizing purpose.
+      </p>
+    </div>
+  </div>
 
-<div class="taxonomy-filters-section">
+  <div class="taxonomy-intro__filters">
   <div class="taxonomy-filter-panels" id="taxonomy-filter-panels">
     <div class="taxonomy-filter-column">
       <nav class="usa-sidenav">
@@ -35,7 +52,7 @@
                 </div>
               </div>
               <fieldset class="usa-fieldset taxonomy-filter-fieldset" id="taxonomy-categories-fieldset">
-                {% for category in page.categories %}
+                {% for category in taxonomy_categories %}
                 <div class="taxonomy-filter-option-row">
                   <div class="taxonomy-filter-option-spacer">
                     {% if category.sub_categories and category.sub_categories.size > 0 %}
@@ -97,33 +114,48 @@
       </button>
     </div>
   </div>
+  </div>
+</div>
+
+<div class="taxonomy-filters-section">
+  <section class="taxonomy-selected-filters" id="taxonomy-selected-filters" hidden>
+    <h3 class="taxonomy-selected-filters-heading" id="taxonomy-selected-filters-heading">Selected filters</h3>
+    <ul class="taxonomy-selected-filters-list" id="taxonomy-selected-filters-list"
+      aria-labelledby="taxonomy-selected-filters-heading"></ul>
+  </section>
 </div>
 
 <div class="taxonomy-pfa-section">
-  <table class="usa-table usa-table--striped width-full" id="taxonomy-pfa-table">
-    <caption class="usa-sr-only">Program focus areas and definitions</caption>
+  <table class="usa-table usa-table--striped usa-table--stacked width-full" id="taxonomy-pfa-table">
+    <caption class="usa-sr-only">Program focus areas, categories, and subcategories</caption>
     <thead>
       <tr>
-        <th data-column="title" scope="col" class="taxonomy-sortable-header" aria-sort="ascending">
+        {% assign table_headers = "title|Program Focus Area,category|Category,subcategory|Subcategory" | split: "," %}
+        {% for header in table_headers %}
+        {% assign header_parts = header | split: "|" %}
+        <th data-column="{{ header_parts[0] }}" scope="col" class="taxonomy-sortable-header"{% if forloop.first %} aria-sort="ascending"{% endif %}>
           <span class="header-text">
-            Government-wide Objective
-            <span class="taxonomy-sort-indicator" aria-hidden="true">▲</span>
+            {{ header_parts[1] }}
+            <svg viewBox="0 0 10 10" class="taxonomy-sort-indicator width-105 height-105 {% if forloop.first %}text-ink{% else %}text-base-light{% endif %} margin-left-1" style="transform: rotate({% if forloop.first %}0deg{% else %}180deg{% endif %}); transition: transform 0.2s;" aria-hidden="true">
+              <path d="M5 1 L9 8 L1 8 Z" fill="currentColor"></path>
+            </svg>
           </span>
         </th>
-        <th scope="col">Definition</th>
+        {% endfor %}
       </tr>
     </thead>
     <tbody id="taxonomy-pfa-table-body">
-      {% for pfa_item in page.pfa_options %}
+      {% for pfa_item in taxonomy_pfa_options %}
       <tr>
-        <td>
+        <td data-label="Program Focus Area">
           {% if pfa_item.permalink %}
             <a href="{{ pfa_item.permalink }}">{{ pfa_item.title }}</a>
           {% else %}
-            {{ pfa_item.title }}
+            <span>0</span>
           {% endif %}
         </td>
-        <td>{{ pfa_item.definition }}</td>
+        <td data-label="Category">{{ pfa_item.category }}</td>
+        <td data-label="Subcategory">{{ pfa_item.subcategory }}</td>
       </tr>
       {% endfor %}
     </tbody>
@@ -179,10 +211,11 @@
 </div>
 
 <div id="taxonomy-pfa-definition-source" class="taxonomy-hidden-source" aria-hidden="true">
-  {% for pfa_item in page.pfa_options %}
+  {% for pfa_item in taxonomy_pfa_options %}
   {% if pfa_item.title %}
   <span data-pfa="{{ pfa_item.title | escape }}"
-    data-definition="{{ pfa_item.definition | strip_html | normalize_whitespace | escape }}"
+    data-category="{{ pfa_item.category | escape }}"
+    data-subcategory="{{ pfa_item.subcategory | escape }}"
     data-permalink="{{ pfa_item.permalink | escape }}"></span>
   {% endif %}
   {% endfor %}

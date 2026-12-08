@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting public health through solid waste collection,
-  disposal, or recycling services.
+definition: Programs and activities intended to support public health through solid
+  waste collection, disposal, or recycling services.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 26619044.0

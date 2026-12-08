@@ -1,16 +1,15 @@
 ---
-agencies: '[{"title":"Department of Education","total_num_programs":80,"total_obs":90758759446.15999},{"title":"Department
+agencies: '[{"title":"Department of Education","total_num_programs":79,"total_obs":90758789886.59},{"title":"Department
   of the Treasury","total_num_programs":9,"total_obs":27390000000.0},{"title":"Department
-  of Health and Human Services","total_num_programs":31,"total_obs":22923111823.300003},{"title":"Department
+  of Health and Human Services","total_num_programs":30,"total_obs":22881925456.24},{"title":"Department
   of Veterans Affairs","total_num_programs":3,"total_obs":13387380988.0},{"title":"National
   Science Foundation","total_num_programs":1,"total_obs":1437374721.0},{"title":"Department
-  of the Interior","total_num_programs":20,"total_obs":955659461.75},{"title":"Department
-  of Defense","total_num_programs":9,"total_obs":256352070.38},{"title":"Corporation
-  for National and Community Service","total_num_programs":1,"total_obs":105346901.79},{"title":"Department
-  of Agriculture","total_num_programs":29,"total_obs":97575145.87999998},{"title":"Department
+  of the Interior","total_num_programs":19,"total_obs":955659461.75},{"title":"Department
+  of Defense","total_num_programs":8,"total_obs":92033000.5},{"title":"Department
   of Transportation","total_num_programs":6,"total_obs":89751527.17},{"title":"Department
+  of Agriculture","total_num_programs":19,"total_obs":55024726.54},{"title":"Department
   of Commerce","total_num_programs":6,"total_obs":43315501.37},{"title":"Environmental
-  Protection Agency","total_num_programs":2,"total_obs":5591730.0},{"title":"Nuclear
+  Protection Agency","total_num_programs":1,"total_obs":3220980.0},{"title":"Nuclear
   Regulatory Commission","total_num_programs":2,"total_obs":1345716.9},{"title":"National
   Endowment for the Humanities","total_num_programs":1,"total_obs":242316.6},{"title":"Department
   of Energy","total_num_programs":1,"total_obs":130699.16},{"title":"Office of the
@@ -19,42 +18,44 @@ agencies: '[{"title":"Department of Education","total_num_programs":80,"total_ob
   of State","total_num_programs":4,"total_obs":0.0},{"title":"Department of Homeland
   Security","total_num_programs":2,"total_obs":0.0},{"title":"Barry Goldwater Scholarship
   and Excellence in Education Fund","total_num_programs":1,"total_obs":0.0}]'
-applicant_types: '[{"title":"Other","total_num_programs":47},{"title":"State (includes
-  District of Columbia, public institutions of higher education and hospitals)","total_num_programs":47},{"title":"Private
+applicant_types: '[{"title":"State (includes District of Columbia, public institutions
+  of higher education and hospitals)","total_num_programs":46},{"title":"Private nonprofit
+  institution/organization (includes institutions of higher education and hospitals)","total_num_programs":44},{"title":"Public
   nonprofit institution/organization (includes institutions of higher education and
-  hospitals)","total_num_programs":45},{"title":"Public nonprofit institution/organization
-  (includes institutions of higher education and hospitals)","total_num_programs":43},{"title":"Local
+  hospitals)","total_num_programs":42},{"title":"Other","total_num_programs":41},{"title":"Local
   (includes State-designated Indian Tribes, excludes institutions of higher education
-  and hospitals","total_num_programs":35},{"title":"Nonprofit Organization","total_num_programs":34},{"title":"State","total_num_programs":29},{"title":"U.S.
-  State Government (including the District of Columbia)","total_num_programs":25},{"title":"Federally
-  Recognized Indian Tribal Governments","total_num_programs":24},{"title":"U.S. Territory
-  (or Possession) Government (including freely-associated states)","total_num_programs":23},{"title":"Federally
-  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":20},{"title":"Not-for-Profit
-  Organization","total_num_programs":20},{"title":"For-Profit Organization","total_num_programs":17},{"title":"Other
-  public institution/organization","total_num_programs":16},{"title":"Tribal","total_num_programs":13},{"title":"Indian/Native
-  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":11},{"title":"Local","total_num_programs":11},{"title":"County
+  and hospitals","total_num_programs":35},{"title":"Nonprofit Organization","total_num_programs":28},{"title":"State","total_num_programs":27},{"title":"Federally
+  Recognized Indian Tribal Governments","total_num_programs":23},{"title":"U.S. State
+  Government (including the District of Columbia)","total_num_programs":21},{"title":"Not-for-Profit
+  Organization","total_num_programs":20},{"title":"U.S. Territory (or Possession)
+  Government (including freely-associated states)","total_num_programs":20},{"title":"For-Profit
+  Organization","total_num_programs":17},{"title":"Federally Recognized Indian/Native
+  American/Alaska Native Tribal Government","total_num_programs":16},{"title":"Other
+  public institution/organization","total_num_programs":16},{"title":"Local","total_num_programs":11},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
-  with geographic regional control and authority)","total_num_programs":10},{"title":"Municipality
+  with geographic regional control and authority)","total_num_programs":10},{"title":"Tribal","total_num_programs":10},{"title":"Indian/Native
+  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":9},{"title":"Municipality
   or Township government (inclusive of cities, towns, boroughs (except in Alaska),
-  and villages)","total_num_programs":10},{"title":"U.S. Federal Government","total_num_programs":10},{"title":"Profit
-  organization","total_num_programs":9},{"title":"Sponsored organization","total_num_programs":9},{"title":"Other
-  private institutions/organizations","total_num_programs":8},{"title":"School District","total_num_programs":8},{"title":"Territorial","total_num_programs":8},{"title":"U.S.
+  and villages)","total_num_programs":9},{"title":"Profit organization","total_num_programs":9},{"title":"Sponsored
+  organization","total_num_programs":9},{"title":"U.S. Federal Government","total_num_programs":9},{"title":"Other
+  private institutions/organizations","total_num_programs":8},{"title":"Territorial","total_num_programs":8},{"title":"U.S.
   Territories and possessions (includes institutions of higher education and hospitals)","total_num_programs":8},{"title":"Unrestricted
   by Entity Type","total_num_programs":8},{"title":"Other Local Government Consortium,
   Regional Organization (Intrastate), or Other Local Government Combination","total_num_programs":7},{"title":"Quasi-public
-  nonprofit institution/organization","total_num_programs":7},{"title":"Native American
-  Organizations (includes Indian groups, cooperatives, corporations, partnerships,
-  associations)","total_num_programs":6},{"title":"Small Business Person","total_num_programs":6},{"title":"Specialized
-  group (e.g. health professionals, students, veterans)","total_num_programs":6},{"title":"Unrestricted
+  nonprofit institution/organization","total_num_programs":6},{"title":"School District","total_num_programs":6},{"title":"Small
+  Business Person","total_num_programs":6},{"title":"Specialized group (e.g. health
+  professionals, students, veterans)","total_num_programs":6},{"title":"Unrestricted
   by Individual Type","total_num_programs":6},{"title":"Federal","total_num_programs":5},{"title":"Individual/Family","total_num_programs":5},{"title":"International
-  Organization","total_num_programs":5},{"title":"Small business (less than 500 employees)","total_num_programs":5},{"title":"Department
-  or Agency of a U.S. State Government","total_num_programs":4},{"title":"Department
-  or Agency of a U.S. Territorial Government","total_num_programs":4},{"title":"Veteran
-  (including dependents)","total_num_programs":4},{"title":"Interstate Organization","total_num_programs":3},{"title":"Minority
+  Organization","total_num_programs":5},{"title":"Native American Organizations (includes
+  Indian groups, cooperatives, corporations, partnerships, associations)","total_num_programs":5},{"title":"Small
+  business (less than 500 employees)","total_num_programs":5},{"title":"Veteran (including
+  dependents)","total_num_programs":4},{"title":"Interstate Organization","total_num_programs":3},{"title":"Minority
   group","total_num_programs":3},{"title":"Public Housing Authority","total_num_programs":3},{"title":"School
   District Government","total_num_programs":3},{"title":"Tribally Designated Housing
   Authority","total_num_programs":3},{"title":"Active-Duty Service Person (including
-  dependents","total_num_programs":2},{"title":"Builder/Contractor/Developer","total_num_programs":2},{"title":"Farmworker","total_num_programs":2},{"title":"Intrastate","total_num_programs":2},{"title":"Reservist
+  dependents","total_num_programs":2},{"title":"Builder/Contractor/Developer","total_num_programs":2},{"title":"Department
+  or Agency of a U.S. State Government","total_num_programs":2},{"title":"Department
+  or Agency of a U.S. Territorial Government","total_num_programs":2},{"title":"Farmworker","total_num_programs":2},{"title":"Intrastate","total_num_programs":2},{"title":"Reservist
   (including dependents)","total_num_programs":2},{"title":"U.S. Territories and possessions","total_num_programs":2},{"title":"For-Profit
   Organization (Other than Small Business)","total_num_programs":1},{"title":"Foreign
   Non-Government Nonprofit Organization","total_num_programs":1},{"title":"Foreign
@@ -103,21 +104,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -217,7 +216,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -232,15 +231,14 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/education
-sub_cats: '[{"title":"Early Childhood Education and Childcare","permalink":"/category/education/early-childhood-education-and-childcare","total_num_programs":10,"total_obs":27511261106.36},{"title":"Educational
-  Environments","permalink":"/category/education/educational-environments","total_num_programs":45,"total_obs":21717240849.899998},{"title":"K\u201312
-  Education","permalink":"/category/education/k-12-education","total_num_programs":42,"total_obs":27741012299.029995},{"title":"Post\u2013Secondary
-  Education","permalink":"/category/education/post-secondary-education","total_num_programs":52,"total_obs":78756847004.57},{"title":"STEM
-  Education","permalink":"/category/education/stem-education","total_num_programs":62,"total_obs":1725576789.6000004}]'
+sub_cats: '[{"title":"Early Learning and Childcare","permalink":"/category/education/early-learning-and-childcare","total_num_programs":10,"total_obs":27511261106.36},{"title":"Educational
+  Environments","permalink":"/category/education/educational-environments","total_num_programs":45,"total_obs":25356209657.68},{"title":"K\u201312
+  Education","permalink":"/category/education/k-12-education","total_num_programs":45,"total_obs":24900746965.259995},{"title":"Post\u2013Secondary
+  Education","permalink":"/category/education/post-secondary-education","total_num_programs":95,"total_obs":79327977252.52}]'
 title: Education
-total_num_agencies: 20
+total_num_agencies: 19
 total_num_applicant_types: 72
-total_num_programs: 211
-total_num_sub_cats: 5
-total_obs: 157451938049.46002
+total_num_programs: 195
+total_num_sub_cats: 4
+total_obs: 157096194981.82
 ---

@@ -1,6 +1,7 @@
 ---
 category: Transportation
-definition: Programs and activities supporting aviation systems, networks, or infrastructure.
+definition: Programs and activities intended to support aviation systems, networks,
+  or infrastructure.
 focus_area: Air Transportation
 largest_program:
   expenditure_amount: 8887716110.25

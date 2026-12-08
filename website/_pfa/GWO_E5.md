@@ -1,6 +1,6 @@
 ---
 category: Arts and Humanities
-definition: Programs and activities supporting public engagement and participation
+definition: Programs and activities intended to support public engagement and participation
   with cultural institutions.
 focus_area: Promotion and Appreciation
 largest_program:

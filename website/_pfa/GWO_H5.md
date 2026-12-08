@@ -1,7 +1,7 @@
 ---
 category: Employment and Labor
-definition: Programs and activities supporting opportunities for volunteer or civic
-  participation to build skills and connect to career pathways.
+definition: Programs and activities intended to support volunteer or civic participation
+  to build skills and connect to career pathways.
 focus_area: Workforce Development
 largest_program:
   expenditure_amount: 399080125.44
@@ -13,7 +13,7 @@ smallest_program:
   expenditure_amount: -2330371.55
   name: AmeriCorps Seniors Senior Demonstration Program (FGP) 94.017
   permalink: /program/94.017
-title: Service and Civic Engagement Workforce
+title: Civic Engagement
 total_agencies: 5
 total_expenditure: 652377963.48
 where_used:

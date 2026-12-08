@@ -1,7 +1,7 @@
 ---
 category: Natural Resources
-definition: Programs and activities supporting the protection, restoration, biodiversity,
-  or management of natural habitats or ecosystems.
+definition: Programs and activities intended to support the protection, restoration,
+  biodiversity, or management of natural habitats or ecosystems.
 focus_area: Conservation and Land Management
 largest_program:
   expenditure_amount: 234252981.0
@@ -31,6 +31,11 @@ where_used:
   expenditure_amount: 6318483.63
   name: Community Forest and Open Space Conservation Program (CFP)
   permalink: /program/10.689
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: 0.0
+  name: Conservation Outreach, Education and Technical Assistance
+  permalink: /program/10.938
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: 148690603.65

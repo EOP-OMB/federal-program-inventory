@@ -1,7 +1,7 @@
 ---
 category: Environmental Quality
-definition: Programs and activities for reducing risks to people, ecosystems, or communities
-  from pollutants and other environmental hazards.
+definition: Programs and activities intended to reduce risks from pollutants and other
+  environmental hazards.
 focus_area: Pollution Control and Abatement
 largest_program:
   expenditure_amount: 1018000731.77

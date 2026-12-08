@@ -1,32 +1,33 @@
 ---
-agencies: '[{"title":"Department of State","total_num_programs":13,"total_obs":348943084.01},{"title":"Department
+agencies: '[{"title":"Department of Health and Human Services","total_num_programs":1,"total_obs":1238343366.96},{"title":"Department
+  of State","total_num_programs":13,"total_obs":348943084.01},{"title":"Department
   of Labor","total_num_programs":1,"total_obs":23246431.33},{"title":"Department of
   Energy","total_num_programs":2,"total_obs":9354092.79},{"title":"Department of Justice","total_num_programs":1,"total_obs":0.0},{"title":"Department
   of Homeland Security","total_num_programs":3,"total_obs":-887448613.94}]'
 applicant_types: '[{"title":"Public nonprofit institution/organization (includes institutions
   of higher education and hospitals)","total_num_programs":9},{"title":"Nonprofit
-  Organization","total_num_programs":7},{"title":"Private nonprofit institution/organization
-  (includes institutions of higher education and hospitals)","total_num_programs":7},{"title":"Other
-  public institution/organization","total_num_programs":6},{"title":"For-Profit Organization","total_num_programs":5},{"title":"International
+  Organization","total_num_programs":8},{"title":"Private nonprofit institution/organization
+  (includes institutions of higher education and hospitals)","total_num_programs":7},{"title":"For-Profit
+  Organization","total_num_programs":6},{"title":"Other public institution/organization","total_num_programs":6},{"title":"International
   Organization","total_num_programs":5},{"title":"Non-Government - General","total_num_programs":5},{"title":"Foreign
-  Non-Government Nonprofit Organization","total_num_programs":4},{"title":"Quasi-public
-  nonprofit institution/organization","total_num_programs":4},{"title":"Foreign Non-Government
-  Not-for-Profit Organization","total_num_programs":3},{"title":"Not-for-Profit Organization","total_num_programs":3},{"title":"Other","total_num_programs":3},{"title":"Other
-  private institutions/organizations","total_num_programs":3},{"title":"Profit organization","total_num_programs":3},{"title":"Small
-  business (less than 500 employees)","total_num_programs":2},{"title":"State","total_num_programs":2},{"title":"U.S.
-  Federal Government","total_num_programs":2},{"title":"U.S. State Government (including
-  the District of Columbia)","total_num_programs":2},{"title":"Anyone/general public","total_num_programs":1},{"title":"Department
+  Non-Government Nonprofit Organization","total_num_programs":4},{"title":"Not-for-Profit
+  Organization","total_num_programs":4},{"title":"Quasi-public nonprofit institution/organization","total_num_programs":4},{"title":"Foreign
+  Non-Government Not-for-Profit Organization","total_num_programs":3},{"title":"Other","total_num_programs":3},{"title":"Other
+  private institutions/organizations","total_num_programs":3},{"title":"Profit organization","total_num_programs":3},{"title":"State","total_num_programs":3},{"title":"Small
+  business (less than 500 employees)","total_num_programs":2},{"title":"U.S. Federal
+  Government","total_num_programs":2},{"title":"U.S. State Government (including the
+  District of Columbia)","total_num_programs":2},{"title":"Anyone/general public","total_num_programs":1},{"title":"Department
   or Agency of a U.S. State Government","total_num_programs":1},{"title":"Federally
   Recognized Indian Tribal Governments","total_num_programs":1},{"title":"Foreign
   Government","total_num_programs":1},{"title":"Foreign Non-Governmental For-Profit
-  Organization","total_num_programs":1},{"title":"Individual/Family","total_num_programs":1},{"title":"Local
+  Organization","total_num_programs":1},{"title":"Individual/Family","total_num_programs":1},{"title":"Local","total_num_programs":1},{"title":"Local
   (includes State-designated Indian Tribes, excludes institutions of higher education
   and hospitals","total_num_programs":1},{"title":"Non-domestic (non-US) Entity","total_num_programs":1},{"title":"Nonprofit
   with 501C3 IRS Status (Other than Institution of Higher Education)","total_num_programs":1},{"title":"Nonprofit
   without 501C3 IRS Status (Other than Institution of Higher Education)","total_num_programs":1},{"title":"Small
   Business Person","total_num_programs":1},{"title":"Specialized group (e.g. health
   professionals, students, veterans)","total_num_programs":1},{"title":"State (includes
-  District of Columbia, public institutions of higher education and hospitals)","total_num_programs":1},{"title":"U.S.
+  District of Columbia, public institutions of higher education and hospitals)","total_num_programs":1},{"title":"Tribal","total_num_programs":1},{"title":"U.S.
   Territories and possessions (includes institutions of higher education and hospitals)","total_num_programs":1},{"title":"U.S.
   Territory (or Possession) Government (including freely-associated states)","total_num_programs":1},{"title":"Unrestricted
   by Entity Type","total_num_programs":1},{"title":"Unrestricted by Individual Type","total_num_programs":1}]'
@@ -71,21 +72,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -185,7 +184,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -202,8 +201,10 @@ fiscal_year: '2025'
 parent_permalink: /category/law--justice--and-legal-services
 parent_title: Law, Justice, and Legal Services
 permalink: /category/law--justice--and-legal-services/border-security
-programs: '[{"cfda":"19.800","permalink":"/program/19.800","title":"Weapons Removal
-  and Abatement","popular_name":"(PM/WRA)","agency":"Department of State","total_obs":170186419.63,"program_type":"assistance_listing"},{"cfda":"19.019","permalink":"/program/19.019","title":"International
+programs: '[{"cfda":"93.676","permalink":"/program/93.676","title":"Unaccompanied
+  Alien Children Program","popular_name":"Unaccompanied Alien Children Bureau","agency":"Department
+  of Health and Human Services","total_obs":1238343366.96,"program_type":"assistance_listing"},{"cfda":"19.800","permalink":"/program/19.800","title":"Weapons
+  Removal and Abatement","popular_name":"(PM/WRA)","agency":"Department of State","total_obs":170186419.63,"program_type":"assistance_listing"},{"cfda":"19.019","permalink":"/program/19.019","title":"International
   Programs to Combat Human Trafficking","popular_name":"International Programs to
   Combat Human Trafficking","agency":"Department of State","total_obs":53032758.0,"program_type":"assistance_listing"},{"cfda":"19.018","permalink":"/program/19.018","title":"Resettlement
   Support Centers (RSCs) for U.S. Refugee Resettlement","popular_name":null,"agency":"Department
@@ -235,8 +236,8 @@ programs: '[{"cfda":"19.800","permalink":"/program/19.800","title":"Weapons Remo
   Border Security (EXBS) Program","agency":"Department of State","total_obs":-8699171.42,"program_type":"assistance_listing"},{"cfda":"97.141","permalink":"/program/97.141","title":"Shelter
   and Services Program","popular_name":null,"agency":"Department of Homeland Security","total_obs":-887448613.94,"program_type":"assistance_listing"}]'
 title: Border Security
-total_num_agencies: 5
-total_num_applicant_types: 44
-total_num_programs: 20
-total_obs: -505905005.81
+total_num_agencies: 6
+total_num_applicant_types: 46
+total_num_programs: 21
+total_obs: 732438361.1500001
 ---

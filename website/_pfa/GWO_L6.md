@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting mental and behavioral health or psychological
-  well-being.
+definition: Programs and activities intended to support mental and behavioral health
+  or psychological well-being.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 684457513.4

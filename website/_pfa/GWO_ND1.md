@@ -1,7 +1,7 @@
 ---
 category: National Defense
-definition: Programs and activities encompassing skills training or educational activities
-  that advance the readiness or enrichment of the U.S. military.
+definition: Programs and activities intended to focus on skills training or educational
+  activities that advance the readiness or enrichment of the U.S. military.
 focus_area: Military Personnel and Readiness
 largest_program:
   expenditure_amount: 117388258.0

@@ -1,7 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities supporting operational capacity of law enforcement
-  to prevent, respond to, or recover from public safety threats.
+definition: Programs and activities intended to improve the operational capacity of
+  law enforcement to prevent, respond to, or recover from public safety threats.
 focus_area: Law Enforcement Support
 largest_program:
   expenditure_amount: 608400000.0

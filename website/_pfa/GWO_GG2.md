@@ -1,7 +1,7 @@
 ---
 category: General Government
-definition: Programs and activities ensuring the timely payment of interest to holders
-  of U.S. public debt.
+definition: Programs and activities intended to ensure the timely payment of interest
+  to holders of U.S. public debt.
 focus_area: Debt Service
 largest_program:
   expenditure_amount: 1215613829754.0

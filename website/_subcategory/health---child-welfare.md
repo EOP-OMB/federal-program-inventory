@@ -1,20 +1,19 @@
 ---
-agencies: '[{"title":"Department of Health and Human Services","total_num_programs":20,"total_obs":9651958043.57},{"title":"Department
-  of the Treasury","total_num_programs":3,"total_obs":2090000000.0},{"title":"Department
+agencies: '[{"title":"Department of Health and Human Services","total_num_programs":20,"total_obs":8454801043.67},{"title":"Department
+  of the Treasury","total_num_programs":3,"total_obs":2090000000.0},{"title":"Corporation
+  for National and Community Service","total_num_programs":1,"total_obs":105346901.79},{"title":"Department
   of the Interior","total_num_programs":1,"total_obs":12015227.52},{"title":"Department
   of Agriculture","total_num_programs":1,"total_obs":0.0}]'
 applicant_types: '[{"title":"State","total_num_programs":19},{"title":"Federally Recognized
-  Indian/Native American/Alaska Native Tribal Government","total_num_programs":13},{"title":"U.S.
-  Territory (or Possession) Government (including freely-associated states)","total_num_programs":9},{"title":"Local","total_num_programs":5},{"title":"Nonprofit
-  Organization","total_num_programs":3},{"title":"Tribal","total_num_programs":3},{"title":"Not-for-Profit
-  Organization","total_num_programs":2},{"title":"Other","total_num_programs":2},{"title":"Department
+  Indian/Native American/Alaska Native Tribal Government","total_num_programs":15},{"title":"U.S.
+  Territory (or Possession) Government (including freely-associated states)","total_num_programs":11},{"title":"Local","total_num_programs":4},{"title":"Nonprofit
+  Organization","total_num_programs":3},{"title":"Other","total_num_programs":3},{"title":"Tribal","total_num_programs":3},{"title":"Indian/Native
+  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":2},{"title":"U.S.
+  State Government (including the District of Columbia)","total_num_programs":2},{"title":"Department
   or Agency of a U.S. State Government","total_num_programs":1},{"title":"Federally
-  Recognized Indian Tribal Governments","total_num_programs":1},{"title":"For-Profit
-  Organization","total_num_programs":1},{"title":"Indian/Native American/Alaska Native
-  Tribal Government (Other than Federally Recognized)","total_num_programs":1},{"title":"Native
-  American Organizations (includes Indian groups, cooperatives, corporations, partnerships,
-  associations)","total_num_programs":1},{"title":"U.S. State Government (including
-  the District of Columbia)","total_num_programs":1}]'
+  Recognized Indian Tribal Governments","total_num_programs":1},{"title":"Native American
+  Organizations (includes Indian groups, cooperatives, corporations, partnerships,
+  associations)","total_num_programs":1},{"title":"Not-for-Profit Organization","total_num_programs":1}]'
 categories_subcategories:
 - permalink: /category/agricultural
   subcategories:
@@ -56,21 +55,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -170,7 +167,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -190,9 +187,7 @@ permalink: /category/health/child-welfare
 programs: '[{"cfda":"93.658","permalink":"/program/93.658","title":"Foster Care Title
   IV-E","popular_name":"Title IV-E Foster Care","agency":"Department of Health and
   Human Services","total_obs":4014702859.04,"program_type":"assistance_listing"},{"cfda":"93.659","permalink":"/program/93.659","title":"Adoption
-  Assistance","popular_name":null,"agency":"Department of Health and Human Services","total_obs":3066687295.17,"program_type":"assistance_listing"},{"cfda":"93.676","permalink":"/program/93.676","title":"Unaccompanied
-  Alien Children Program","popular_name":"Unaccompanied Alien Children Bureau","agency":"Department
-  of Health and Human Services","total_obs":1238343366.96,"program_type":"assistance_listing"},{"cfda":"TC.126","permalink":"/program/TC.126","title":"Exclusion
+  Assistance","popular_name":null,"agency":"Department of Health and Human Services","total_obs":3066687295.17,"program_type":"assistance_listing"},{"cfda":"TC.126","permalink":"/program/TC.126","title":"Exclusion
   of certain foster care payments","popular_name":null,"agency":"Department of the
   Treasury","total_obs":1000000000.0,"program_type":"tax_expenditure"},{"cfda":"TC.120","permalink":"/program/TC.120","title":"Assistance
   for adopted foster children","popular_name":null,"agency":"Department of the Treasury","total_obs":700000000.0,"program_type":"tax_expenditure"},{"cfda":"TC.121","permalink":"/program/TC.121","title":"Adoption
@@ -203,11 +198,16 @@ programs: '[{"cfda":"93.658","permalink":"/program/93.658","title":"Foster Care 
   of Health and Human Services","total_obs":258898742.79,"program_type":"assistance_listing"},{"cfda":"93.090","permalink":"/program/93.090","title":"Guardianship
   Assistance","popular_name":null,"agency":"Department of Health and Human Services","total_obs":256957577.94,"program_type":"assistance_listing"},{"cfda":"93.472","permalink":"/program/93.472","title":"Title
   IV-E Prevention Program","popular_name":"Title IV-E Prevention Services","agency":"Department
-  of Health and Human Services","total_obs":150637466.0,"program_type":"assistance_listing"},{"cfda":"93.669","permalink":"/program/93.669","title":"Child
+  of Health and Human Services","total_obs":150637466.0,"program_type":"assistance_listing"},{"cfda":"94.011","permalink":"/program/94.011","title":"AmeriCorps
+  Seniors Foster Grandparent Program (FGP) 94.011","popular_name":"AmeriCorps Seniors
+  Foster Grandparent Program (FGP) 94.011","agency":"Corporation for National and
+  Community Service","total_obs":105346901.79,"program_type":"assistance_listing"},{"cfda":"93.669","permalink":"/program/93.669","title":"Child
   Abuse and Neglect State Grants","popular_name":"CAPTA State Grants","agency":"Department
   of Health and Human Services","total_obs":100899622.3,"program_type":"assistance_listing"},{"cfda":"93.590","permalink":"/program/93.590","title":"Community-Based
   Child Abuse Prevention Grants","popular_name":null,"agency":"Department of Health
-  and Human Services","total_obs":67916596.34,"program_type":"assistance_listing"},{"cfda":"93.603","permalink":"/program/93.603","title":"Adoption
+  and Human Services","total_obs":67916596.34,"program_type":"assistance_listing"},{"cfda":"93.599","permalink":"/program/93.599","title":"Chafee
+  Education and Training Vouchers Program (ETV)","popular_name":null,"agency":"Department
+  of Health and Human Services","total_obs":41186367.06,"program_type":"assistance_listing"},{"cfda":"93.603","permalink":"/program/93.603","title":"Adoption
   and Legal Guardianship Incentive Payments Program","popular_name":"Adoption and
   Legal Guardianship Incentive Payments, ALGIPP","agency":"Department of Health and
   Human Services","total_obs":37362780.05,"program_type":"assistance_listing"},{"cfda":"93.652","permalink":"/program/93.652","title":"Adoption
@@ -234,8 +234,8 @@ programs: '[{"cfda":"93.658","permalink":"/program/93.658","title":"Foster Care 
   of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.605","permalink":"/program/93.605","title":"Kinship
   Navigators","popular_name":null,"agency":"Department of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"}]'
 title: Child Welfare
-total_num_agencies: 4
-total_num_applicant_types: 15
-total_num_programs: 25
-total_obs: 11753973271.09
+total_num_agencies: 5
+total_num_applicant_types: 14
+total_num_programs: 26
+total_obs: 10662163172.98
 ---

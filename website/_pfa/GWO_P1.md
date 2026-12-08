@@ -1,7 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities focusing on forensic science techniques that are
-  applied in investigations or legal proceedings.
+definition: Programs and activities intended to improve forensic science techniques
+  that are applied in investigations or legal proceedings.
 focus_area: Law Enforcement Support
 largest_program:
   expenditure_amount: 42915872.78

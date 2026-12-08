@@ -133,14 +133,18 @@ Automated tests run in the `cypress` container.
 
 ## About
 
-- [ ] About terms full page screenshot
-- [ ] About terms nav responsiveness
-- [ ] About FPI full page screenshot
+- [ ] About navigation switches Overview, Timeline, Terms and Concepts, Datasets, and Taxonomy
+- [ ] About overview full page screenshot
+- [ ] About nav responsiveness
+- [ ] About timeline full page screenshot
+- [ ] About terms and concepts full page screenshot
+- [ ] About datasets full page screenshot
 - [ ] About download table files download successfully
 - [ ] Taxonomy full page snapshot
 - [ ] Taxonomy full page snapshot on mobile
 - [ ] Taxonomy default load shows the first page in ascending order
 - [ ] Taxonomy sorting toggles descending order without changing the result count
+- [ ] Taxonomy category and subcategory columns sort and show the indicator
 - [ ] Taxonomy pagination advances to the remaining rows
 - [ ] Taxonomy category filter keeps only mapped objectives
 - [ ] Taxonomy unmapped category shows the empty-filter state
@@ -153,11 +157,11 @@ Automated tests run in the `cypress` container.
 - [ ] External link uses the accessible new-tab pattern
 - [ ] Sortable table defaults to amount descending and keeps the total last
 - [ ] No page contains "Expended so far this year"
-- [ ] 508 scan of core pages (`/`, `/search`, `/about/fpi`, `/about/terms`, `/about/taxonomy`, `/category`)
+- [ ] 508 scan of core pages (`/`, `/search`, `/about/fpi`, `/category`)
 - [ ] 508 scan of Cypress fixture pages
 - [ ] 508 scan of program tabs
 - [ ] 508 scan of search with expanded filters
-- [ ] 508 scan of mobile nav with About submenu expanded
+- [ ] 508 scan of mobile nav with About the FPI link
 - [ ] 508 scan of taxonomy filters, sort, and pagination
 - [ ] 508 scan of subcategory table mode radios
 - [ ] 508 scan of homepage spending tooltip open state

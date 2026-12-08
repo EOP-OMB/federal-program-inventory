@@ -1,7 +1,7 @@
 ---
 category: International Affairs
-definition: Programs and activities supporting the delivery of humanitarian aid or
-  development assistance.
+definition: Programs and activities intended to support the delivery of humanitarian
+  aid or development assistance.
 focus_area: International Relations and Foreign Affairs
 largest_program:
   expenditure_amount: 1630789287.36

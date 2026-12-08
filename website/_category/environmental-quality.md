@@ -3,14 +3,14 @@ agencies: '[{"title":"Environmental Protection Agency","total_num_programs":75,"
   of Energy","total_num_programs":11,"total_obs":2093646910.23},{"title":"Department
   of the Interior","total_num_programs":27,"total_obs":1702299057.65},{"title":"Department
   of Commerce","total_num_programs":8,"total_obs":190564857.55},{"title":"Department
-  of Agriculture","total_num_programs":10,"total_obs":121622815.36},{"title":"Department
+  of Agriculture","total_num_programs":11,"total_obs":125005712.37},{"title":"Department
   of Transportation","total_num_programs":14,"total_obs":48355398.38},{"title":"Department
   of Defense","total_num_programs":2,"total_obs":39826938.95},{"title":"Department
   of Health and Human Services","total_num_programs":2,"total_obs":22689629.41}]'
 applicant_types: '[{"title":"U.S. State Government (including the District of Columbia)","total_num_programs":70},{"title":"Federally
   Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":63},{"title":"U.S.
   Territory (or Possession) Government (including freely-associated states)","total_num_programs":55},{"title":"State","total_num_programs":46},{"title":"Nonprofit
-  Organization","total_num_programs":42},{"title":"Other","total_num_programs":25},{"title":"Local","total_num_programs":21},{"title":"State
+  Organization","total_num_programs":42},{"title":"Other","total_num_programs":26},{"title":"Local","total_num_programs":21},{"title":"State
   (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":19},{"title":"Public
   nonprofit institution/organization (includes institutions of higher education and
   hospitals)","total_num_programs":18},{"title":"Municipality or Township government
@@ -86,21 +86,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -200,7 +198,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -215,11 +213,11 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/environmental-quality
-sub_cats: '[{"title":"Pollution Control and Abatement","permalink":"/category/environmental-quality/pollution-control-and-abatement","total_num_programs":149,"total_obs":21417992837.52}]'
+sub_cats: '[{"title":"Pollution Control and Abatement","permalink":"/category/environmental-quality/pollution-control-and-abatement","total_num_programs":150,"total_obs":21421375734.53}]'
 title: Environmental Quality
 total_num_agencies: 8
 total_num_applicant_types: 66
-total_num_programs: 149
+total_num_programs: 150
 total_num_sub_cats: 1
-total_obs: 21417992837.52
+total_obs: 21421375734.53
 ---

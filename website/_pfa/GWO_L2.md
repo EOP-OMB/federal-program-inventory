@@ -1,6 +1,6 @@
 ---
 category: Health
-definition: Programs and activities supporting efforts to combat child abuse or neglect.
+definition: Programs and activities intended to combat child abuse or neglect.
 focus_area: Child Welfare
 largest_program:
   expenditure_amount: 4014702859.04

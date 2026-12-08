@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities reducing the incidence or impact of infectious
-  diseases through prevention and treatment.
+definition: Programs and activities intended to reduce the impact of infectious diseases
+  through prevention and treatment.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 876140652.81

@@ -44,7 +44,7 @@ outlays: null
 permalink: /program/TC.120.html
 pfa:
   permalink: /pfa/GWO_L1
-  pfa: Adoption and Foster-care Assistance Programs
+  pfa: Adoption and Foster-care Programs
 popular_name: ''
 program_type: tax_expenditure
 results: []
