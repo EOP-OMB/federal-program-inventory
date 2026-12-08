@@ -6,7 +6,7 @@ Use this checklist on the live Federal Program Inventory at [https://fpi.omb.gov
 
 - [ ] Open the [homepage](https://fpi.omb.gov/). Confirm the four headline numbers (programs, spending, agencies, and focus areas) are filled in and that the spending figure is labeled for the fiscal year shown on the page.
 - [ ] From the homepage, select **Explore programs**. Confirm the next page is Program Search and that it lists real programs rather than an error message.
-- [ ] From the homepage, select **About**. Confirm the next page is About the FPI and that it still describes SAM.gov and USAspending.gov as data sources.
+- [ ] From the homepage, select **About**. Confirm the next page is About the FPI and that continuing through Overview names SAM.gov and USAspending.gov as data sources.
 - [ ] From the homepage, follow the **Find programs**, **Explore spending**, and **Understand methodology** cards. Confirm they open Program Search, the category spending page, and About the FPI.
 
 ## Search (`/search`)
@@ -32,25 +32,25 @@ Use this checklist on the live Federal Program Inventory at [https://fpi.omb.gov
 
 ## About the FPI (`/about/fpi`)
 
-- [ ] Open [About the FPI](https://fpi.omb.gov/about/fpi). Confirm **What data is used for the FPI?** still names SAM.gov, USAspending.gov, and PaymentAccuracy.gov, and that the fiscal-year spending total in **What Federal programs are represented in the current FPI?** matches the homepage spending headline.
-- [ ] On About the FPI, open the most recent year in **FPI Timeline and Evolution**. Confirm that year describes the same completed fiscal year shown on the homepage and category pages.
+- [ ] Open [About the FPI](https://fpi.omb.gov/about/fpi) and continue through Overview until the completed-fiscal-year spending total is shown. Confirm that total matches the homepage spending headline and that SAM.gov, USAspending.gov, and PaymentAccuracy.gov are named as data sources.
+- [ ] On About the FPI, open **Timeline** and read **2026**. Confirm it describes an FPI update for the most recently completed fiscal year as FY 2026, and that January 2025, February 2024, and Fall 2023 stay together with their month and year labels.
 
-## Data, Terms & Concepts (`/about/terms`)
+## Datasets (on `/about/fpi`)
 
-- [ ] Open [Data, Terms & Concepts](https://fpi.omb.gov/about/terms). Confirm the Data Updates list includes a SAM.gov assistance-listings date and a USAspending.gov transaction date.
-- [ ] On that page, download the all-program data file. Confirm you can find **Supplemental Nutrition Assistance Program** / **10.551** in the file.
+- [ ] On [About the FPI](https://fpi.omb.gov/about/fpi), open **Datasets**. Confirm the pull-dates list includes a SAM.gov assistance-listings date and a USAspending.gov transaction date.
+- [ ] From that section, download the all-program data file. Confirm you can find **Supplemental Nutrition Assistance Program** / **10.551** in the file.
 
-## Taxonomy (`/about/taxonomy`)
+## Taxonomy (on `/about/fpi`)
 
-- [ ] Open the [FPI Taxonomy](https://fpi.omb.gov/about/taxonomy) page and find **Food and Nutrition Benefits**. Confirm the title and definition match the [Food and Nutrition Benefits](https://fpi.omb.gov/pfa/GWO_K3) government-wide objective page.
-- [ ] On the taxonomy page, limit the table to the **Food and Nutrition** category. Confirm **Food and Nutrition Benefits** remains in the results and still links to the same GWO page.
+- [ ] On [About the FPI](https://fpi.omb.gov/about/fpi), open **Taxonomy** and find **Food and Nutrition Benefits** in the Program Focus Area column. Confirm the title matches the [Food and Nutrition Benefits](https://fpi.omb.gov/pfa/GWO_K3) program focus area page, and that the Category and Subcategory columns list **Food and Nutrition** and **Food and Nutrition Assistance**.
+- [ ] In that Taxonomy section, open Categories | Subcategories and choose **Food and Nutrition**. Confirm **Food and Nutrition Benefits** remains in the results and still links to the same program focus area page.
 
 ## Program (`/program/<program>`)
 
 - [ ] Open the [Supplemental Nutrition Assistance Program (10.551)](https://fpi.omb.gov/program/10.551) page. Confirm the title, assistance listing number, Department of Agriculture / Food and Nutrition Service, and overview text match the [SNAP listing on SAM.gov](https://sam.gov/fal/b15e4e5eabfc4ee98249fec6d0044d3c/view).
 - [ ] On that SNAP page, note the latest fiscal-year spending on the Overview or Spending tab. Confirm it is in the same ballpark as the [SNAP results on USAspending.gov](https://www.usaspending.gov/search/?hash=468b38afca1a160cf891746a1cab58f1).
 - [ ] On that SNAP page, open the Spending tab’s improper-payment information. Confirm the program name and rate are consistent with the [SNAP entry on PaymentAccuracy.gov](https://paymentaccuracy.gov/program/usda-supplemental-nutrition-assistance-program).
-- [ ] On that SNAP page, check the Overview tab. Confirm the Program Focus Area is **Food and Nutrition Benefits** and that its link opens the matching GWO page, and that no program outcome is listed.
+- [ ] On that SNAP page, check the Overview tab. Confirm the Program Focus Area is **Food and Nutrition Benefits** and that its link opens the matching GWO page, and that the Results tab lists a 2025 program result for providing SNAP benefits to eligible recipients.
 - [ ] On that SNAP page, open the Authorization tab. Confirm the authorizing statutes are the same ones shown on the [SNAP listing on SAM.gov](https://sam.gov/fal/b15e4e5eabfc4ee98249fec6d0044d3c/view).
 
 ## Program focus area (`/pfa/<id>`)
@@ -61,5 +61,5 @@ Use this checklist on the live Federal Program Inventory at [https://fpi.omb.gov
 ## Shared
 
 - [ ] Review any recently changed features (see the automated tests for further guidance).
-- [ ] From any page, use the header links for **Program search**, **Explore FY … spending**, and **About the FPI** (including Data, Terms & Concepts and FPI Taxonomy). Confirm each link opens the matching page and that the fiscal year in the spending link matches the year shown on the homepage.
+- [ ] From any page, use the header links for **Program search**, **Explore FY … spending**, and **About the FPI**. Confirm each link opens the matching page and that the fiscal year in the spending link matches the year shown on the homepage.
 - [ ] On the homepage, a program page, and About the FPI, compare the fiscal year used for spending. Confirm all three pages describe the same completed fiscal year.

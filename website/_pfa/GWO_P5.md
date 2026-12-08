@@ -1,6 +1,6 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities focusing on lower reincarceration rates while
+definition: Programs and activities intended to lower reincarceration rates while
   supporting reentry or rehabilitation efforts.
 focus_area: Law Enforcement Support
 largest_program:

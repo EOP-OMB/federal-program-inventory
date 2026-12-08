@@ -1,8 +1,8 @@
 ---
 category: Science and Technology
-definition: Programs and activities supporting scientific research across disciplines
-  and sectors.
-focus_area: General science and basic research
+definition: Programs and activities intended to support scientific research across
+  disciplines and sectors.
+focus_area: General Science and Basic Research
 largest_program:
   expenditure_amount: 1654004887.0
   name: Mathematical and Physical Sciences

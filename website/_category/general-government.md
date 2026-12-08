@@ -53,21 +53,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -167,7 +165,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -182,14 +180,13 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/general-government
-sub_cats: '[{"title":"Central Personnel Management","permalink":"/category/general-government/central-personnel-management","total_num_programs":1,"total_obs":0.0},{"title":"Debt
-  Service","permalink":"/category/general-government/debt-service","total_num_programs":1,"total_obs":1215613829754.0},{"title":"Fees
+sub_cats: '[{"title":"Debt Service","permalink":"/category/general-government/debt-service","total_num_programs":1,"total_obs":1215613829754.0},{"title":"Fees
   and Receipts","permalink":"/category/general-government/fees-and-receipts","total_num_programs":12,"total_obs":0.0},{"title":"General
-  Property and Records Management","permalink":"/category/general-government/general-property-and-records-management","total_num_programs":3,"total_obs":0.0}]'
+  Property and Records Management","permalink":"/category/general-government/general-property-and-records-management","total_num_programs":4,"total_obs":0.0}]'
 title: General Government
 total_num_agencies: 4
 total_num_applicant_types: 16
 total_num_programs: 17
-total_num_sub_cats: 4
+total_num_sub_cats: 3
 total_obs: 1215613829754.0
 ---

@@ -1,7 +1,7 @@
 ---
 category: Income Security and Social Services
-definition: Programs and activities providing financial literacy knowledge, tools,
-  or skills.
+definition: Programs and activities intended to improve financial literacy knowledge,
+  tools, or skills.
 focus_area: Personal Financial Health
 largest_program:
   expenditure_amount: 4595909131.91
@@ -13,7 +13,7 @@ smallest_program:
   expenditure_amount: 438607.98
   name: Community Development Revolving Loan Fund Program for Credit Unions
   permalink: /program/44.002
-title: Personal Financial Responsibility
+title: Financial Independence
 total_agencies: 4
 total_expenditure: 4800092559.35
 where_used:

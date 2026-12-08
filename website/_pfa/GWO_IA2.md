@@ -1,6 +1,6 @@
 ---
 category: International Affairs
-definition: Programs and activities supporting international education, exchanges,
+definition: Programs and activities intended to support international education, exchanges,
   or cooperation between U.S. institutions and global partners.
 focus_area: International Relations and Foreign Affairs
 largest_program:

@@ -1,6 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities supporting or advocating for victims of crime.
+definition: Programs and activities intended to support or advocate for victims of
+  crime.
 focus_area: Law Enforcement Support
 largest_program:
   expenditure_amount: 1256708563.97

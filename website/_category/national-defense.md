@@ -80,21 +80,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -194,7 +192,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -210,11 +208,11 @@ categories_subcategories:
 fiscal_year: '2025'
 permalink: /category/national-defense
 sub_cats: '[{"title":"Defense Science and Technology","permalink":"/category/national-defense/defense-science-and-technology","total_num_programs":17,"total_obs":2809066189.75},{"title":"Military
-  Personnel and Readiness","permalink":"/category/national-defense/military-personnel-and-readiness","total_num_programs":523,"total_obs":128029141538.11005}]'
+  Personnel and Readiness","permalink":"/category/national-defense/military-personnel-and-readiness","total_num_programs":523,"total_obs":128029141538.11003}]'
 title: National Defense
 total_num_agencies: 7
 total_num_applicant_types: 50
 total_num_programs: 540
 total_num_sub_cats: 2
-total_obs: 130838207727.86005
+total_obs: 130838207727.86003
 ---

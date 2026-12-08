@@ -1,6 +1,5 @@
 ---
-layout: about-terms
+layout: redirect
 permalink: /about/terms
-pfa_count: 114
-title: FPI Data, Terms & Concepts
+redirect_to: "/about/fpi#terms"
 ---

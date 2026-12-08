@@ -1,12 +1,12 @@
 ---
 agencies: '[{"title":"Department of the Treasury","total_num_programs":25,"total_obs":56020000000.0},{"title":"Department
   of Energy","total_num_programs":20,"total_obs":19742423626.789997},{"title":"Department
-  of Agriculture","total_num_programs":14,"total_obs":8438946165.12},{"title":"Department
+  of Agriculture","total_num_programs":15,"total_obs":8441728042.88},{"title":"Department
   of Health and Human Services","total_num_programs":1,"total_obs":4099656365.0},{"title":"Department
   of Transportation","total_num_programs":7,"total_obs":654335153.89},{"title":"Department
   of the Interior","total_num_programs":10,"total_obs":133565285.07},{"title":"Nuclear
   Regulatory Commission","total_num_programs":1,"total_obs":140700.78}]'
-applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":13},{"title":"State
+applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":14},{"title":"State
   (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":13},{"title":"State","total_num_programs":12},{"title":"For-Profit
   Organization","total_num_programs":11},{"title":"Public nonprofit institution/organization
   (includes institutions of higher education and hospitals)","total_num_programs":10},{"title":"Other","total_num_programs":9},{"title":"Federally
@@ -87,21 +87,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -201,7 +199,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -216,11 +214,11 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/energy
-sub_cats: '[{"title":"Energy Supply","permalink":"/category/energy/energy-supply","total_num_programs":78,"total_obs":89089067296.65}]'
+sub_cats: '[{"title":"Energy Supply","permalink":"/category/energy/energy-supply","total_num_programs":79,"total_obs":89091849174.41}]'
 title: Energy
 total_num_agencies: 7
 total_num_applicant_types: 70
-total_num_programs: 78
+total_num_programs: 79
 total_num_sub_cats: 1
-total_obs: 89089067296.65
+total_obs: 89091849174.41
 ---

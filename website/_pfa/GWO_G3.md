@@ -1,7 +1,7 @@
 ---
 category: Education
-definition: Programs and activities for providing a safe, supportive, and high-quality
-  learning environment.
+definition: Programs and activities intended to provide high-quality learning environments
+  or facilities.
 focus_area: Educational Environments
 largest_program:
   expenditure_amount: 14075929514.16
@@ -10,27 +10,18 @@ largest_program:
 permalink: /pfa/GWO_G3
 pfa_id: GWO.G3
 smallest_program:
-  expenditure_amount: -1565675.42
-  name: Team Nutrition Grants
-  permalink: /program/10.574
-title: School Safety and Learning Quality
-total_agencies: 7
-total_expenditure: 21556998112.6
+  expenditure_amount: -122566.88
+  name: Resident Instruction, Agriculture, and Food Science Facilities and Equipment
+    Grants
+  permalink: /program/10.308
+title: School Safety and Facilities
+total_agencies: 6
+total_expenditure: 22822158348.26
 where_used:
 - agency: Department of the Interior
   expenditure_amount: 17050365.94
   name: Administrative Cost Grants for Indian Schools
   permalink: /program/15.046
-  program_type: assistance_listing
-- agency: Corporation for National and Community Service
-  expenditure_amount: 105346901.79
-  name: AmeriCorps Seniors Foster Grandparent Program (FGP) 94.011
-  permalink: /program/94.011
-  program_type: assistance_listing
-- agency: Department of Agriculture
-  expenditure_amount: -969372.74
-  name: Child Nutrition Discretionary Grants Limited Availability
-  permalink: /program/10.579
   program_type: assistance_listing
 - agency: Department of Education
   expenditure_amount: 5360522.78
@@ -69,6 +60,11 @@ where_used:
   permalink: /program/84.145
   program_type: assistance_listing
 - agency: Department of Education
+  expenditure_amount: 1368094656.17
+  name: Higher Education Institutional Aid
+  permalink: /program/84.031
+  program_type: assistance_listing
+- agency: Department of Education
   expenditure_amount: 1568467031.3
   name: Impact Aid
   permalink: /program/84.041
@@ -104,9 +100,10 @@ where_used:
   permalink: /program/10.246
   program_type: assistance_listing
 - agency: Department of Agriculture
-  expenditure_amount: 0.0
-  name: School Nutrition Training Grants
-  permalink: /program/10.532
+  expenditure_amount: -122566.88
+  name: Resident Instruction, Agriculture, and Food Science Facilities and Equipment
+    Grants
+  permalink: /program/10.308
   program_type: assistance_listing
 - agency: Department of Education
   expenditure_amount: 381901945.95
@@ -164,11 +161,6 @@ where_used:
   expenditure_amount: 16323718.37
   name: Statewide Family Engagement Centers
   permalink: /program/84.310
-  program_type: assistance_listing
-- agency: Department of Agriculture
-  expenditure_amount: -1565675.42
-  name: Team Nutrition Grants
-  permalink: /program/10.574
   program_type: assistance_listing
 - agency: Department of the Interior
   expenditure_amount: 5186989.0

@@ -1,6 +1,7 @@
 ---
 category: Employment and Labor
-definition: Programs and activities supporting participation in STEM career fields.
+definition: Programs and activities intended to support participation in STEM career
+  fields.
 focus_area: Workforce Development
 largest_program:
   expenditure_amount: 202558172.11

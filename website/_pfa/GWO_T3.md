@@ -1,7 +1,7 @@
 ---
 category: Transportation
-definition: Programs and activities supporting the construction or maintenance of
-  public roadways and infrastructure systems.
+definition: Programs and activities intended to support the construction or maintenance
+  of public roadways and infrastructure systems.
 focus_area: Ground Transportation
 largest_program:
   expenditure_amount: 67403332424.45
@@ -22,15 +22,15 @@ where_used:
   name: Active Transportation Infrastructure Investment Program  (ATIIP)
   permalink: /program/20.228
   program_type: assistance_listing
-- agency: Appalachian Regional Commission
-  expenditure_amount: 273756822.63
-  name: Appalachian Development Highway System
-  permalink: /program/23.003
-  program_type: assistance_listing
 - agency: Department of Transportation
   expenditure_amount: 0.0
   name: Appalachian Development Highway System
   permalink: /program/20.229
+  program_type: assistance_listing
+- agency: Appalachian Regional Commission
+  expenditure_amount: 273756822.63
+  name: Appalachian Development Highway System
+  permalink: /program/23.003
   program_type: assistance_listing
 - agency: Department of Transportation
   expenditure_amount: 0.0

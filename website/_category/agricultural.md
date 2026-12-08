@@ -1,25 +1,25 @@
 ---
-agencies: '[{"title":"Department of Agriculture","total_num_programs":122,"total_obs":21304553974.52999},{"title":"Department
+agencies: '[{"title":"Department of Agriculture","total_num_programs":129,"total_obs":21365195565.559994},{"title":"Department
   of the Treasury","total_num_programs":6,"total_obs":2750000000.0},{"title":"Agency
   for International Development","total_num_programs":1,"total_obs":14500000.0},{"title":"Department
   of the Interior","total_num_programs":3,"total_obs":985298.15},{"title":"Environmental
   Protection Agency","total_num_programs":1,"total_obs":0.0}]'
-applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":48},{"title":"Unrestricted
-  by Entity Type","total_num_programs":34},{"title":"Other","total_num_programs":33},{"title":"For-Profit
-  Organization","total_num_programs":28},{"title":"Small Business Person","total_num_programs":22},{"title":"Land/Property
-  Owner","total_num_programs":21},{"title":"State","total_num_programs":21},{"title":"Federally
-  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":16},{"title":"Unrestricted
-  by Individual Type","total_num_programs":16},{"title":"U.S. State Government (including
-  the District of Columbia)","total_num_programs":14},{"title":"Not-for-Profit Organization","total_num_programs":10},{"title":"U.S.
-  Federal Government","total_num_programs":9},{"title":"Indian/Native American/Alaska
-  Native Tribal Government (Other than Federally Recognized)","total_num_programs":8},{"title":"Federally
+applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":51},{"title":"Other","total_num_programs":36},{"title":"Unrestricted
+  by Entity Type","total_num_programs":34},{"title":"For-Profit Organization","total_num_programs":29},{"title":"Small
+  Business Person","total_num_programs":23},{"title":"State","total_num_programs":22},{"title":"Land/Property
+  Owner","total_num_programs":21},{"title":"Federally Recognized Indian/Native American/Alaska
+  Native Tribal Government","total_num_programs":17},{"title":"U.S. State Government
+  (including the District of Columbia)","total_num_programs":16},{"title":"Unrestricted
+  by Individual Type","total_num_programs":16},{"title":"Not-for-Profit Organization","total_num_programs":10},{"title":"U.S.
+  Federal Government","total_num_programs":10},{"title":"Indian/Native American/Alaska
+  Native Tribal Government (Other than Federally Recognized)","total_num_programs":8},{"title":"Tribal","total_num_programs":6},{"title":"Federally
   Recognized Indian Tribal Governments","total_num_programs":5},{"title":"Local","total_num_programs":5},{"title":"School
-  District","total_num_programs":5},{"title":"Tribal","total_num_programs":5},{"title":"Local
-  (includes State-designated Indian Tribes, excludes institutions of higher education
-  and hospitals","total_num_programs":4},{"title":"Municipality or Township government
-  (inclusive of cities, towns, boroughs (except in Alaska), and villages)","total_num_programs":4},{"title":"County
-  Government (inclusive of boroughs in Alaska, parishes and other governmental entities
-  with geographic regional control and authority)","total_num_programs":3},{"title":"Farmworker","total_num_programs":3},{"title":"Private
+  District","total_num_programs":5},{"title":"Local (includes State-designated Indian
+  Tribes, excludes institutions of higher education and hospitals","total_num_programs":4},{"title":"Municipality
+  or Township government (inclusive of cities, towns, boroughs (except in Alaska),
+  and villages)","total_num_programs":4},{"title":"County Government (inclusive of
+  boroughs in Alaska, parishes and other governmental entities with geographic regional
+  control and authority)","total_num_programs":3},{"title":"Farmworker","total_num_programs":3},{"title":"Private
   nonprofit institution/organization (includes institutions of higher education and
   hospitals)","total_num_programs":3},{"title":"Tribally Designated Housing Authority","total_num_programs":3},{"title":"Veteran
   (including dependents)","total_num_programs":3},{"title":"Department or Agency of
@@ -80,21 +80,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -194,7 +192,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -209,12 +207,12 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/agricultural
-sub_cats: '[{"title":"Agricultural Research and Services","permalink":"/category/agricultural/agricultural-research-and-services","total_num_programs":53,"total_obs":931795982.67},{"title":"Farm
-  Income Stabilization","permalink":"/category/agricultural/farm-income-stabilization","total_num_programs":80,"total_obs":23138243290.009995}]'
+sub_cats: '[{"title":"Agricultural Research and Services","permalink":"/category/agricultural/agricultural-research-and-services","total_num_programs":60,"total_obs":992437573.7},{"title":"Farm
+  Income Stabilization","permalink":"/category/agricultural/farm-income-stabilization","total_num_programs":80,"total_obs":23138243290.01}]'
 title: Agricultural
 total_num_agencies: 5
 total_num_applicant_types: 55
-total_num_programs: 133
+total_num_programs: 140
 total_num_sub_cats: 2
-total_obs: 24070039272.679993
+total_obs: 24130680863.709988
 ---

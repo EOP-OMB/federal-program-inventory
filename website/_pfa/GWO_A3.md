@@ -1,7 +1,7 @@
 ---
 category: Agricultural
-definition: Programs and activities supporting the competitiveness of America’s farms
-  and rural communities.
+definition: Programs and activities intended to support the competitiveness of America’s
+  farms and rural communities.
 focus_area: Farm Income Stabilization
 largest_program:
   expenditure_amount: 9348609081.53

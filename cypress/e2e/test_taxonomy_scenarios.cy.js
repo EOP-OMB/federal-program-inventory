@@ -2,9 +2,30 @@ describe('Taxonomy filter scenarios', () => {
   const testUrl = 'test/taxonomy_filter_scenarios.html';
   const tableRows = '#taxonomy-pfa-table-body tr';
 
+  const sortIndicator = (column) =>
+    `#taxonomy-pfa-table th[data-column="${column}"] .taxonomy-sort-indicator`;
+
+  const expectSortIcon = (column, { active, ascending = false } = {}) => {
+    cy.get(sortIndicator(column))
+      .should('have.class', active ? 'text-ink' : 'text-base-light')
+      .and('not.have.class', active ? 'text-base-light' : 'text-ink')
+      .should('have.attr', 'style')
+      .and('include', active && ascending ? 'rotate(0deg)' : 'rotate(180deg)');
+  };
+
   const waitForTable = () => {
     cy.get('#taxonomy-filter-panels').should('be.visible');
     cy.get(tableRows).should('have.length.greaterThan', 0);
+  };
+
+  const expectRow = (title, category, subcategory) => {
+    cy.contains(`${tableRows} td`, title)
+      .closest('tr')
+      .within(() => {
+        cy.get('td').eq(0).should('contain.text', title);
+        cy.get('td').eq(1).should('have.text', category);
+        cy.get('td').eq(2).should('have.text', subcategory);
+      });
   };
 
   const expandCategoryFilters = () => {
@@ -20,7 +41,11 @@ describe('Taxonomy filter scenarios', () => {
     cy.get('#taxonomy-results-end').should('have.text', '10');
     cy.get('#taxonomy-results-total').should('have.text', '12');
     cy.get(tableRows).should('have.length', 10);
-    cy.get(`${tableRows} td`).first().should('contain.text', 'Alpha Objective');
+    cy.get(tableRows).first().find('td').eq(0).should('contain.text', 'Alpha Objective');
+    expectRow('Alpha Objective', 'Education', 'K-12 Education');
+    expectSortIcon('title', { active: true, ascending: true });
+    expectSortIcon('category', { active: false });
+    expectSortIcon('subcategory', { active: false });
     cy.contains('a.usa-link', 'Alpha Objective').should(
       'have.attr',
       'href',
@@ -47,8 +72,49 @@ describe('Taxonomy filter scenarios', () => {
       'aria-sort',
       'descending'
     );
-    cy.get(`${tableRows} td`).first().should('contain.text', 'Lima Objective');
+    expectSortIcon('title', { active: true, ascending: false });
+    expectSortIcon('category', { active: false });
+    expectSortIcon('subcategory', { active: false });
+    cy.get(tableRows).first().find('td').eq(0).should('contain.text', 'Lima Objective');
     cy.get('#taxonomy-results-total').should('have.text', '12');
+  });
+
+  it('scenario: category and subcategory columns sort and show the indicator', () => {
+    cy.visit(testUrl);
+    waitForTable();
+
+    cy.get('#taxonomy-pfa-table th[data-column="category"]').click();
+    cy.get('#taxonomy-pfa-table th[data-column="category"]').should(
+      'have.attr',
+      'aria-sort',
+      'ascending'
+    );
+    cy.get('#taxonomy-pfa-table th[data-column="title"]').should('not.have.attr', 'aria-sort');
+    expectSortIcon('category', { active: true, ascending: true });
+    expectSortIcon('title', { active: false });
+    expectRow('Echo Objective', 'Arts', 'Museums');
+    cy.get(tableRows).first().find('td').eq(0).should('contain.text', 'Echo Objective');
+
+    cy.get('#taxonomy-pfa-table th[data-column="category"]').click();
+    cy.get('#taxonomy-pfa-table th[data-column="category"]').should(
+      'have.attr',
+      'aria-sort',
+      'descending'
+    );
+    expectSortIcon('category', { active: true, ascending: false });
+    cy.get(tableRows).first().find('td').eq(0).should('contain.text', 'Lima Objective');
+    cy.get('#taxonomy-results-total').should('have.text', '12');
+
+    cy.get('#taxonomy-pfa-table th[data-column="subcategory"]').click();
+    cy.get('#taxonomy-pfa-table th[data-column="subcategory"]').should(
+      'have.attr',
+      'aria-sort',
+      'ascending'
+    );
+    expectSortIcon('subcategory', { active: true, ascending: true });
+    expectSortIcon('category', { active: false });
+    expectRow('Golf Objective', 'Business', 'Commerce');
+    cy.get(tableRows).first().find('td').eq(0).should('contain.text', 'Golf Objective');
   });
 
   it('scenario: pagination advances to the remaining rows', () => {
@@ -113,7 +179,7 @@ describe('Taxonomy filter scenarios', () => {
     ).should('not.be.checked');
     cy.get('#taxonomy-filter-count').should('not.contain.text', '(');
     cy.get('#taxonomy-results-total').should('have.text', '12');
-    cy.get(`${tableRows} td`).first().should('contain.text', 'Alpha Objective');
+    cy.get(tableRows).first().find('td').eq(0).should('contain.text', 'Alpha Objective');
   });
 
   it('scenario: keyword search hides non-matching category options', () => {

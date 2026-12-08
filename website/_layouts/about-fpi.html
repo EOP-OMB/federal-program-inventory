@@ -4,421 +4,863 @@ title: About the FPI
 permalink: /about/fpi
 ---
 
-<div class="grid-row">
-  <section class="desktop:grid-col-4 padding-4">
-    {% include components/_about-navigation.html current_page='about-fpi' %}
-  </section>
-  <section class="desktop:grid-col-8 padding-4">
-    <h2 class="margin-top-0" id="overview">Overview</h2>
+{% include components/_about-navigation.html %}
+
+<div id="overview" class="about-panel" data-about-panel="overview">
+<div class="fpi-story fpi-story--about" data-fpi-story>
+      <div class="fpi-story__stage" aria-hidden="true">
+        <div class="fpi-story__frame">
+          {% include components/_fpi-story-figure.html active="9" %}
+        </div>
+        <p class="fpi-story__caption" data-story-caption>Overview</p>
+        <ol class="fpi-story__dots">
+          <li class="is-active" data-story-dot="1"></li>
+          <li data-story-dot="2"></li>
+          <li data-story-dot="3"></li>
+        </ol>
+      </div>
+
+      <div class="fpi-story__scenes">
+        <section class="fpi-story__scene" data-story-scene="1" data-story-figure="9" aria-label="Overview">
+          <div class="usa-prose">
+            <p>
+              The Federal Program Inventory, or FPI for short, presents on a single website a coherent picture of Federal programs and
+              their associated program performance, spending, and improper payment rate information.
+
+            </p>
+            <p>
+              By providing a catalogue of Federal programs, the FPI enhances transparency and promotes efficiency and accountability
+              as a tool that will enable comparisons of like programs, identify duplicative activities across multiple programs, and
+              ensure programs align with mission areas and key Administration priorities.
+            </p>
+          </div>
+        </section>
+
+        <section id="what-programs" class="fpi-story__scene fpi-story__scene--new-figure" data-story-scene="3" data-story-figure="8" aria-label="What Federal programs are represented in the current FPI">
+          <div class="usa-prose custom-tooltip-container">
+            <p>
+              The current FPI captures over <span data-dollar-amount="{{ page.spending_total }}"></span>
+              in Federal spending
+              {% capture homepage_spending_tip %}
+                {% include components/_custom-tooltip-spending-body-no-link.html %}
+              {% endcapture %}
+              {% include components/_custom-tooltip.html
+                id="homepage-spending-tip"
+                trigger_icon="info"
+                trigger_label="More information about spending"
+                content=homepage_spending_tip
+                width_phone="100cqw"
+                width_tablet="40cqw"
+                width_desktop="40cqw"
+              %}
+              in Fiscal Year (FY) {{ page.current_fiscal_year }}. While Federal
+              Assistance Listings account for most of the programs in the FPI, tax expenditures, public interest on the
+              debt, as well as select acquisition programs are also now represented as of the 2026 release. See
+              the <a href="/category">Explore FY {{ page.fiscal_year }} spending</a> page for a more detailed breakdown of FPI expenditures by program
+              type, and the <a href="/about/fpi#terms-concepts">Terms and Concepts</a> page for how these program types are defined.
+            </p>
+          </div>
+          <div class="usa-prose" id="what-data">
+            <p>
+              The FPI relies on publicly available, agency-provided data in three authoritative systems: SAM.gov,
+              USAspending.gov, and PaymentAccuracy.gov. For more information on the data used in the FPI, see the
+              <a href="/about/fpi#terms">Datasets</a> page.
+            </p>
+          </div>
+        </section>
+
+        <section id="mandate" class="fpi-story__scene fpi-story__scene--new-figure" data-story-scene="2" data-story-figure="5" aria-label="FPI mandate and background">
+          <div class="usa-prose">
+            <p>
+              The Government Performance and Results Act Modernization Act of 2010 (GPRAMA), as amended by
+              the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (NDAA),
+              requires the Office of Management and Budget (OMB) to develop a single website that provides a
+              &quot;coherent picture of all Federal programs, and the performance of the Federal Government as well as
+              individual agencies.&quot; This picture - known as the FPI for short - allows policymakers and the public to review and
+              analyze Federal spending that shares a common purpose within and across agencies. An appropriately constructed catalogue
+              of Federal programs can:
+            </p>
+            <ul>
+              <li>
+                improve financial and program management through the establishment of stronger connections
+                between spending and performance information,
+              </li>
+              <li>
+                reduce reporting burden,
+              </li>
+              <li>
+                curtail fraud, waste, and abuse by promoting accountability and enhanced transparency into
+                programmatic information,
+              </li>
+              <li>
+                ensure programs align with mission areas and key Administration priorities, and
+              </li>
+              <li>
+                ensure Congress and OMB are better prepared to nimbly respond to emerging priorities.
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+</div>
+</div>
+
+<div class="about-panel" data-about-panel="timeline" hidden>
+<div class="fpi-story fpi-story--about fpi-story--timeline" data-fpi-story>
+      <div class="fpi-story__stage" aria-hidden="true">
+        <ol class="fpi-timeline">
+          <li class="is-active" data-story-dot="timeline-2026">2026</li>
+          <li data-story-dot="timeline-january-2025">January 2025</li>
+          <li data-story-dot="timeline-february-2024">February 2024</li>
+          <li data-story-dot="timeline-fall-2023">Fall 2023</li>
+          <li data-story-dot="timeline-summer-2023">Summer 2023</li>
+          <li data-story-dot="timeline-january-2023">January 2023</li>
+          <li data-story-dot="timeline-october-2021">October 2021</li>
+          <li data-story-dot="timeline-january-2021">January 2021</li>
+          <li data-story-dot="timeline-december-2020">December 2020</li>
+          <li data-story-dot="timeline-early-2020">Early 2020</li>
+          <li data-story-dot="timeline-2015">2015 through 2019</li>
+          <li data-story-dot="timeline-september-2017">September 2017</li>
+          <li data-story-dot="timeline-october-2014">October 2014</li>
+          <li data-story-dot="timeline-may-2014">May 2014</li>
+          <li data-story-dot="timeline-may-2013">May 2013</li>
+          <li data-story-dot="timeline-july-2012">July 2012</li>
+          <li data-story-dot="timeline-january-2012">January 2012</li>
+          <li data-story-dot="timeline-january-2011">January 2011</li>
+        </ol>
+      </div>
+
+      <div class="fpi-story__scenes">
+        <section id="timeline" class="fpi-story__scene" data-story-scene="timeline-2026" aria-labelledby="timeline-2026">
+          <h3 id="timeline-2026" class="fpi-story__marker">2026</h3>
+          <div class="usa-prose">
+            <p>
+              The Trump Administration updated the Federal Program Inventory (FPI) to expand reporting on programs, spending, and
+              improper payment information for the most recently completed fiscal year - FY 2026 - along with making several other key
+              enhancements.
+            </p>
+            <p>
+              First, Assistance Listing programs were revised within the FPI in order to ensure a one-to-one relationship between
+              financial assistance programs identified for improper payment reporting and programs in the FPI. In most instances, this
+              update required agencies to break out large, uniform Assistance Listings into more natural, standalone and unique
+              Assistance Listing programs as well as consolidate multiple programs that otherwise would have been grouped together
+              into one single Assistance Listing. This enhancement served to increase program alignment by ensuring a 1:1:1
+              correspondence across Assistance Listing programs, the FPI, and PaymentAccuracy.gov reporting.
+            </p>
+            <p>
+              Second, to enable comparisons of like programs within and across agencies, a more systematic framework was introduced
+              for organizing Federal program spending and performance information. Several new Categories to the existing list
+              previously on the website were added, while a taxonomy of Program Focus Areas has been created to better understand in a
+              more standardized, cross-government way what programs aim to achieve for the American people. With this enhancement,
+              each program in the FPI is mapped to the Program Focus Area to which they are best aligned.
+            </p>
+            <p>
+              Third, the types of programs represented in the FPI have been expanded beyond Federal Assistance
+              Listings, tax expenditures, and interest on the public debt. With this enhancement, select acquisition
+              programs (generally, a set of contracts that have been identified on USAspending.gov that helps the
+              Federal government procure a product or service) are now captured in the FPI—adding over $123 billion
+              in FY 2026 Federal spending not previously accounted for. This effort underscores the Office of Management and Budget’s (OMB’s) deliberate and
+              iterative approach to achieve full implementation of the FPI and present a picture of
+              Federal spending organized by program.
+            </p>
+            <p>
+              Finally, a number of enhancements were made throughout the website with this update, from expanded spending and
+              performance information for programs where data was available, such as the integration of improper payment rate
+              reporting from <a href="https://paymentaccuracy.gov/" target="_blank">Paymentaccuracy.gov</a>,
+              to improvements designed to enhance a user’s experience throughout the site.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-january-2025" aria-labelledby="timeline-january-2025">
+          <h3 class="fpi-story__marker" id="timeline-january-2025">January 2025</h3>
+          <div class="usa-prose">
+            <p>
+              OMB updates the FPI to include tax expenditures, interest on the public debt, additional information for existing
+              programs, and significantly improved search functionality.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-february-2024" aria-labelledby="timeline-february-2024">
+          <h3 class="fpi-story__marker" id="timeline-february-2024">February 2024</h3>
+          <div class="usa-prose">
+            <p>
+              OMB launches the FPI.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-fall-2023" aria-labelledby="timeline-fall-2023">
+          <h3 class="fpi-story__marker" id="timeline-fall-2023">Fall 2023</h3>
+          <div class="usa-prose">
+            <p>
+              OMB begins developing an updated FPI, using Assistance Listings as the basis of the inventory.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-summer-2023" aria-labelledby="timeline-summer-2023">
+          <h3 class="fpi-story__marker" id="timeline-summer-2023">Summer 2023</h3>
+          <div class="usa-prose">
+            <p>
+              OMB works with the General Services Administration to issue guidance to agencies requiring a review and update of all
+              Assistance Listings.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-january-2023" aria-labelledby="timeline-january-2023">
+          <h3 class="fpi-story__marker" id="timeline-january-2023">January 2023</h3>
+          <div class="usa-prose">
+            <p>
+              The Government Accountability Office (GAO) releases a summary of useful approaches to guide the creation of the FPI (GAO-23-106272).
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-october-2021" aria-labelledby="timeline-october-2021">
+          <h3 class="fpi-story__marker" id="timeline-october-2021">October 2021</h3>
+          <div class="usa-prose">
+            <p>
+              OMB report to Congress lays out OMB&#39;s vision for the FPI and a plan to implement it.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-january-2021" aria-labelledby="timeline-january-2021">
+          <h3 class="fpi-story__marker" id="timeline-january-2021">January 2021</h3>
+          <div class="usa-prose">
+            <p>
+              OMB launches the 2020 exploratory pilot website and publishes the initial results from the pilot. A CSV
+              file containing the data from the 2020 pilot can be downloaded here.
+            </p>
+            <p>
+              William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (NDAA) updates requirements for the FPI.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-december-2020" aria-labelledby="timeline-december-2020">
+          <h3 class="fpi-story__marker" id="timeline-december-2020">December 2020</h3>
+          <div class="usa-prose">
+            <p>
+              OMB issues a memo to Federal agencies launching the FPI Exploratory Pilot as the next interim step to creating a
+              comprehensive inventory. The pilot is designed to identify gaps in existing guidance and test an innovative approach to
+              defining programs.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-early-2020" aria-labelledby="timeline-early-2020">
+          <h3 class="fpi-story__marker" id="timeline-early-2020">Early 2020</h3>
+          <div class="usa-prose">
+            <p>
+              As agency Digital Accountability and Transparency Act (DATA Act) reporting matures, OMB uses lessons learned from that
+              implementation and the lessons learned from the initial Government Performance and Results Modernization Act of 2010
+              (GPRAMA) FPI pilot to re-imagine ways to create the program inventory and identify advancing FPI efforts as a 2020
+              priority.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-2015" aria-labelledby="timeline-2015">
+          <h3 class="fpi-story__marker" id="timeline-2015">2015 - 2019</h3>
+          <div class="usa-prose">
+            <p>
+              OMB focuses agency efforts on implementing the DATA Act. This important work to improve data quality and build a more
+              robust data information architecture are prerequisites to creating a coherent and comprehensive FPI.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-september-2017" aria-labelledby="timeline-september-2017">
+          <h3 class="fpi-story__marker" id="timeline-september-2017">September 2017</h3>
+          <div class="usa-prose">
+            <p>
+              GAO makes several recommendations to improve the 2013 FPI including using a more data-centric approach to provide a more
+              coherent picture of all Federal programs and better ensure information is useful for decision-makers.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-october-2014" aria-labelledby="timeline-october-2014">
+          <h3 class="fpi-story__marker" id="timeline-october-2014">October 2014</h3>
+          <div class="usa-prose">
+            <p>
+              GAO makes several recommendations to improve the 2013 FPI including using a more data-centric approach to provide a more
+              coherent picture of all Federal programs and better ensure information is useful for decision-makers.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-may-2014" aria-labelledby="timeline-may-2014">
+          <h3 class="fpi-story__marker" id="timeline-may-2014">May 2014</h3>
+          <div class="usa-prose">
+            <p>
+              The DATA Act is signed into law, directing OMB to establish government-wide data standards for certain financial data
+              and improve the quality of the data reported on USAspending.gov. Meeting the DATA Act reporting requirements becomes the
+              focal point for OMB in creating the FPI.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-may-2013" aria-labelledby="timeline-may-2013">
+          <h3 class="fpi-story__marker" id="timeline-may-2013">May 2013</h3>
+          <div class="usa-prose">
+            <p>
+              OMB publishes an initial FPI that includes more than 1,500 programs from 24 agencies. Because of the flexibility
+              provided to agencies in how to define programs, it is difficult to use the inventory to make meaningful comparisons
+              across programs.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-july-2012" aria-labelledby="timeline-july-2012">
+          <h3 class="fpi-story__marker" id="timeline-july-2012">July 2012</h3>
+          <div class="usa-prose">
+            <p>
+              OMB issues guidance based on lessons learned from the pilot to develop an initial FPI. The guidance
+              recognizes that agencies and their stakeholders use the term &quot;program&quot; in different ways across widely
+              varying missions and gives significant latitude to agencies in how they define programs.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-january-2012" aria-labelledby="timeline-january-2012">
+          <h3 class="fpi-story__marker" id="timeline-january-2012">January 2012</h3>
+          <div class="usa-prose">
+            <p>
+              OMB performs a pilot with 11 agencies as part of an iterative approach to implement the GPRAMA requirements.
+            </p>
+          </div>
+        </section>
+
+        <section class="fpi-story__scene" data-story-scene="timeline-january-2011" aria-labelledby="timeline-january-2011">
+          <h3 class="fpi-story__marker" id="timeline-january-2011">January 2011</h3>
+          <div class="usa-prose">
+            <p>
+              The GPRAMA is signed into law. GPRAMA directs OMB to ensure the effective operation of a single website that provides a
+              &quot;coherent picture of all Federal programs, and the performance of the Federal Government as well as individual
+              agencies.&quot; This coherent picture becomes known as a the FPI.
+            </p>
+          </div>
+        </section>
+      </div>
+</div>
+</div>
+
+<section id="terms" class="terms-section about-panel" data-about-panel="updates" hidden>
+  <div class="terms-section__row">
+    <div class="terms-section__copy">
     <div class="usa-prose">
       <p>
-        The Federal Program Inventory, or FPI for short, presents on a single website a coherent and comprehensive picture of
-        Federal programs and their associated program performance, spending, and improper payment rate information.
-      </p>
-      <p>
-        By providing a catalogue of Federal programs, the FPI enhances transparency and promotes efficiency and accountability
-        as a tool that will enable comparisons of like programs, identify duplicative activities across multiple programs, and
-        ensure programs align with mission areas and key Administration priorities.
+        This website uses publicly accessible Assistance Listings data from SAM.gov and financial data from USAspending.gov,
+        linked to Assistance Listings through the Assistance Listing number, as well as tax expenditure and interest data from
+        Treasury.gov and improper payment data from PaymentAccuracy.gov. Agencies submit data for their programs directly to
+        these sources.
       </p>
     </div>
-    <h2 id="what-programs">What Federal programs are represented in the current FPI?</h2>
-    <div class="usa-prose custom-tooltip-container">
-      <p>
-        The current FPI captures over <span data-dollar-amount="{{ page.spending_total }}"></span>
-        in Federal spending
-        {% capture homepage_spending_tip %}
-          {% include components/_custom-tooltip-spending-body-no-link.html %}
-        {% endcapture %}
-        {% include components/_custom-tooltip.html
-          id="homepage-spending-tip"
-          trigger_icon="info"
-          trigger_label="More information about spending"
-          content=homepage_spending_tip
-          width_phone="100cqw"
-          width_tablet="40cqw"
-          width_desktop="40cqw"
-        %}
-        in Fiscal Year {{ page.fiscal_year }}. While Federal
-        Assistance Listings account for most of the programs in the FPI, tax expenditures, public interest on the
-        debt, as well as select acquisition programs are also now represented as of the 2026 release. See
-        the <a href="/category">Explore FY {{ page.fiscal_year }} spending</a> page for a more detailed breakdown of FPI expenditures by program
-        type, and the <a href="/about/terms">FPI Data, Terms, and Concepts</a> page for how these program types are defined.
-      </p>
-    </div>
-    <h2 id="what-data">What data is used for the FPI?</h2>
     <div class="usa-prose">
       <p>
-        The FPI relies on publicly available, agency-provided data in three authoritative systems: SAM.gov,
-        USAspending.gov, and PaymentAccuracy.gov. For more information on the data used in the FPI, see the
-        <a href="/about/terms">FPI Data, Terms, and Concepts</a> page.
-      </p>
-    </div>
-    <h2 id="mandate">FPI Mandate and Background</h2>
-    <div class="usa-prose">
-      <p>
-        The Government Performance and Results Act Modernization Act of 2010 (GPRAMA), as amended by
-        the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (NDAA),
-        requires the Office of Management and Budget (OMB) to develop a single website that provides a
-        &quot;coherent picture of all Federal programs, and the performance of the Federal Government as well as
-        individual agencies.&quot; This picture - known as the Federal Program Inventory, FPI for short - allows
-        policymakers and the public to review and analyze Federal spending that shares a common purpose
-        within and across agencies. An appropriately constructed catalogue of Federal programs can:
+        Data used to build this website is <a href="/assets/files/all-program-data.csv" download>available for download</a>, and was last pulled on the following dates:
       </p>
       <ul>
-        <li>
-          improve financial and program management through the establishment of stronger connections
-          between spending and performance information,
-        </li>
-        <li>
-          reduce reporting burden,
-        </li>
-        <li>
-          curtail fraud, waste, and abuse by promoting accountability and enhanced transparency into
-          programmatic information,
-        </li>
-        <li>
-          ensure programs align with mission areas and key Administration priorities, and
-        </li>
-        <li>
-          ensure Congress and OMB are better prepared to nimbly respond to emerging priorities.
-        </li>
+        <li>SAM.gov assistance listings: {{ site.data.constants_global_dates.SAMGOV_ASSISTANCE_LISTINGS_DATE }}</li>
+        <li>USAspending.gov transaction data: {{ site.data.constants_global_dates.USASPENDING_TRANSACTION_DATE }}</li>
+        <li>Treasury.gov tax expenditures: {{ site.data.constants_global_dates.TREASURYGOV_TAX_EXPEND_DATE }}</li>
+        <li>PaymentAccuracy.gov improper payment data: September 30, {{ site.data.constants_global_dates.PAYMENTACCURACY_FY_DATE }}</li>
       </ul>
+      <p>
+        The Office of Management and Budget (OMB) also drew from other publicly available Federal government websites to gather
+        select program-related information reflected on this site’s most recent 2026 update.
+      </p>
+      <p>
+        To reduce duplicative reporting burden, the Federal Program Inventory (FPI) has been designed to pull from other
+        publicly available sources to populate the information and data being displayed. Users are encouraged to go to the
+        applicable data source to learn more about their data sets and reporting processes to understand why certain data is
+        presented on the FPI website in the way it appears. See
+        <a href="https://www.usaspending.gov/data/about-the-data-download.pdf" target="_blank">
+          USAspending’s “About the Data” resource</a> 
+        for a detailed explanation of the financial data.
+      </p>
     </div>
-    <h2 id="timeline">FPI Timeline and Evolution</h2>
-    <div class="usa-accordion" id="about-accordion">
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="true"
-          aria-controls="a17"
-        >
-          2026
-        </button>
-      </h4>
-      <div id="a17" class="usa-accordion__content usa-prose">
-        <p>
-          The Trump 47 Administration updated the FPI to expand reporting on programs, spending, and improper
-          payment information for the most recently completed fiscal year - FY 2025 - along with making several
-          other key enhancements.
-        </p>
-        <p>
-          First, Assistance Listing programs were revised within the FPI in order to ensure a one-to-one
-          relationship between financial assistance programs identified for improper payment reporting and
-          programs in the FPI. In most instances, this update required agencies to break out large, uniform
-          Assistance Listing into more natural, standalone and unique Assistance Listing programs as well as
-          consolidate multiple programs that otherwise would have been grouped together into one single
-          Assistance Listing. This enhancement served to increase program alignment by ensuring a 1:1:1
-          correspondence across Assistance Listing programs, the FPI, and PaymentAccuracy.gov reporting.
-        </p>
-        <p>
-          Second, to enable comparisons of like programs within and across agencies, a more systematic
-          framework was introduced for organizing Federal program spending and performance information.
-          Several new Categories to the existing list previously on the website were added, while a taxonomy of
-          Program Focus Areas has been created to better understand in a more
-          standardized, cross-government way what programs aim to achieve for the American people. With this
-          enhancement, each program in the FPI is mapped to the Program Focus Area to which they are best aligned.
-        </p>
-        <p>
-          Third, the types of programs represented in the FPI have been expanded beyond Federal Assistance
-          Listings, tax expenditures, and interest on the public debt. With this enhancement, select acquisition
-          programs (generally, a set of contracts that have been identified on USAspending.gov that helps the
-          Federal government procure a product or service) are now captured in the FPI—adding over $123 billion
-          in FY 2025 Federal spending not previously accounted for. This effort underscores OMB’s deliberate and
-          iterative approach to achieve full implementation of the FPI and present a picture of
-          Federal spending organized by program.
-        </p>
-        <p>
-          Finally, a number of enhancements were made throughout the website with this update, from expanded
-          spending and performance information for programs where data was available, such as the integration
-          of improper payment rate reporting from <a href="https://paymentaccuracy.gov/" target="_blank">paymentaccuracy.gov</a>,
-          to improvements designed to enhance a user’s experience throughout the site.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a16"
-        >
-          January 2025
-        </button>
-      </h4>
-      <div id="a16" class="usa-accordion__content usa-prose">
-        <p>
-          OMB updates the Federal Program Inventory to include tax expenditures, interest on the public debt,
-          additional information for existing programs, and significantly improved search functionality.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a15"
-        >
-          February 2024
-        </button>
-      </h4>
-      <div id="a15" class="usa-accordion__content usa-prose">
-        <p>
-          OMB launches the Federal Program Inventory.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a14"
-        >
-          Fall 2023
-        </button>
-      </h4>
-      <div id="a14" class="usa-accordion__content usa-prose">
-        <p>
-          OMB begins developing an updated FPI, using assistance listings as the basis of the inventory.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a13"
-        >
-          Summer 2023
-        </button>
-      </h4>
-      <div id="a13" class="usa-accordion__content usa-prose">
-        <p>
-          OMB works with the General Services Administration to issue guidance to agencies requiring a review
-          and update of all assistance listings.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a12"
-        >
-          January 2023
-        </button>
-      </h4>
-      <div id="a12" class="usa-accordion__content usa-prose">
-        <p>
-          GAO releases a summary of useful approaches to guide the creation of the FPI (GAO-23-106272).
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a11"
-        >
-          October 2021
-        </button>
-      </h4>
-      <div id="a11" class="usa-accordion__content usa-prose">
-        <p>
-          OMB report to Congress lays out OMB&#39;s vision for the FPI and a plan to implement it.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a10"
-        >
-          January 2021
-        </button>
-      </h4>
-      <div id="a10" class="usa-accordion__content usa-prose">
-        <p>
-          OMB launches the 2020 exploratory pilot website and publishes the initial results from the pilot. A CSV
-          file containing the data from the 2020 pilot can be downloaded here.
-        </p>
-        <p>
-          William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (NDAA) updates
-          requirements for Federal Program Inventory.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a9"
-        >
-          December 2020
-        </button>
-      </h4>
-      <div id="a9" class="usa-accordion__content usa-prose">
-        <p>
-          OMB issues a memo to Federal agencies launching the FPI Exploratory Pilot as the next interim step to
-          creating a comprehensive inventory. The pilot is designed to identify gaps in existing guidance and test
-          an innovative approach to defining programs.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a8"
-        >
-          Early 2020
-        </button>
-      </h4>
-      <div id="a8" class="usa-accordion__content usa-prose">
-        <p>
-          As agency DATA Act reporting matures, OMB uses lessons learned from that implementation and the
-          lessons learned from the initial GPRAMA FPI pilot to re-imagine ways to create the program inventory
-          and identify advancing FPI efforts as a 2020 priority.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a7"
-        >
-          2015 through 2019
-        </button>
-      </h4>
-      <div id="a7" class="usa-accordion__content usa-prose">
-        <p>
-          OMB focuses agency efforts on implementing the DATA Act. This important work to improve data
-          quality and build a more robust data information architecture are prerequisites to creating a coherent
-          and comprehensive FPI.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a6b"
-        >
-          September 2017
-        </button>
-      </h4>
-      <div id="a6b" class="usa-accordion__content usa-prose">
-        <p>
-          GAO makes several recommendations to improve the 2013 FPI including using a more data-centric
-          approach to provide a more coherent picture of all Federal programs and better ensure information is
-          useful for decision-makers.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a6"
-        >
-          October 2014
-        </button>
-      </h4>
-      <div id="a6" class="usa-accordion__content usa-prose">
-        <p>
-          GAO makes several recommendations to improve the 2013 FPI including using a more data-centric
-          approach to provide a more coherent picture of all Federal programs and better ensure information is
-          useful for decision-makers.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a5"
-        >
-          May 2014
-        </button>
-      </h4>
-      <div id="a5" class="usa-accordion__content usa-prose">
-        <p>
-          The Digital Accountability and Transparency Act (DATA Act) is signed into law, directing OMB to establish
-          government-wide data standards for certain financial data and improve the quality of the data reported
-          on USAspending.gov. Meeting the DATA Act reporting requirements becomes the focal point for OMB in
-          creating the FPI.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a4"
-        >
-          May 2013
-        </button>
-      </h4>
-      <div id="a4" class="usa-accordion__content usa-prose">
-        <p>
-          OMB publishes an initial FPI that includes more than 1,500 programs from 24 agencies. Because of the
-          flexibility provided to agencies in how to define programs, it is difficult to use the inventory to make
-          meaningful comparisons across programs.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a3"
-        >
-          July 2012
-        </button>
-      </h4>
-      <div id="a3" class="usa-accordion__content usa-prose">
-        <p>
-          OMB issues guidance based on lessons learned from the pilot to develop an initial FPI. The guidance
-          recognizes that agencies and their stakeholders use the term &quot;program&quot; in different ways across widely
-          varying missions and gives significant latitude to agencies in how they define programs.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a2"
-        >
-          January 2012
-        </button>
-      </h4>
-      <div id="a2" class="usa-accordion__content usa-prose">
-        <p>
-          OMB performs a pilot with 11 agencies as part of an iterative approach to implement the GPRAMA
-          requirements.
-        </p>
-      </div>
-      <h4 class="usa-accordion__heading">
-        <button
-          type="button"
-          class="usa-accordion__button"
-          aria-expanded="false"
-          aria-controls="a1"
-        >
-          January 2011
-        </button>
-      </h4>
-      <div id="a1" class="usa-accordion__content usa-prose">
-        <p>
-          The Government Performance and Results Modernization Act of 2010 (GPRAMA) is signed into law.
-          GPRAMA directs the Office of Management and Budget (OMB) to ensure the effective operation of a
-          single website that provides a &quot;coherent picture of all Federal programs, and the performance of the
-          Federal Government as well as individual agencies.&quot; This coherent picture becomes known as a Federal
-          Program Inventory (FPI).
-        </p>
-      </div>
     </div>
-  </section>
+    <div class="terms-section__downloads">
+    <p>
+      The following datasets are available for download to reconstruct the information presented
+      on the FPI website.
+    </p>
+
+    <div id="about-download-table-container">
+      <table class="usa-table usa-table--stacked">
+        <caption class="usa-sr-only">Datasets available for download</caption>
+        <thead>
+          <tr>
+            <th scope="col">Dataset</th>
+            <th scope="col">Update Year</th>
+            <th scope="col">Description</th>
+          </tr>
+        </thead>
+        <tbody class="text-base-dark">
+          <tr>
+            <td data-label="Dataset"><a href="/assets/files/fpi_unified_table.zip" download="fpi_unified_table.zip">FPI Unified Table</a></td>
+            <td data-label="Update Year">{{ site.data.constants_global_dates.CURRENT_FISCAL_YEAR }}</td>
+            <td data-label="Description">
+              <p>This dataset includes all Federal Assistance Listings reported SAM.gov, select acquisition programs and interest on
+                the public debt from USAspending.gov, and tax expenditures from Treasury.gov.</p>
+
+              <p>For Federal Assistance Listings, the values for current year obligations are SAM.gov estimates. The values for all
+                outlays and historical obligations are pulled from USAspending.gov. For acquisition programs, the values for
+                obligations and outlays are pulled from USAspending.gov. For interest on the public debt, the values for outlays are
+                pulled from USAspending.gov. For tax expenditures, outlays and revenue losses are pulled from Treasury.gov. Each
+                program is mapped to a Program Focus Area (FA).</p>
+
+              <p>Fields include Program ID, Program Name, Popular Name, Program Description, Program Type, Top Agency Name, Subagency
+                Name, FA ID, FA Name, Fiscal Year, Outlay, Obligation, Expenditure, Forgone Revenue, SAM Estimated Obligation, and
+                USAspending Obligation. By default, Excel will ask to convert large values in the CSV into scientific notation. Allow
+                for the conversions to capture the accurate values.</p>
+            </td>
+          </tr>
+          <tr>
+            <td data-label="Dataset"><a href="/assets/files/pfa.csv" download="pfa.csv">FPI Taxonomy</a></td>
+            <td data-label="Update Year">{{ site.data.constants_global_dates.CURRENT_FISCAL_YEAR }}</td>
+            <td data-label="Description">
+              <p>This table includes the Categories, Sub-Categories, and Program Focus Areas that are used to organize programs within
+                the <a href="/about/fpi#fpi-taxonomy">FPI Taxonomy</a>. Fields include Category, Category Code, Sub-Category, Sub Category
+                Code, Program Focus Area (FA), and FA Code.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td data-label="Dataset"><a href="https://paymentaccuracy.gov" target="_blank">Payment Accuracy</a></td>
+            <td data-label="Update Year">{{ site.data.constants_global_dates.PAYMENTACCURACY_FY_DATE }}</td>
+            <td data-label="Description">
+              <p>The dataset for improper payment and unknown payment rate is available on Paymentaccuracy.gov.</p>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    </div>
+  </div>
+</section>
+
+<div id="terms-concepts" class="about-panel" data-about-panel="terms" hidden>
+  <div class="usa-accordion" id="about-accordion" data-allow-multiple>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-assistance-listing"
+            >
+              Assistance Listing
+            </button>
+          </h3>
+          <div id="term-assistance-listing" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          Assistance Listings are detailed public descriptions of Federal programs that provide Federal financial assistance such
+          as grants, loans, scholarships, insurance, and other types of assistance awards. Every assistance award must be aligned
+          to an Assistance Listing, and every Assistance Listing must be authorized by congressional statute. 2 CFR 200.203
+          identifies the Federal Assistance Listings as program information produced by the executive branch of the Federal
+          Government.”
+        </p>
+        <p>
+          Assistance Listings are created and maintained by the administering agency on SAM.gov and must be updated annually. As a
+          program type, Assistance Listings are the foundation of the FPI.
+        </p>
+        <p>
+          Data source: SAM.gov
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-assistance-type"
+            >
+              Assistance Type
+            </button>
+          </h3>
+          <div id="term-assistance-type" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          Agencies identify the form in which the Federal government provides assistance to the award recipient, including
+          contracts, grants, loans, insurance, and direct payment. An Assistance Listing may provide different types of
+          assistance.
+        </p>
+        <p>
+          Data source: SAM.gov
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-category-sub-category"
+            >
+              Category (Sub-Category)
+            </button>
+          </h3>
+          <div id="term-category-sub-category" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          Programs in the FPI are organized into over 20 Categories. These Categories organize Federal programs into topics based
+          on their major purpose, thematically capturing the core missions and policy areas across the Federal government (e.g.,
+          National Defense, Health, Transportation).
+        </p>
+        <p>
+          These are further broken down into program Sub-Categories providing for more specific groupings within each of the
+          broader mission areas represented by the Categories.
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-eligible-applicant-type"
+            >
+              Eligible applicant type
+            </button>
+          </h3>
+          <div id="term-eligible-applicant-type" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          Agencies identify entities that are eligible to apply for each program when creating the Assistance Listing. The main
+          purpose of this is to inform potential applicants of the programs for which they can apply. Information on award
+          recipients can be found at USAspending.gov.
+        </p>
+        <p>
+          Additional specifics about eligible applicants for each program can be found on the program’s Assistance Listing on SAM.gov.
+        </p>
+        <p>
+          Data source: SAM.gov
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-eligible-beneficiary"
+            >
+              Eligible beneficiary
+            </button>
+          </h3>
+          <div id="term-eligible-beneficiary" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          Agencies specify who may receive the ultimate benefits from the program. Programs that provide direct assistance from a
+          Federal agency will generally have the same applicant and beneficiary. In cases where assistance is provided through
+          State and local governments, the applicants and beneficiaries may be different since the assistance is transmitted to
+          private sector beneficiaries who do not have to request or apply for the benefits.
+        </p>
+        <p>
+          Additional specifics about eligible beneficiaries for each program can be found on the program’s Assistance Listing on SAM.gov.
+        </p>
+        <p>
+          Data source: SAM.gov
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-fpi-taxonomy"
+            >
+              FPI Taxonomy
+            </button>
+          </h3>
+          <div id="term-fpi-taxonomy" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          The FPI Taxonomy is a classification system designed to provide a more systematic framework for logically organizing and
+          comparing Federal programs and the information associated with those programs. Components of the classification system
+          include Categories, Sub-Categories, and Program Focus Areas. The taxonomy makes it easier to find programs that
+          contribute to a common, shared purpose while improving public understanding about what Federal programs currently
+          operate, and how programs link to budget, performance, and other information. These linkages also provide important
+          context for agency activities. Each program in the FPI is mapped to the Program Focus Area to which they are best
+          aligned based on the program’s authorizing purpose.
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-improper-payment"
+            >
+              Improper Payment
+            </button>
+          </h3>
+          <div id="term-improper-payment" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          A payment that was made in an incorrect amount under statutory, contractual, administrative, or other legally applicable
+          requirements. The term improper payment includes; any payment to an ineligible recipient; any payment for an ineligible
+          good or service; any duplicate payment; any payment for a good or service not received, except for those payments where
+          authorized by law; and any payment that does not authorized by law; and any payment that does not account for credit for
+          applicable discounts.
+        </p>
+        <p>
+          Data source: Paymentaccuracy.gov
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-improper-payment-and-unknown-payment-rate"
+            >
+              Improper Payment and Unknown Payment Rate
+            </button>
+          </h3>
+          <div id="term-improper-payment-and-unknown-payment-rate" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          The degree of Improper Payments and Unknown Payments measured against the outlays.
+        </p>
+        <p>
+          Data source: Paymentaccuracy.gov
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-obligation"
+            >
+              Obligation
+            </button>
+          </h3>
+          <div id="term-obligation" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          Obligation means a binding agreement that will result in outlays, immediately or in the future. When awarding funding,
+          the U.S. government enters a binding agreement called an obligation—which is essentially a promise to spend the money,
+          either immediately or in the future. An agency incurs an obligation, for example, when it places an order, signs a
+          contract, awards a grant, purchases a service, or takes other actions that require it to make a payment. Additional
+          detail is provided in OMB Circular A-11.
+        </p>
+        <p>
+          Obligation information sourced from SAM.gov is provided by the administering agency for each Assistance Listing via the table below.
+        </p>
+        <div id="about-obligation-table-container">
+          <table class="usa-table" id="obligations-terms-table">
+            <caption class="usa-sr-only">Obligation value reporting terms</caption>
+            <tbody class="text-base-dark">
+              <tr>
+                <td></td>
+                <td></td>
+                <th scope="colgroup" colspan="4">
+                  <span class="text-bold">Obligation Value</span><br />
+                  Enter whole dollar amount.
+                </th>
+              </tr>
+              <tr>
+                <th scope="col"><span class="text-bold">Assistance Type / Salaries and Expenses</span></th>
+                <th scope="col"><span class="text-bold">This is a Recovery and Reinvestment Act Obligation</span></th>
+                <th scope="col"><span class="usa-sr-only">Reason selection column</span></th>
+                <th scope="col"><span class="text-bold">Past Fiscal Year (20YY) Actual</span></th>
+                <th scope="col"><span class="text-bold">Current Fiscal Year (20YY) Estimate</span></th>
+                <th scope="col"><span class="text-bold">Budget Fiscal Year (20YY) Estimate</span></th>
+              </tr>
+              <tr>
+                <td rowspan="2"></td>
+                <td rowspan="2">Y or N</td>
+                <td></td>
+                <td>$</td>
+                <td>$</td>
+                <td>$</td>
+              </tr>
+              <tr>
+                <td><span class="text-bold">If obligation value cannot be entered, choose a reason</span></td>
+                <td>
+                  <ol>
+                    <li>Not separately identifiable</li>
+                    <li>Not available (must be updated by the end of the year)</li>
+                  </ol>
+                </td>
+                <td>
+                  <ol>
+                    <li>Not separately identifiable</li>
+                    <li>Not available (must be updated by the end of the year)</li>
+                  </ol>
+                </td>
+                <td>
+                  <ol>
+                    <li>Not separately identifiable</li>
+                    <li>Not available (must be updated by the end of the year)</li>
+                  </ol>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Each year, agencies report actual obligations for the past fiscal year and estimated obligations for the current and
+          budget fiscal years. Likewise, in accordance with 2014 DATA Act, agencies are required to report obligation information
+          on a quarterly and/or monthly basis on USAspending.gov. Program obligations from USAspending.gov are calculated by
+          taking the total of obligations aligned to the assistance listing at the transaction level for the fiscal year.
+        </p>
+        <p>
+          Note that the obligation values reported on SAM.gov may not match what is reported on USAspending.gov. Below is a
+          non-exhaustive set of explanations that may explain differences between these data sources:
+        </p>
+        <ol>
+          <li>
+            Due to the timing of reporting in the two systems, data from one system may be more up-to-date than the other.
+          </li>
+          <li>
+            USAspending.gov total obligations include all transactions that occur within a fiscal year,
+            including de-obligations for awards made in prior fiscal years. SAM.gov data may or may not
+            include these de-obligations.
+          </li>
+          <li>
+            There are different ways to account for obligations made through loans or insurance. Agencies
+            were not instructed on how to account for these obligations on SAM.gov, and may have chosen
+            a different method than what is reported on USAspending.gov.
+          </li>
+        </ol>
+        <p>
+          For the purposes of this inventory, the website displays estimated obligations from SAM.gov for the most
+          current fiscal year and the obligation values from USAspending.gov for all preceding years to
+          arrive at the most accurate picture of the spending level for a given program.
+        </p>
+        <p>Data sources: SAM.gov and USAspending.gov</p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-outlay"
+            >
+              Outlay
+            </button>
+          </h3>
+          <div id="term-outlay" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          Outlay means a payment to liquidate an obligation (other than the repayment of debt principal or other
+          disbursements that are &quot;means of financing&quot; transactions). Means of financing refers to borrowing,
+          debt repayment, the change in cash balances, and certain other transactions that are involved in financing a
+          deficit or using a surplus. By definition, the means of financing are not treated as receipts or outlays and
+          so are non-budgetary. Outlays generally are equal to cash disbursements but also are recorded for
+          cash-equivalent transactions, such as the issuance of debentures to pay insurance claims,
+          and in a few cases are recorded on an accrual basis such as interest
+          on public issues of the public debt. In short, outlays are the measure of Government spending that has
+          occurred (not just promised), and generally, will lag behind obligations as a matter of order of operations.
+        </p>
+        <p>
+          For the purposes of this inventory, the website displays outlay information from USAspending.gov.
+        </p>
+        <p>
+          Data source: USAspending.gov
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-program"
+            >
+              Program
+            </button>
+          </h3>
+          <div id="term-program" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          For the purposes of this inventory, a program is an individual Assistance Listing as submitted by agencies
+          to SAM.gov, an individual tax expenditure as described by Treasury, or the sum of interest on the public
+          debt. With the 2026 update, select acquisition programs are also now represented.
+        </p>
+        <ul>
+          <li>
+            <strong>Federal Assistance Listings.</strong> Assistance Listings are detailed public descriptions of Federal
+            programs that provide Federal financial assistance such as grants, loans, scholarships, insurance,
+            and other types of assistance awards.
+          </li>
+          <li>
+            <strong>Tax Expenditures.</strong> Tax expenditures are defined by law as “revenue losses attributable to
+            provisions of the Federal tax laws which allow a special exclusion, exemption, or deduction from
+            gross income or which provide a special credit, a preferential rate of tax, or a deferral of tax
+            liability.” Revenue losses are forgone revenue, i.e. money that never entered the Treasury.
+            These exceptions may be viewed as alternatives to other policy instruments, such as
+            spending or regulatory programs. For tax expenditure programs, amounts shown are the sum of
+            revenue losses and outlays. For purposes of comparison to budget data, amounts will not align
+            as budget data maintains a strict separation between reductions in revenue, which are acknowledged on the receipt
+            side of the budget, and are never combined with outlays. In addition, tax
+            expenditures are not simply additive due to the interaction effects of multiple provisions.
+            Learn more at <a href="https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures" target="_blank">Treasury.gov</a>.
+          </li>
+          <li>
+            <strong>Interest on the Public Debt.</strong> Interest expenses the government pays on its outstanding loans.
+            Also referred to as the cost to the U.S. for borrowing <a href="https://fiscaldata.treasury.gov/interest-expense-avg-interest-rates/" target="_blank">money</a>.
+          </li>
+          <li>
+            <strong>Acquisition Programs.</strong> Procurement of products or services in the form of a contract or a set of
+            contracts. For example, when the Department of War utilizes a set of contracts to buy a weapon
+            system, that procurement is considered an acquisition program. Amounts shown are the sum of
+            obligations and the sum of outlays from a set of contracts in a given year, based on transaction
+            action data on USAspending.gov. Because contract data is drawn directly from USAspending.gov
+            and its rolling reporting cadence, current year amounts will lag behind preceding years. The
+            obligation of the immediately preceding year will represent the most accurate funding level of
+            the acquisition program.
+          </li>
+        </ul>
+        <p>
+          Data sources: Sam.gov, USAspending.gov, Treasury.gov
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-program-focus-area"
+            >
+              Program Focus Area
+            </button>
+          </h3>
+          <div id="term-program-focus-area" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          Program Focus Areas are a more detailed classification grouping within the FPI taxonomy’s Sub-Category level that help
+          organize various Federal government programs and activities. Each program in the FPI is mapped to the Program Focus Area
+          to which it is best aligned to better facilitate inter- and intra-agency comparisons in the programmatic areas in which
+          the Federal government seeks to have an impact.
+        </p>
+          </div>
+          <h3 class="usa-accordion__heading">
+            <button
+              type="button"
+              class="usa-accordion__button"
+              aria-expanded="false"
+              aria-controls="term-unknown-payment"
+            >
+              Unknown Payment
+            </button>
+          </h3>
+          <div id="term-unknown-payment" class="usa-accordion__content usa-prose" hidden>
+        <p>
+          A payment that could be either proper or improper, but the agency is unable to discern whether the
+          payment was proper or improper as a result of insufficient or lack of documentation.
+        </p>
+        <p>
+          Data source: Paymentaccuracy.gov.
+        </p>
+          </div>
+  </div>
 </div>
+
+<div id="fpi-taxonomy" class="about-panel" data-about-panel="taxonomy" hidden>
+  {% include components/_taxonomy-section.html %}
+</div>
+
+<noscript>
+  <style>
+    .about-panel[hidden] { display: block !important; }
+  </style>
+</noscript>
+
+<script src="{{ '/assets/js/about-nav.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/about-story.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/taxonomy-filter-table.js' | relative_url }}"></script>

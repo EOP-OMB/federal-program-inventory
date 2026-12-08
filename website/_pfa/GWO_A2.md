@@ -1,7 +1,7 @@
 ---
 category: Agricultural
-definition: Programs and activities supporting the delivery of technical assistance
-  in agricultural practices or systems.
+definition: Programs and activities intended to support the delivery of technical
+  assistance in agricultural practices or systems.
 focus_area: Agricultural Research and Services
 largest_program:
   expenditure_amount: 102214115.67
@@ -96,6 +96,11 @@ where_used:
   expenditure_amount: 44696562.87
   name: Sustainable Agriculture Research and Education
   permalink: /program/10.215
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: 0.0
+  name: Technical Assistance to Cooperatives
+  permalink: /program/10.350
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: 6970683.96

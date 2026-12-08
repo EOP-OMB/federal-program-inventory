@@ -1,8 +1,8 @@
 ---
 category: Employment and Labor
-definition: Programs and activities encompassing workplace conditions, practices,
-  or protections to prevent injuries, illnesses, and fatalities.
-focus_area: Occupational  Health and Safety
+definition: Programs and activities intended to help prevent injuries, illnesses,
+  and fatalities in the workplace.
+focus_area: Occupational Health and Safety
 largest_program:
   expenditure_amount: 116609636.3
   name: Occupational Safety and Health State Program

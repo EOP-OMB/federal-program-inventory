@@ -9,7 +9,7 @@ authorizations:
   url: https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures
 beneficiary_types: []
 categories:
-- Education - Early Childhood Education and Childcare
+- Education - Early Learning and Childcare
 cfda: TC.118
 fiscal_year: '2025'
 grants_url: null
@@ -42,7 +42,7 @@ outlays: null
 permalink: /program/TC.118.html
 pfa:
   permalink: /pfa/GWO_G1
-  pfa: Early Childhood Education and Childcare
+  pfa: Early Learning and Childcare
 popular_name: ''
 program_type: tax_expenditure
 results: []

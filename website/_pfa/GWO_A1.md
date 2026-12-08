@@ -1,7 +1,7 @@
 ---
 category: Agricultural
-definition: Programs and activities supporting the advancement of agricultural research,
-  food production, technologies, or practices in farming or food systems.
+definition: Programs and activities intended to support the advancement of agricultural
+  research, food production, technologies, or practices in farming or food systems.
 focus_area: Agricultural Research and Services
 largest_program:
   expenditure_amount: 245362326.15
@@ -15,8 +15,13 @@ smallest_program:
   permalink: /program/10.238
 title: Agriculture Research
 total_agencies: 1
-total_expenditure: 758920933.52
+total_expenditure: 819562524.55
 where_used:
+- agency: Department of Agriculture
+  expenditure_amount: 2318141.04
+  name: 1994 Institutions Research Grants
+  permalink: /program/10.227
+  program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: 1825317.09
   name: Agricultural Genome to Phenome Initiative
@@ -73,9 +78,19 @@ where_used:
   permalink: /program/10.253
   program_type: assistance_listing
 - agency: Department of Agriculture
+  expenditure_amount: 18939020.54
+  name: Crop Protection and Pest Management Competitive Grants Program
+  permalink: /program/10.329
+  program_type: assistance_listing
+- agency: Department of Agriculture
   expenditure_amount: 0.0
   name: Emergency Citrus Disease Research and Extension Program
   permalink: /program/10.247
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: 4794775.89
+  name: Equipment Grants Program (EGP)
+  permalink: /program/10.519
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: 0.0
@@ -101,6 +116,11 @@ where_used:
   expenditure_amount: -165831.85
   name: Higher Education - Multicultural Scholars Grant Program
   permalink: /program/10.220
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: -331520.85
+  name: Hispanic Serving Institutions Education Grants
+  permalink: /program/10.223
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: -1484087.42
@@ -178,6 +198,11 @@ where_used:
   permalink: /program/10.343
   program_type: assistance_listing
 - agency: Department of Agriculture
+  expenditure_amount: 27343657.42
+  name: Specialty Crop Research Initiative
+  permalink: /program/10.309
+  program_type: assistance_listing
+- agency: Department of Agriculture
   expenditure_amount: 0.0
   name: Supplemental and Alternative Crops
   permalink: /program/10.272
@@ -186,6 +211,11 @@ where_used:
   expenditure_amount: 4542871.06
   name: Technical Agricultural Assistance
   permalink: /program/10.960
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: 7577516.99
+  name: Tribal Colleges Endowment Program
+  permalink: /program/10.222
   program_type: assistance_listing
 - agency: Department of Agriculture
   expenditure_amount: 1884960.0

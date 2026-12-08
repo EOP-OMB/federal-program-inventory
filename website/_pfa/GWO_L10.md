@@ -1,7 +1,7 @@
 ---
 category: Health
-definition: Programs and activities enabling the health and independence of older
-  adults.
+definition: Programs and activities intended to improve the health and independence
+  of older adults.
 focus_area: Health and Wellbeing
 largest_program:
   expenditure_amount: 451345374.06
@@ -14,7 +14,7 @@ smallest_program:
   expenditure_amount: -1845255.03
   name: Elder Abuse Prevention Interventions Program
   permalink: /program/93.747
-title: Older Adult Health and Independence
+title: Senior Health and Wellbeing
 total_agencies: 3
 total_expenditure: 1169248648.51
 where_used:

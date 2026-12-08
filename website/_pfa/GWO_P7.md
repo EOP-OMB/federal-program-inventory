@@ -1,7 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities for building the capacity of Tribal nations to
-  govern effectively and exercise autonomous, self-determination.
+definition: Programs and activities intended to improve the capacity of Tribal nations
+  to govern effectively and exercise autonomous, self-determination.
 focus_area: Tribal Independence and Autonomy
 largest_program:
   expenditure_amount: 1230086682.12

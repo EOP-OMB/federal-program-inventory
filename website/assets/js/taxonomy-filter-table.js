@@ -12,7 +12,7 @@ function initializeFilterTable(config = {}) {
     definitionSourceSelector = '#taxonomy-pfa-definition-source',
     itemTableBodySelector = '#taxonomy-pfa-table-body',
     itemTableSelector = '#taxonomy-pfa-table',
-    sortHeaderSelector = 'th[data-column="title"]',
+    sortHeaderSelector = 'th.taxonomy-sortable-header',
     paginationSelector = '#taxonomy-pagination',
     searchInputSelector = '#taxonomy-filter-search',
     clearButtonSelector = '#taxonomy-clear-button',
@@ -26,7 +26,7 @@ function initializeFilterTable(config = {}) {
   const definitionSourceEntries = Array.from(document.querySelectorAll(`${definitionSourceSelector} span`));
   const itemTableBody = document.querySelector(itemTableBodySelector);
   const itemTable = document.querySelector(itemTableSelector);
-  const sortHeader = itemTable ? itemTable.querySelector(sortHeaderSelector) : null;
+  const sortHeaders = itemTable ? Array.from(itemTable.querySelectorAll(sortHeaderSelector)) : [];
   const pagination = document.querySelector(paginationSelector);
   const paginationList = pagination ? pagination.querySelector('.usa-pagination__list') : null;
   const searchInput = document.querySelector(searchInputSelector);
@@ -41,11 +41,13 @@ function initializeFilterTable(config = {}) {
   // Internal state
   const state = {
     currentPage: 1,
+    sortColumn: 'title',
     sortOrder: 'asc',
     debounceHandle: null,
     categoryMap: {},
     categorySubcategoryMap: {},
-    itemDefinitionMap: {},
+    itemCategoryMap: {},
+    itemSubcategoryMap: {},
     itemPermalinkMap: {},
     itemsWithPrograms: new Set(),
   };
@@ -70,14 +72,14 @@ function initializeFilterTable(config = {}) {
   // Build maps from definition source
   definitionSourceEntries.forEach((entry) => {
     let itemTitle = entry.dataset.pfa || entry.dataset.item;
-    const definition = entry.dataset.definition;
     const permalink = entry.dataset.permalink;
 
     if (!itemTitle) return;
     
     itemTitle = normalizeText(itemTitle); // Trim and normalize
 
-    state.itemDefinitionMap[itemTitle] = definition || '';
+    state.itemCategoryMap[itemTitle] = normalizeText(entry.dataset.category);
+    state.itemSubcategoryMap[itemTitle] = normalizeText(entry.dataset.subcategory);
     // Track items with program assignments based on non-empty permalink
     if (permalink && permalink.trim()) {
       state.itemPermalinkMap[itemTitle] = permalink;
@@ -161,6 +163,91 @@ function initializeFilterTable(config = {}) {
     if (countDisplay) {
       countDisplay.textContent = count > 0 ? `(${count})` : '';
     }
+    renderSelectedFilters();
+  };
+
+  const filterLabel = (checkbox) => {
+    const label = checkbox.id
+      ? document.querySelector(`label[for="${checkbox.id}"]`)
+      : null;
+    return normalizeText(
+      label
+        ? label.textContent
+        : checkbox.dataset.subcategoryTitle || checkbox.dataset.categoryTitle
+    );
+  };
+
+  const createRemoveIcon = () => {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('focusable', 'false');
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.setAttribute('fill', 'currentColor');
+    path.setAttribute(
+      'd',
+      'M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z'
+    );
+    svg.appendChild(path);
+    return svg;
+  };
+
+  const appendFilterChip = (list, checkbox) => {
+    const name = filterLabel(checkbox);
+    if (!name) return;
+
+    const item = document.createElement('li');
+    const chip = document.createElement('span');
+    chip.className = 'taxonomy-filter-chip bg-info-lighter';
+
+    const label = document.createElement('span');
+    label.className = 'taxonomy-filter-chip-label';
+    label.textContent = name;
+
+    const removeButton = document.createElement('button');
+    removeButton.type = 'button';
+    removeButton.className = 'taxonomy-filter-chip-remove';
+    removeButton.setAttribute('aria-label', `Remove ${name}`);
+    removeButton.appendChild(createRemoveIcon());
+    removeButton.addEventListener('click', (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      checkbox.checked = false;
+      checkbox.indeterminate = false;
+      checkbox.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+
+    chip.append(label, removeButton);
+    item.appendChild(chip);
+    list.appendChild(item);
+  };
+
+  const renderSelectedFilters = () => {
+    const section = document.getElementById('taxonomy-selected-filters');
+    const list = document.getElementById('taxonomy-selected-filters-list');
+    if (!section || !list) return;
+
+    list.replaceChildren();
+
+    categoryCheckboxes.forEach((checkbox) => {
+      if (checkbox.checked) {
+        appendFilterChip(list, checkbox);
+      }
+
+      const childrenId = checkbox.dataset.childrenId;
+      const childrenContainer = childrenId ? document.getElementById(childrenId) : null;
+      if (!childrenContainer) return;
+
+      childrenContainer
+        .querySelectorAll('input[data-filter-type="sub-category"]')
+        .forEach((child) => {
+          if (child.checked) {
+            appendFilterChip(list, child);
+          }
+        });
+    });
+
+    section.hidden = list.childElementCount === 0;
   };
 
   const syncParentStateFromChildren = (parentCheckbox) => {
@@ -187,28 +274,45 @@ function initializeFilterTable(config = {}) {
     return categoryCheckboxes.find((cb) => cb.dataset.childrenId === childrenContainer.id);
   };
 
-  const sortItems = (titles, order) =>
-    [...titles].sort((a, b) =>
-      order === 'asc' ? alphaCollator.compare(a, b) : alphaCollator.compare(b, a)
-    );
+  const sortValue = (title) => {
+    if (state.sortColumn === 'category') {
+      return state.itemCategoryMap[title] || '';
+    }
+    if (state.sortColumn === 'subcategory') {
+      return state.itemSubcategoryMap[title] || '';
+    }
+    return title;
+  };
+
+  const sortItems = (titles, order) => {
+    const direction = order === 'asc' ? 1 : -1;
+    return [...titles].sort((a, b) => {
+      const primary = alphaCollator.compare(sortValue(a), sortValue(b));
+      if (primary !== 0) return primary * direction;
+      return alphaCollator.compare(a, b);
+    });
+  };
 
   const updateSortIndicators = () => {
-    if (!itemTable) return;
-    itemTable.querySelectorAll('th[data-column]').forEach((header) => {
-      header.removeAttribute('aria-sort');
+    sortHeaders.forEach((header) => {
       const indicator = header.querySelector('.taxonomy-sort-indicator');
-      if (indicator) {
-        indicator.textContent = '';
+      if (!indicator) return;
+
+      const isActive = header.dataset.column === state.sortColumn;
+      if (!isActive) {
+        header.removeAttribute('aria-sort');
+        indicator.classList.remove('text-ink');
+        indicator.classList.add('text-base-light');
+        indicator.style.transform = 'rotate(180deg)';
+        return;
       }
-    });
-    if (sortHeader) {
+
       const isAsc = state.sortOrder === 'asc';
-      sortHeader.setAttribute('aria-sort', isAsc ? 'ascending' : 'descending');
-      const indicator = sortHeader.querySelector('.taxonomy-sort-indicator');
-      if (indicator) {
-        indicator.textContent = isAsc ? '▲' : '▼';
-      }
-    }
+      header.setAttribute('aria-sort', isAsc ? 'ascending' : 'descending');
+      indicator.classList.remove('text-base-light');
+      indicator.classList.add('text-ink');
+      indicator.style.transform = isAsc ? 'rotate(0deg)' : 'rotate(180deg)';
+    });
   };
 
   const renderRows = (itemTitles) => {
@@ -217,7 +321,7 @@ function initializeFilterTable(config = {}) {
     if (!itemTitles.length) {
       const row = document.createElement('tr');
       const cell = document.createElement('td');
-      cell.colSpan = 2;
+      cell.colSpan = 3;
       cell.textContent = 'No items match the selected filters.';
       row.appendChild(cell);
       itemTableBody.appendChild(row);
@@ -227,7 +331,11 @@ function initializeFilterTable(config = {}) {
     itemTitles.forEach((itemTitle) => {
       const row = document.createElement('tr');
       const titleCell = document.createElement('td');
-      const descCell = document.createElement('td');
+      const categoryCell = document.createElement('td');
+      const subcategoryCell = document.createElement('td');
+      titleCell.setAttribute('data-label', 'Program Focus Area');
+      categoryCell.setAttribute('data-label', 'Category');
+      subcategoryCell.setAttribute('data-label', 'Subcategory');
       const permalink = state.itemPermalinkMap[itemTitle];
       const hasProgram = state.itemsWithPrograms.has(itemTitle);
 
@@ -241,9 +349,9 @@ function initializeFilterTable(config = {}) {
         titleCell.textContent = itemTitle;
       }
 
-      descCell.textContent = state.itemDefinitionMap[itemTitle] || '';
-      row.appendChild(titleCell);
-      row.appendChild(descCell);
+      categoryCell.textContent = state.itemCategoryMap[itemTitle] || '';
+      subcategoryCell.textContent = state.itemSubcategoryMap[itemTitle] || '';
+      row.append(titleCell, categoryCell, subcategoryCell);
       itemTableBody.appendChild(row);
     });
   };
@@ -395,6 +503,7 @@ function initializeFilterTable(config = {}) {
     }
 
     // Reset sort to default
+    state.sortColumn = 'title';
     state.sortOrder = 'asc';
     updateSortIndicators();
 
@@ -430,16 +539,22 @@ function initializeFilterTable(config = {}) {
     });
   });
 
-  if (sortHeader) {
-    sortHeader.style.pointerEvents = 'auto';
-    sortHeader.addEventListener('click', (event) => {
+  sortHeaders.forEach((header) => {
+    header.style.pointerEvents = 'auto';
+    header.addEventListener('click', (event) => {
       event.preventDefault();
-      state.sortOrder = state.sortOrder === 'asc' ? 'desc' : 'asc';
+      const column = header.dataset.column || 'title';
+      if (state.sortColumn === column) {
+        state.sortOrder = state.sortOrder === 'asc' ? 'desc' : 'asc';
+      } else {
+        state.sortColumn = column;
+        state.sortOrder = 'asc';
+      }
       updateSortIndicators();
       updateTable(false);
     });
-    updateSortIndicators();
-  }
+  });
+  updateSortIndicators();
 
   if (paginationList) {
     paginationList.addEventListener('click', (event) => {

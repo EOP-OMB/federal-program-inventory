@@ -1,7 +1,7 @@
 ---
 category: Energy
-definition: Programs and activities focusing on conventional or renewable energy generation
-  and production within the U.S.
+definition: Programs and activities intended to support energy generation and production
+  within the U.S.
 focus_area: Energy Supply
 largest_program:
   expenditure_amount: 6690000000.0

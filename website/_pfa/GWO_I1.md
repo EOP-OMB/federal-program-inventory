@@ -1,6 +1,6 @@
 ---
 category: Energy
-definition: Programs and activities supporting utility services to households.
+definition: Programs and activities intended to support utility services to households.
 focus_area: Energy Supply
 largest_program:
   expenditure_amount: 4099656365.0

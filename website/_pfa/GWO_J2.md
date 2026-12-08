@@ -1,8 +1,8 @@
 ---
 category: Environmental Quality
-definition: Programs and activities supporting clean water and air protection, pollution
-  reduction efforts, or management practices to safeguard water and air ecosystems
-  for human health.
+definition: Programs and activities intended to support clean water and air protection,
+  pollution reduction efforts, or management practices to safeguard water and air
+  ecosystems for human health.
 focus_area: Pollution Control and Abatement
 largest_program:
   expenditure_amount: 4615220689.0

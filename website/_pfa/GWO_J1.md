@@ -1,7 +1,7 @@
 ---
 category: Environmental Quality
-definition: Programs and activities supporting research of the environment, ecosystems,
-  natural resources, or natural habitats.
+definition: Programs and activities intended to support research of the environment,
+  ecosystems, natural resources, or natural habitats.
 focus_area: Pollution Control and Abatement
 largest_program:
   expenditure_amount: 95429861.69
@@ -15,7 +15,7 @@ smallest_program:
   permalink: /program/15.678
 title: Environmental Research
 total_agencies: 4
-total_expenditure: 455299340.09
+total_expenditure: 458682237.1
 where_used:
 - agency: Department of the Interior
   expenditure_amount: 2435421.98
@@ -26,6 +26,11 @@ where_used:
   expenditure_amount: 8228616.61
   name: Assistance to State Water Resources Research Institutes
   permalink: /program/15.805
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: 3382897.01
+  name: Biotechnology Risk Assessment Research
+  permalink: /program/10.219
   program_type: assistance_listing
 - agency: Department of Commerce
   expenditure_amount: 7252519.0

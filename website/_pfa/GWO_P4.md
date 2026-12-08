@@ -1,6 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities for building safer communities and free from crime.
+definition: Programs and activities intended to make communities safer and reduce
+  crime.
 focus_area: Law Enforcement Support
 largest_program:
   expenditure_amount: 271657675.6
@@ -12,7 +13,7 @@ smallest_program:
   expenditure_amount: -3225980.92
   name: Juvenile Mentoring Program
   permalink: /program/16.726
-title: Crime Prevention
+title: Law Enforcement and Criminal Justice Operations
 total_agencies: 6
 total_expenditure: 741024783.28
 where_used:

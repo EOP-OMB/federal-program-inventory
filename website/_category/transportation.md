@@ -76,21 +76,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -190,7 +188,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -206,7 +204,7 @@ categories_subcategories:
 fiscal_year: '2025'
 permalink: /category/transportation
 sub_cats: '[{"title":"Air Transportation","permalink":"/category/transportation/air-transportation","total_num_programs":4,"total_obs":8887716110.25},{"title":"Ground
-  Transportation","permalink":"/category/transportation/ground-transportation","total_num_programs":90,"total_obs":90476759655.61002},{"title":"Multi\u2013modal
+  Transportation","permalink":"/category/transportation/ground-transportation","total_num_programs":90,"total_obs":90476759655.60999},{"title":"Multi\u2013modal
   Transportation","permalink":"/category/transportation/multi-modal-transportation","total_num_programs":36,"total_obs":25274097001.949997},{"title":"Water
   Transportation","permalink":"/category/transportation/water-transportation","total_num_programs":9,"total_obs":109664516.0}]'
 title: Transportation

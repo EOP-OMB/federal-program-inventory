@@ -1,7 +1,7 @@
 ---
 category: Community and Regional Development
-definition: Programs and activities expanding access to reliable, high-speed internet,
-  phone, or broadband services.
+definition: Programs and activities intended to expand access to reliable, high-speed
+  internet, phone, or broadband services.
 focus_area: Community, Area, and Regional Infrastructure
 largest_program:
   expenditure_amount: 16936623108.2

@@ -1,7 +1,7 @@
 ---
 category: Law, Justice, and Legal Services
-definition: Programs and activities supporting the ability to detect, respond to,
-  or recover from cyber or digital attacks of critical systems or data.
+definition: Programs and activities intended to support the ability to detect, respond
+  to, or recover from cyber or digital attacks of critical systems or data.
 focus_area: Cybersecurity
 largest_program:
   expenditure_amount: 0.0

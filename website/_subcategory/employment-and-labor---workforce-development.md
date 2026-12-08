@@ -4,51 +4,50 @@ agencies: '[{"title":"Department of Education","total_num_programs":10,"total_ob
   of Veterans Affairs","total_num_programs":6,"total_obs":1423595459.0},{"title":"Corporation
   for National and Community Service","total_num_programs":10,"total_obs":511695840.58},{"title":"Department
   of Health and Human Services","total_num_programs":28,"total_obs":434005607.90999997},{"title":"Department
-  of the Interior","total_num_programs":12,"total_obs":292163825.3},{"title":"Department
-  of Defense","total_num_programs":1,"total_obs":101156414.0},{"title":"National Aeronautics
-  and Space Administration","total_num_programs":2,"total_obs":88604095.84},{"title":"Department
-  of Agriculture","total_num_programs":13,"total_obs":28306919.73},{"title":"Social
+  of the Interior","total_num_programs":11,"total_obs":292163825.3},{"title":"Department
+  of Defense","total_num_programs":2,"total_obs":265475483.88},{"title":"National
+  Aeronautics and Space Administration","total_num_programs":2,"total_obs":88604095.84},{"title":"Social
   Security Administration","total_num_programs":1,"total_obs":20000000.0},{"title":"Department
-  of State","total_num_programs":3,"total_obs":15103735.0},{"title":"Department of
-  Transportation","total_num_programs":6,"total_obs":7392878.75},{"title":"The Institute
-  of Museum and Library Services","total_num_programs":2,"total_obs":6945893.53},{"title":"Environmental
-  Protection Agency","total_num_programs":3,"total_obs":6711638.0},{"title":"Department
+  of State","total_num_programs":2,"total_obs":10926000.0},{"title":"Environmental
+  Protection Agency","total_num_programs":4,"total_obs":9082388.0},{"title":"Department
+  of Transportation","total_num_programs":6,"total_obs":7392878.75},{"title":"The
+  Institute of Museum and Library Services","total_num_programs":2,"total_obs":6945893.53},{"title":"Department
+  of Agriculture","total_num_programs":10,"total_obs":6586021.43},{"title":"Department
   of Energy","total_num_programs":2,"total_obs":2970553.8899999997},{"title":"U.S.
   Election Assistance Commission","total_num_programs":1,"total_obs":0.0},{"title":"Small
   Business Administration","total_num_programs":1,"total_obs":0.0},{"title":"Morris
   K. Udall Scholarship and Excellence in National Environmental Policy Foundation","total_num_programs":1,"total_obs":0.0},{"title":"Department
   of Commerce","total_num_programs":1,"total_obs":0.0},{"title":"Department of Housing
   and Urban Development","total_num_programs":1,"total_obs":-951973.67}]'
-applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":53},{"title":"State","total_num_programs":41},{"title":"Federally
-  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":36},{"title":"U.S.
-  State Government (including the District of Columbia)","total_num_programs":33},{"title":"Not-for-Profit
-  Organization","total_num_programs":31},{"title":"Other","total_num_programs":24},{"title":"Local","total_num_programs":23},{"title":"For-Profit
-  Organization","total_num_programs":21},{"title":"U.S. Territory (or Possession)
-  Government (including freely-associated states)","total_num_programs":21},{"title":"Tribal","total_num_programs":18},{"title":"County
+applicant_types: '[{"title":"Nonprofit Organization","total_num_programs":51},{"title":"State","total_num_programs":40},{"title":"Federally
+  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":35},{"title":"U.S.
+  State Government (including the District of Columbia)","total_num_programs":34},{"title":"Not-for-Profit
+  Organization","total_num_programs":31},{"title":"Local","total_num_programs":23},{"title":"Other","total_num_programs":23},{"title":"U.S.
+  Territory (or Possession) Government (including freely-associated states)","total_num_programs":22},{"title":"For-Profit
+  Organization","total_num_programs":20},{"title":"Tribal","total_num_programs":18},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
   with geographic regional control and authority)","total_num_programs":16},{"title":"Department
   or Agency of a U.S. State Government","total_num_programs":16},{"title":"Other Local
   Government Consortium, Regional Organization (Intrastate), or Other Local Government
-  Combination","total_num_programs":15},{"title":"Public nonprofit institution/organization
-  (includes institutions of higher education and hospitals)","total_num_programs":14},{"title":"Department
-  or Agency of a U.S. Territorial Government","total_num_programs":13},{"title":"Territorial","total_num_programs":13},{"title":"Municipality
+  Combination","total_num_programs":15},{"title":"Department or Agency of a U.S. Territorial
+  Government","total_num_programs":13},{"title":"Public nonprofit institution/organization
+  (includes institutions of higher education and hospitals)","total_num_programs":13},{"title":"Territorial","total_num_programs":13},{"title":"Municipality
   or Township government (inclusive of cities, towns, boroughs (except in Alaska),
   and villages)","total_num_programs":12},{"title":"Private nonprofit institution/organization
-  (includes institutions of higher education and hospitals)","total_num_programs":12},{"title":"Interstate
+  (includes institutions of higher education and hospitals)","total_num_programs":11},{"title":"Interstate
   Organization","total_num_programs":8},{"title":"Local (includes State-designated
   Indian Tribes, excludes institutions of higher education and hospitals","total_num_programs":8},{"title":"Other
   private institutions/organizations","total_num_programs":8},{"title":"Other public
-  institution/organization","total_num_programs":7},{"title":"School District","total_num_programs":7},{"title":"Small
-  Business Person","total_num_programs":7},{"title":"State (includes District of Columbia,
-  public institutions of higher education and hospitals)","total_num_programs":7},{"title":"Foreign
+  institution/organization","total_num_programs":7},{"title":"School District","total_num_programs":7},{"title":"State
+  (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":7},{"title":"Foreign
   Non-Government Nonprofit Organization","total_num_programs":6},{"title":"Foreign
   Non-Government Not-for-Profit Organization","total_num_programs":6},{"title":"Foreign
   Non-Governmental For-Profit Organization","total_num_programs":6},{"title":"Indian/Native
   American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":6},{"title":"International
-  Organization","total_num_programs":6},{"title":"Public Housing Authority","total_num_programs":6},{"title":"U.S.
-  Federal Government","total_num_programs":6},{"title":"Unrestricted by Entity Type","total_num_programs":6},{"title":"Federally
-  Recognized Indian Tribal Governments","total_num_programs":5},{"title":"Quasi-public
-  nonprofit institution/organization","total_num_programs":5},{"title":"Specialized
+  Organization","total_num_programs":6},{"title":"Public Housing Authority","total_num_programs":6},{"title":"Small
+  Business Person","total_num_programs":6},{"title":"U.S. Federal Government","total_num_programs":6},{"title":"Unrestricted
+  by Entity Type","total_num_programs":6},{"title":"Federally Recognized Indian Tribal
+  Governments","total_num_programs":5},{"title":"Quasi-public nonprofit institution/organization","total_num_programs":5},{"title":"Specialized
   group (e.g. health professionals, students, veterans)","total_num_programs":5},{"title":"Active-Duty
   Service Person (including dependents","total_num_programs":4},{"title":"Native American
   Organizations (includes Indian groups, cooperatives, corporations, partnerships,
@@ -106,21 +105,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -220,7 +217,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -260,7 +257,9 @@ programs: '[{"cfda":"84.126","permalink":"/program/84.126","title":"Rehabilitati
   Force Educational Assistance","popular_name":"(Montgomery GI-Bill Active Duty (MGIB)
   - Chapter 30)","agency":"Department of Veterans Affairs","total_obs":179953419.0,"program_type":"assistance_listing"},{"cfda":"17.801","permalink":"/program/17.801","title":"Jobs
   for Veterans State Grants","popular_name":"Jobs for Veterans State Grants (JVSG)","agency":"Department
-  of Labor","total_obs":173812348.7,"program_type":"assistance_listing"},{"cfda":"93.674","permalink":"/program/93.674","title":"John
+  of Labor","total_obs":173812348.7,"program_type":"assistance_listing"},{"cfda":"12.404","permalink":"/program/12.404","title":"National
+  Guard ChalleNGe Program","popular_name":"National Guard Youth ChalleNGe Program","agency":"Department
+  of Defense","total_obs":164319069.88,"program_type":"assistance_listing"},{"cfda":"93.674","permalink":"/program/93.674","title":"John
   H. Chafee Foster Care Program for Successful Transition to Adulthood","popular_name":"The
   Chafee Program","agency":"Department of Health and Human Services","total_obs":139189057.22,"program_type":"assistance_listing"},{"cfda":"17.285","permalink":"/program/17.285","title":"Registered
   Apprenticeship","popular_name":"Office of Apprenticeship","agency":"Department of
@@ -308,9 +307,7 @@ programs: '[{"cfda":"84.126","permalink":"/program/84.126","title":"Rehabilitati
   Work Incentives Planning and Assistance (WIPA) Program or Work Incentives Outreach
   Program","agency":"Social Security Administration","total_obs":20000000.0,"program_type":"assistance_listing"},{"cfda":"94.003","permalink":"/program/94.003","title":"AmeriCorps
   State Commissions Support Grant","popular_name":"AmeriCorps State Commissions Support
-  Grant 94.003","agency":"Corporation for National and Community Service","total_obs":19534337.0,"program_type":"assistance_listing"},{"cfda":"10.329","permalink":"/program/10.329","title":"Crop
-  Protection and Pest Management Competitive Grants Program","popular_name":"Crop
-  Protection and Pest Management (CPPM)","agency":"Department of Agriculture","total_obs":18939020.54,"program_type":"assistance_listing"},{"cfda":"17.281","permalink":"/program/17.281","title":"WIOA
+  Grant 94.003","agency":"Corporation for National and Community Service","total_obs":19534337.0,"program_type":"assistance_listing"},{"cfda":"17.281","permalink":"/program/17.281","title":"WIOA
   Dislocated Worker National Reserve Technical Assistance and Training","popular_name":null,"agency":"Department
   of Labor","total_obs":17970629.34,"program_type":"assistance_listing"},{"cfda":"84.101","permalink":"/program/84.101","title":"Career
   and Technical Education - Grants to Native Americans and Alaska Natives","popular_name":null,"agency":"Department
@@ -343,18 +340,16 @@ programs: '[{"cfda":"84.126","permalink":"/program/84.126","title":"Rehabilitati
   Work Grants","popular_name":"Native Employment Works (NEW) Program","agency":"Department
   of Health and Human Services","total_obs":4304056.0,"program_type":"assistance_listing"},{"cfda":"17.701","permalink":"/program/17.701","title":"Women
   in Apprenticeship and Nontraditional Occupations (\u201cWANTO\u201d) Technical Assistance
-  Grant Program","popular_name":"WANTO Grants","agency":"Department of Labor","total_obs":4223608.82,"program_type":"assistance_listing"},{"cfda":"19.421","permalink":"/program/19.421","title":"Academic
-  Exchange Programs - English Language Programs","popular_name":"English Access Scholarship;
-  English Language Fellow Specialist Virtual Educator; and Online Professional English
-  Network (OPEN) Programs","agency":"Department of State","total_obs":4177735.0,"program_type":"assistance_listing"},{"cfda":"84.259","permalink":"/program/84.259","title":"Native
+  Grant Program","popular_name":"WANTO Grants","agency":"Department of Labor","total_obs":4223608.82,"program_type":"assistance_listing"},{"cfda":"84.259","permalink":"/program/84.259","title":"Native
   Hawaiian Career and Technical Education","popular_name":null,"agency":"Department
   of Education","total_obs":3599620.0,"program_type":"assistance_listing"},{"cfda":"10.336","permalink":"/program/10.336","title":"Veterinary
-  Services Grant Program","popular_name":"VSGP","agency":"Department of Agriculture","total_obs":3584217.85,"program_type":"assistance_listing"},{"cfda":"10.320","permalink":"/program/10.320","title":"Sun
-  Grant Program","popular_name":null,"agency":"Department of Agriculture","total_obs":2781877.76,"program_type":"assistance_listing"},{"cfda":"45.032","permalink":"/program/45.032","title":"21st
+  Services Grant Program","popular_name":"VSGP","agency":"Department of Agriculture","total_obs":3584217.85,"program_type":"assistance_listing"},{"cfda":"45.032","permalink":"/program/45.032","title":"21st
   Century Museum Professional Program","popular_name":"21st Century Museum Professional
   Program","agency":"The Institute of Museum and Library Services","total_obs":2499655.0,"program_type":"assistance_listing"},{"cfda":"10.334","permalink":"/program/10.334","title":"Enhancing
   Agricultural Opportunities for Military Veterans Competitive Grants Program","popular_name":"AgVets","agency":"Department
-  of Agriculture","total_obs":2443448.47,"program_type":"assistance_listing"},{"cfda":"81.137","permalink":"/program/81.137","title":"Minority
+  of Agriculture","total_obs":2443448.47,"program_type":"assistance_listing"},{"cfda":"66.950","permalink":"/program/66.950","title":"National
+  Environmental Education Training Program","popular_name":"Teacher Training Program","agency":"Environmental
+  Protection Agency","total_obs":2370750.0,"program_type":"assistance_listing"},{"cfda":"81.137","permalink":"/program/81.137","title":"Minority
   Economic Impact","popular_name":"Minority Education Awards and Minority Business
   and Economic Development Programs","agency":"Department of Energy","total_obs":1970553.89,"program_type":"assistance_listing"},{"cfda":"15.546","permalink":"/program/15.546","title":"Youth
   Conservation","popular_name":null,"agency":"Department of the Interior","total_obs":1493065.68,"program_type":"assistance_listing"},{"cfda":"64.130","permalink":"/program/64.130","title":"Veteran
@@ -392,9 +387,7 @@ programs: '[{"cfda":"84.126","permalink":"/program/84.126","title":"Rehabilitati
   Digestive, Kidney Extramural Research - Training, Individual","popular_name":null,"agency":"Department
   of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.KTS","permalink":"/program/93.KTS","title":"Diabetes,
   Digestive, Kidney Extramural Research - Training, Institutional","popular_name":null,"agency":"Department
-  of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"15.569","permalink":"/program/15.569","title":"Educational
-  Outreach","popular_name":"Water Education Foundation Outreach","agency":"Department
-  of the Interior","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.ESF","permalink":"/program/93.ESF","title":"Environmental
+  of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.ESF","permalink":"/program/93.ESF","title":"Environmental
   Health Sciences - Individual Training","popular_name":"National Institute of Environmental
   Health Sciences","agency":"Department of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.EST","permalink":"/program/93.EST","title":"Environmental
   Health Sciences - Institutional Training","popular_name":"National Institute of
@@ -462,8 +455,7 @@ programs: '[{"cfda":"84.126","permalink":"/program/84.126","title":"Rehabilitati
   Business Administration","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.467","permalink":"/program/10.467","title":"Student
   Internship Programs","popular_name":null,"agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"20.296","permalink":"/program/20.296","title":"Surface
   Transportation Workforce Development, Training, and Education 504(e)","popular_name":"504(e)
-  Program","agency":"Department of Transportation","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.350","permalink":"/program/10.350","title":"Technical
-  Assistance to Cooperatives","popular_name":"TAC","agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.049","permalink":"/program/10.049","title":"Tribal
+  Program","agency":"Department of Transportation","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.049","permalink":"/program/10.049","title":"Tribal
   Youth & Workforce Development","popular_name":null,"agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.187","permalink":"/program/93.187","title":"Undergraduate
   Scholarship Program for Individuals from Disadvantaged Backgrounds","popular_name":"NIH
   Undergraduate Scholarship Program (UGSP)","agency":"Department of Health and Human
@@ -496,6 +488,6 @@ programs: '[{"cfda":"84.126","permalink":"/program/84.126","title":"Rehabilitati
 title: Workforce Development
 total_num_agencies: 20
 total_num_applicant_types: 74
-total_num_programs: 128
-total_obs: 12220987413.52
+total_num_programs: 125
+total_obs: 12361778600.100002
 ---

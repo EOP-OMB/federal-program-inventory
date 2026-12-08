@@ -1,7 +1,7 @@
 ---
 category: Transportation
-definition: Programs and activities supporting multi-modal public transit systems
-  and transportation modes.
+definition: Programs and activities intended to support multi-modal public transit
+  systems and transportation modes.
 focus_area: Multi–modal Transportation
 largest_program:
   expenditure_amount: 9766979367.55

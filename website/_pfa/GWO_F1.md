@@ -1,7 +1,7 @@
 ---
 category: Disaster Prevention and Relief
-definition: Programs and activities supporting delivery capabilities of aide or relief
-  to communities impacted by disasters.
+definition: Programs and activities intended to support delivery capabilities of aide
+  or relief to communities impacted by disasters.
 focus_area: Disaster Readiness, Response, and Relief
 largest_program:
   expenditure_amount: 28290790377.52

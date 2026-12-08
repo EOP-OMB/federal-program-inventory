@@ -1,7 +1,7 @@
 ---
 category: Natural Resources
-definition: Programs and activities supporting recreational opportunities for the
-  public to enjoy the nation's scenic landscapes and public lands.
+definition: Programs and activities intended to support recreational opportunities
+  for the public to enjoy the nation's scenic landscapes and public lands.
 focus_area: Recreational Resources
 largest_program:
   expenditure_amount: 1014544148.73

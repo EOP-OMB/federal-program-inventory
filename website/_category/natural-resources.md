@@ -1,26 +1,26 @@
 ---
-agencies: '[{"title":"Department of Agriculture","total_num_programs":76,"total_obs":6590275134.4},{"title":"Department
-  of the Interior","total_num_programs":139,"total_obs":3725533078.81},{"title":"Department
+agencies: '[{"title":"Department of Agriculture","total_num_programs":77,"total_obs":6590275134.4},{"title":"Department
+  of the Interior","total_num_programs":140,"total_obs":3725533078.81},{"title":"Department
   of Commerce","total_num_programs":27,"total_obs":833064119.4699999},{"title":"Environmental
   Protection Agency","total_num_programs":21,"total_obs":592547847.0},{"title":"Department
   of Defense","total_num_programs":9,"total_obs":161774764.81000003},{"title":"Department
   of the Treasury","total_num_programs":2,"total_obs":110000000.0},{"title":"Department
   of Transportation","total_num_programs":5,"total_obs":106646404.41999999},{"title":"Department
-  of Health and Human Services","total_num_programs":1,"total_obs":0.0}]'
-applicant_types: '[{"title":"State","total_num_programs":112},{"title":"Federally
+  of State","total_num_programs":1,"total_obs":63236066.66},{"title":"Department of
+  Health and Human Services","total_num_programs":1,"total_obs":0.0}]'
+applicant_types: '[{"title":"State","total_num_programs":113},{"title":"Federally
   Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":68},{"title":"Local","total_num_programs":66},{"title":"Local
   (includes State-designated Indian Tribes, excludes institutions of higher education
   and hospitals","total_num_programs":66},{"title":"Federally Recognized Indian Tribal
-  Governments","total_num_programs":64},{"title":"State (includes District of Columbia,
-  public institutions of higher education and hospitals)","total_num_programs":61},{"title":"Private
+  Governments","total_num_programs":64},{"title":"Private nonprofit institution/organization
+  (includes institutions of higher education and hospitals)","total_num_programs":61},{"title":"State
+  (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":61},{"title":"Public
   nonprofit institution/organization (includes institutions of higher education and
   hospitals)","total_num_programs":60},{"title":"U.S. State Government (including
-  the District of Columbia)","total_num_programs":60},{"title":"Public nonprofit institution/organization
-  (includes institutions of higher education and hospitals)","total_num_programs":59},{"title":"Nonprofit
-  Organization","total_num_programs":56},{"title":"Tribal","total_num_programs":40},{"title":"Unrestricted
+  the District of Columbia)","total_num_programs":60},{"title":"Nonprofit Organization","total_num_programs":56},{"title":"Tribal","total_num_programs":40},{"title":"Unrestricted
   by Entity Type","total_num_programs":35},{"title":"Native American Organizations
   (includes Indian groups, cooperatives, corporations, partnerships, associations)","total_num_programs":31},{"title":"Federal","total_num_programs":29},{"title":"Indian/Native
-  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":29},{"title":"Other","total_num_programs":28},{"title":"Other
+  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":29},{"title":"Other","total_num_programs":29},{"title":"Other
   Local Government Consortium, Regional Organization (Intrastate), or Other Local
   Government Combination","total_num_programs":26},{"title":"Territorial","total_num_programs":26},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
@@ -47,15 +47,16 @@ applicant_types: '[{"title":"State","total_num_programs":112},{"title":"Federall
   group (e.g. health professionals, students, veterans)","total_num_programs":5},{"title":"U.S.
   Territories and possessions (includes institutions of higher education and hospitals)","total_num_programs":5},{"title":"Department
   or Agency of a U.S. Territorial Government","total_num_programs":3},{"title":"Foreign
-  Government","total_num_programs":3},{"title":"Government - General","total_num_programs":3},{"title":"Minority
-  group","total_num_programs":2},{"title":"Nonprofit without 501C3 IRS Status (Other
-  than Institution of Higher Education)","total_num_programs":2},{"title":"Other (specify)","total_num_programs":2},{"title":"Farmworker","total_num_programs":1},{"title":"For-Profit
+  Government","total_num_programs":3},{"title":"Government - General","total_num_programs":3},{"title":"International
+  Organization","total_num_programs":2},{"title":"Minority group","total_num_programs":2},{"title":"Nonprofit
+  without 501C3 IRS Status (Other than Institution of Higher Education)","total_num_programs":2},{"title":"Other
+  (specify)","total_num_programs":2},{"title":"Farmworker","total_num_programs":1},{"title":"For-Profit
   Organization (Other than Small Business)","total_num_programs":1},{"title":"Foreign
   Non-Government Nonprofit Organization","total_num_programs":1},{"title":"Foreign
   Non-Governmental For-Profit Organization","total_num_programs":1},{"title":"Independent
-  School District","total_num_programs":1},{"title":"International Organization","total_num_programs":1},{"title":"Public/Indian
-  Housing Authority","total_num_programs":1},{"title":"School District Government","total_num_programs":1},{"title":"Small
-  Business Person","total_num_programs":1},{"title":"Tribally Designated Housing Authority","total_num_programs":1}]'
+  School District","total_num_programs":1},{"title":"Public/Indian Housing Authority","total_num_programs":1},{"title":"School
+  District Government","total_num_programs":1},{"title":"Small Business Person","total_num_programs":1},{"title":"Tribally
+  Designated Housing Authority","total_num_programs":1}]'
 categories_subcategories:
 - permalink: /category/agricultural
   subcategories:
@@ -97,21 +98,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -211,7 +210,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -226,13 +225,13 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/natural-resources
-sub_cats: '[{"title":"Conservation and Land Management","permalink":"/category/natural-resources/conservation-and-land-management","total_num_programs":159,"total_obs":6292434996.819999},{"title":"Recreational
-  Resources","permalink":"/category/natural-resources/recreational-resources","total_num_programs":32,"total_obs":2750023017.340001},{"title":"Water
-  Resources","permalink":"/category/natural-resources/water-resources","total_num_programs":89,"total_obs":3077383334.7499995}]'
+sub_cats: '[{"title":"Conservation and Land Management","permalink":"/category/natural-resources/conservation-and-land-management","total_num_programs":161,"total_obs":6355671063.480002},{"title":"Recreational
+  Resources","permalink":"/category/natural-resources/recreational-resources","total_num_programs":32,"total_obs":2750023017.3400006},{"title":"Water
+  Resources","permalink":"/category/natural-resources/water-resources","total_num_programs":90,"total_obs":3077383334.7500005}]'
 title: Natural Resources
-total_num_agencies: 8
+total_num_agencies: 9
 total_num_applicant_types: 80
-total_num_programs: 280
+total_num_programs: 283
 total_num_sub_cats: 3
-total_obs: 12119841348.909998
+total_obs: 12183077415.569998
 ---

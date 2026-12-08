@@ -39,7 +39,6 @@ STATIC_PATHS = [
     "/",
     "/category",
     "/about/fpi",
-    "/about/terms",
     "/program/96.002",
     "/pfa/GWO_N3",
 ]

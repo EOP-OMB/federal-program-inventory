@@ -99,21 +99,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -213,7 +211,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -228,7 +226,7 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/science-and-technology
-sub_cats: '[{"title":"General science and basic research","permalink":"/category/science-and-technology/general-science-and-basic-research","total_num_programs":74,"total_obs":10704263309.84}]'
+sub_cats: '[{"title":"General Science and Basic Research","permalink":"/category/science-and-technology/general-science-and-basic-research","total_num_programs":74,"total_obs":10704263309.84}]'
 title: Science and Technology
 total_num_agencies: 11
 total_num_applicant_types: 77

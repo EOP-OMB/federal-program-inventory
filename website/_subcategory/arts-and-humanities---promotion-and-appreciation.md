@@ -1,11 +1,12 @@
 ---
 agencies: '[{"title":"The Institute of Museum and Library Services","total_num_programs":8,"total_obs":239025739.62},{"title":"Department
-  of Education","total_num_programs":5,"total_obs":216193204.71},{"title":"National
+  of Education","total_num_programs":6,"total_obs":216162764.28000003},{"title":"National
   Endowment for the Arts","total_num_programs":3,"total_obs":116320336.16},{"title":"National
   Endowment for the Humanities","total_num_programs":11,"total_obs":58438702.589999996},{"title":"Department
   of Homeland Security","total_num_programs":2,"total_obs":9514042.68},{"title":"Department
-  of the Interior","total_num_programs":1,"total_obs":2749117.0},{"title":"National
-  Archives and Records Administration","total_num_programs":1,"total_obs":0.0},{"title":"Library
+  of State","total_num_programs":1,"total_obs":4177735.0},{"title":"Department of
+  the Interior","total_num_programs":2,"total_obs":2749117.0},{"title":"National Archives
+  and Records Administration","total_num_programs":1,"total_obs":0.0},{"title":"Library
   of Congress","total_num_programs":2,"total_obs":0.0},{"title":"Department of Health
   and Human Services","total_num_programs":1,"total_obs":0.0},{"title":"Department
   of Defense","total_num_programs":1,"total_obs":0.0}]'
@@ -18,25 +19,26 @@ applicant_types: '[{"title":"Federally Recognized Indian/Native American/Alaska 
   and villages)","total_num_programs":13},{"title":"Not-for-Profit Organization","total_num_programs":13},{"title":"U.S.
   State Government (including the District of Columbia)","total_num_programs":13},{"title":"Other
   Local Government Consortium, Regional Organization (Intrastate), or Other Local
-  Government Combination","total_num_programs":11},{"title":"Nonprofit Organization","total_num_programs":9},{"title":"State","total_num_programs":8},{"title":"Private
+  Government Combination","total_num_programs":11},{"title":"Nonprofit Organization","total_num_programs":10},{"title":"State","total_num_programs":8},{"title":"Private
   nonprofit institution/organization (includes institutions of higher education and
-  hospitals)","total_num_programs":6},{"title":"Public nonprofit institution/organization
-  (includes institutions of higher education and hospitals)","total_num_programs":6},{"title":"Local","total_num_programs":5},{"title":"Tribal","total_num_programs":5},{"title":"Department
-  or Agency of a U.S. State Government","total_num_programs":4},{"title":"Department
-  or Agency of a U.S. Territorial Government","total_num_programs":3},{"title":"Other
-  public institution/organization","total_num_programs":3},{"title":"State (includes
-  District of Columbia, public institutions of higher education and hospitals)","total_num_programs":3},{"title":"Federally
-  Recognized Indian Tribal Governments","total_num_programs":2},{"title":"Local (includes
-  State-designated Indian Tribes, excludes institutions of higher education and hospitals","total_num_programs":2},{"title":"Native
-  American Organizations (includes Indian groups, cooperatives, corporations, partnerships,
-  associations)","total_num_programs":2},{"title":"Other","total_num_programs":2},{"title":"Other
+  hospitals)","total_num_programs":7},{"title":"Public nonprofit institution/organization
+  (includes institutions of higher education and hospitals)","total_num_programs":7},{"title":"Local","total_num_programs":5},{"title":"Tribal","total_num_programs":5},{"title":"Department
+  or Agency of a U.S. State Government","total_num_programs":4},{"title":"State (includes
+  District of Columbia, public institutions of higher education and hospitals)","total_num_programs":4},{"title":"Department
+  or Agency of a U.S. Territorial Government","total_num_programs":3},{"title":"Federally
+  Recognized Indian Tribal Governments","total_num_programs":3},{"title":"Native American
+  Organizations (includes Indian groups, cooperatives, corporations, partnerships,
+  associations)","total_num_programs":3},{"title":"Other public institution/organization","total_num_programs":3},{"title":"Local
+  (includes State-designated Indian Tribes, excludes institutions of higher education
+  and hospitals","total_num_programs":2},{"title":"Other","total_num_programs":2},{"title":"Other
   private institutions/organizations","total_num_programs":2},{"title":"U.S. Territories
   and possessions (includes institutions of higher education and hospitals)","total_num_programs":2},{"title":"Unrestricted
   by Individual Type","total_num_programs":2},{"title":"Anyone/general public","total_num_programs":1},{"title":"Indian/Native
   American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":1},{"title":"Individual/Family","total_num_programs":1},{"title":"Minority
   group","total_num_programs":1},{"title":"Non-Government - General","total_num_programs":1},{"title":"Other
-  Special Disctrict Government","total_num_programs":1},{"title":"Profit organization","total_num_programs":1},{"title":"School
-  District","total_num_programs":1},{"title":"Small business (less than 500 employees)","total_num_programs":1},{"title":"Specialized
+  Special Disctrict Government","total_num_programs":1},{"title":"Profit organization","total_num_programs":1},{"title":"Quasi-public
+  nonprofit institution/organization","total_num_programs":1},{"title":"School District","total_num_programs":1},{"title":"Small
+  business (less than 500 employees)","total_num_programs":1},{"title":"Specialized
   group (e.g. health professionals, students, veterans)","total_num_programs":1},{"title":"Sponsored
   organization","total_num_programs":1},{"title":"Territorial","total_num_programs":1},{"title":"U.S.
   Federal Government","total_num_programs":1}]'
@@ -81,21 +83,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
-  - permalink: /category/employment-and-labor/occupational--health-and-safety
-    title: Occupational  Health and Safety
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -195,7 +195,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -247,7 +247,10 @@ programs: '[{"cfda":"45.310","permalink":"/program/45.310","title":"Grants to St
   Services","total_obs":5234564.36,"program_type":"assistance_listing"},{"cfda":"45.033","permalink":"/program/45.033","title":"Museum
   Grants for American Latino History and Culture","popular_name":"Museum Grants for
   American Latino History and Culture","agency":"The Institute of Museum and Library
-  Services","total_obs":4258263.0,"program_type":"assistance_listing"},{"cfda":"45.308","permalink":"/program/45.308","title":"Native
+  Services","total_obs":4258263.0,"program_type":"assistance_listing"},{"cfda":"19.421","permalink":"/program/19.421","title":"Academic
+  Exchange Programs - English Language Programs","popular_name":"English Access Scholarship;
+  English Language Fellow Specialist Virtual Educator; and Online Professional English
+  Network (OPEN) Programs","agency":"Department of State","total_obs":4177735.0,"program_type":"assistance_listing"},{"cfda":"45.308","permalink":"/program/45.308","title":"Native
   American/Native Hawaiian Museum Services Program","popular_name":"Native American/Native
   Hawaiian Museum Services Program","agency":"The Institute of Museum and Library
   Services","total_obs":3476154.55,"program_type":"assistance_listing"},{"cfda":"45.161","permalink":"/program/45.161","title":"Promotion
@@ -278,14 +281,18 @@ programs: '[{"cfda":"45.310","permalink":"/program/45.310","title":"Grants to St
   Garden of American Heroes: Statues","popular_name":null,"agency":"National Endowment
   for the Humanities","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"12.025","permalink":"/program/12.025","title":"Native
   American Consultation to Identify Sacred Sites and Traditional Cultural Properties","popular_name":"Native
-  American Consultation","agency":"Department of Defense","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.587","permalink":"/program/93.587","title":"Promote
+  American Consultation","agency":"Department of Defense","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"15.161","permalink":"/program/15.161","title":"Native
+  Language Immersion Grant","popular_name":"Native Language Immersion Grant","agency":"Department
+  of the Interior","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"93.587","permalink":"/program/93.587","title":"Promote
   the Survival and Continuing Vitality of Native American Languages","popular_name":"Native
   American Language Preservation and Maintenance (P&M) and the Esther Martinez Immersion
   (EMI)","agency":"Department of Health and Human Services","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"42.010","permalink":"/program/42.010","title":"Teaching
-  with Primary Sources","popular_name":null,"agency":"Library of Congress","total_obs":0.0,"program_type":"assistance_listing"}]'
+  with Primary Sources","popular_name":null,"agency":"Library of Congress","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"84.016","permalink":"/program/84.016","title":"Undergraduate
+  International Studies and Foreign Language Programs","popular_name":null,"agency":"Department
+  of Education","total_obs":-30440.43,"program_type":"assistance_listing"}]'
 title: Promotion and Appreciation
-total_num_agencies: 10
-total_num_applicant_types: 48
-total_num_programs: 35
-total_obs: 642241142.7600001
+total_num_agencies: 11
+total_num_applicant_types: 49
+total_num_programs: 38
+total_obs: 646388437.33
 ---

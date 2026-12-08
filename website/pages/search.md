@@ -264,14 +264,13 @@ categories:
   - title: Disaster Readiness, Response, and Relief
   title: Disaster Prevention and Relief
 - sub_categories:
-  - title: Early Childhood Education and Childcare
+  - title: Early Learning and Childcare
   - title: Educational Environments
   - title: K–12 Education
   - title: Post–Secondary Education
-  - title: STEM Education
   title: Education
 - sub_categories:
-  - title: Occupational  Health and Safety
+  - title: Occupational Health and Safety
   - title: Workforce Development
   title: Employment and Labor
 - sub_categories:
@@ -284,12 +283,9 @@ categories:
   - title: Food and Nutrition Assistance
   title: Food and Nutrition
 - sub_categories:
-  - title: Central Personnel Management
   - title: Debt Service
   - title: Fees and Receipts
   - title: General Property and Records Management
-  - title: Judiciary Branch Functions
-  - title: Legislative Branch Functions
   title: General Government
 - sub_categories:
   - title: Child Welfare
@@ -327,7 +323,7 @@ categories:
   - title: Water Resources
   title: Natural Resources
 - sub_categories:
-  - title: General science and basic research
+  - title: General Science and Basic Research
   title: Science and Technology
 - sub_categories:
   - title: Air Transportation
@@ -573,8 +569,7 @@ other_agencies:
   title: United States International Development Finance Corporation
 permalink: /search.html
 pfa_options:
-- title: Adoption and Foster-care Assistance Programs
-- title: Adult Literacy
+- title: Adoption and Foster-care Programs
 - title: Agricultural Incentives and Support
 - title: Agriculture Production and Operation
 - title: Agriculture Research
@@ -584,18 +579,16 @@ pfa_options:
 - title: Arts Education and Programming
 - title: Aviation Safety
 - title: Chronic Disease and Risk Factors
+- title: Civic Engagement
 - title: Clean Air and Water Programs
 - title: Collection of Fees and Receipts
 - title: Combat Transnational Crime
 - title: Commercial Distribution Infrastructure
 - title: Community, Area, and Regional Economic Programs
-- title: Completion of STEM Degrees, Certificates, Credentialing, and Training
 - title: Conduct Foreign Affairs
 - title: Conservation of Natural Habitats and Ecosystems
 - title: Conservation of Wildlife and Natural Resources
-- title: Constitutional and Civil Rights
 - title: Consumer Regulation, Inspection, and Enforcement
-- title: Crime Prevention
 - title: Criminal Recidivism
 - title: Critical Infrastructure
 - title: Cultural Institution Engagement
@@ -608,21 +601,21 @@ pfa_options:
 - title: Domestic Energy Production
 - title: Drinking Water
 - title: Drug and Healthcare Costs
-- title: Early Childhood Education and Childcare
+- title: Early Learning and Childcare
 - title: Education Workforce
-- title: End Illegal Immigration
 - title: Energy Grid Reliability (Infrastructure)
 - title: Energy Research and Development (R&D)
 - title: Environmental Hazard Mitigation
 - title: Environmental Research
-- title: Food Distribution Networks
-- title: Food Supply Chains
+- title: Financial Independence
+- title: Food Supply and Distribution
 - title: Food and Nutrition Benefits
 - title: Foreign Information and Exchange
 - title: Forensic Sciences
 - title: Forest and Land Stewardship
 - title: Grow American Businesses
 - title: Health Education, Communication, and Outreach
+- title: Health System Care
 - title: Health and Medical Research
 - title: Health of People with Disabilities
 - title: Health of Veterans' and their Families
@@ -639,16 +632,15 @@ pfa_options:
 - title: International Financial Activities
 - title: K-12 Programs
 - title: Law Enforcement Readiness
+- title: Law Enforcement and Criminal Justice Operations
+- title: Legal Services and Election Administration
 - title: Lending and Investment Opportunities
 - title: Management of Federal Assets and Property
 - title: Maternal, Infant, and Child Health
 - title: Mental and Behavioral Health
 - title: Military Training and Education
-- title: Older Adult Health and Independence
 - title: Patient Safety and Privacy
 - title: Payment of Interest on Treasury Debt securities
-- title: Personal Financial Responsibility
-- title: Personnel and Human Capital Management
 - title: Physical Health and Wellness
 - title: Post-Secondary Programs
 - title: Preservation of Historic Sites and Artifacts
@@ -657,18 +649,15 @@ pfa_options:
 - title: Public Roadways
 - title: Public Transit Safety
 - title: Public Transportation Infrastructure System
-- title: Quality of Care Provided by Healthcare Systems
 - title: Rail Transportation
-- title: Returning to the Workforce
+- title: Refugee Resettlement, Citizenship, and Alien Programs
+- title: STEM Degrees, Certificates, Credentialing, and Training
 - title: STEM Education
-- title: STEM Education Preparedness
-- title: STEM Education Quality
 - title: STEM Workforce
 - title: Sanitation Services
-- title: School Readiness and Preparation
-- title: School Safety and Learning Quality
+- title: School Safety and Facilities
 - title: Scientific Research and Knowledge
-- title: Service and Civic Engagement Workforce
+- title: Senior Health and Wellbeing
 - title: Solid Waste Management Services
 - title: Substance Abuse Prevention and Recovery
 - title: Support for Victims of Crime
@@ -682,6 +671,7 @@ pfa_options:
 - title: Veterans Burial Benefits
 - title: Water Resource and Ecosystem Management
 - title: Wildfire Prevention
+- title: Workforce Transition and Participation
 - title: Workplace Safety and Health
 title: Program search
 ---

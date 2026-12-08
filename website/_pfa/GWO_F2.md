@@ -1,6 +1,6 @@
 ---
 category: Disaster Prevention and Relief
-definition: Programs and activities supporting communities’ ability to withstand,
+definition: Programs and activities intended to support communities’ ability to withstand,
   adapt to, or recover from disasters and emergencies.
 focus_area: Disaster Readiness, Response, and Relief
 largest_program:

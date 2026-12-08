@@ -1,7 +1,7 @@
 ---
 category: Energy
-definition: Programs and activities supporting energy research and innovation in areas
-  of energy efficiency or reliability.
+definition: Programs and activities intended to support energy research and innovation
+  in areas of efficiency or reliability.
 focus_area: Energy Supply
 largest_program:
   expenditure_amount: 5879226554.44
@@ -14,8 +14,8 @@ smallest_program:
   name: PHMSA Pipeline Safety Research and Development “Other Transaction Agreements”
   permalink: /program/20.723
 title: Energy Research and Development (R&D)
-total_agencies: 4
-total_expenditure: 9201761561.98
+total_agencies: 5
+total_expenditure: 9204543439.74
 where_used:
 - agency: Department of Energy
   expenditure_amount: 101217006.35
@@ -92,6 +92,11 @@ where_used:
   expenditure_amount: 5879226554.44
   name: State Energy Program
   permalink: /program/81.041
+  program_type: assistance_listing
+- agency: Department of Agriculture
+  expenditure_amount: 2781877.76
+  name: Sun Grant Program
+  permalink: /program/10.320
   program_type: assistance_listing
 - agency: Department of the Interior
   expenditure_amount: 236740.4

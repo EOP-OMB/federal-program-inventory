@@ -1,6 +1,6 @@
 ---
 category: Community and Regional Development
-definition: Programs and activities supporting stronger economies and business ecosystems
+definition: Programs and activities intended to support economies and business ecosystems
   in urban, rural, Tribal, or economically distressed regions.
 focus_area: Community, Area, and Regional Development
 largest_program:

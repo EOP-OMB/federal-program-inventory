@@ -1,7 +1,7 @@
 ---
 category: Energy
-definition: Programs and activities supporting reliability, stability, or resilience
-  of the energy grid and systems.
+definition: Programs and activities intended to support the reliability, stability,
+  or resilience of the energy grid and systems.
 focus_area: Energy Supply
 largest_program:
   expenditure_amount: 17220000000.0

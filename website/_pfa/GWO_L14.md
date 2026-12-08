@@ -1,6 +1,7 @@
 ---
 category: Health
-definition: Programs and activities supporting reach, quality, or reliability of healthcare.
+definition: Programs and activities intended to support reach, quality, or reliability
+  of healthcare.
 focus_area: Healthcare Access
 largest_program:
   expenditure_amount: 5294152431.37
