@@ -9,7 +9,6 @@ import jsonschema
 import os
 import sys
 import time
-from string import ascii_lowercase
 import requests
 import pandas as pd
 from tabula import read_pdf
@@ -121,10 +120,47 @@ def extract_organizations():
     # extract the JSON data for each organization
     organizations_json_list = []
     for organization_id in organization_ids_set:
-        lr = requests.get("https://sam.gov/api/prod/federalorganizations/"
-                          + "v1/organizations/" + organization_id, timeout=60)
-        org = lr.json()
-        organizations_json_list.append(json.dumps(org["_embedded"][0]["org"]))
+        tries = 0
+        status_code = 000
+        try_again = False
+        saved = False
+        while (try_again and tries < 5) or (status_code != 200 and tries < 5):
+            try_again = False
+            tries += 1
+            try:
+                lr = requests.get("https://sam.gov/api/prod/federalorganizations/"
+                                  + "v1/organizations/" + organization_id,
+                                  timeout=60)
+            except (requests.exceptions.ConnectionError,
+                    requests.exceptions.ReadTimeout):
+                print("Error: Connection / Timeout #" + str(tries) + " // "
+                      + str(organization_id))
+                status_code = 000
+                time.sleep(tries)
+                continue
+            status_code = lr.status_code
+            if status_code == 200 and len(lr.text) > 0:
+                try:
+                    org = lr.json()
+                except requests.exceptions.JSONDecodeError:
+                    try_again = True
+                    status_code = 000
+                    print("Error: Invalid JSON #" + str(tries) + " // "
+                          + str(organization_id))
+                    time.sleep(tries)
+                    continue
+                organizations_json_list.append(
+                    json.dumps(org["_embedded"][0]["org"]))
+                saved = True
+            elif len(lr.text) == 0:
+                try_again = True
+                status_code = 000
+                print("Error: No Content " + " // " + str(organization_id))
+                time.sleep(tries)
+        if not saved:
+            raise RuntimeError(
+                "Error: exceeded maximum tries // " + str(organization_id)
+            )
 
     # save the JSON
     with open(DISK_DIRECTORY + EXTRACTED_DIRECTORY + "organizations.json", "w",
@@ -136,51 +172,27 @@ def extract_organizations():
 def extract_usaspending_award_hashes():
     """Extracts a hash, used for linking to USAspending.gov search results,
     for each assistance listing number."""
-    programs: set = set()
+    listings_json: list = []
     with open(DISK_DIRECTORY + EXTRACTED_DIRECTORY
               + "assistance-listings.json", encoding="utf-8") as f:
         assistance_listings_list = json.load(f)
         for l in assistance_listings_list:
-            programs.add(str(l["data"]["programNumber"]))
-
-    # function to extract the JSON data from USAspending.gov for each
-    # assistance listing
-    def query_usaspending_cfda(q):
-        status_code = 000
-        while status_code != 200:
-            lr = requests.post(
-                "https://api.usaspending.gov/api/v2/autocomplete/cfda/",
-                data={"search_text": q, "limit": 10000}, timeout=60)
-            status_code = lr.status_code
-            if status_code == 200:
-                return lr.json()
-
-    # extracting by first letter allows us to significantly reduce the number
-    # of calls to USAspending.gov API
-    listings_json: list = []
-    for c in ascii_lowercase:
-        results = query_usaspending_cfda(c)
-        if "results" in results:
-            for r in results["results"]:
-                if r["program_number"] in programs:
-                    # USAspending.gov API requires this added attribute
-                    r["identifier"] = r["program_number"]
-                    programs.discard(r["program_number"])
-                    listings_json.append(r)
-                    print("AL Count: " + str(len(listings_json)))
-
-    for p in programs:
-        results = query_usaspending_cfda(p)
-        if "results" in results:
-            for r in results["results"]:
-                if r["program_number"] == p:
-                    # USAspending.gov API requires this added attribute
-                    r["identifier"] = r["program_number"]
-                    programs.discard(r["program_number"])
-                    listings_json.append(r)
-                    print("AL Count: " + str(len(listings_json)))
-                else:
-                    print("AL FAIL: " + p)
+            data = l.get("data", {})
+            program_number = str(data.get("programNumber") or "").strip()
+            if not program_number:
+                continue
+            alternative_names = data.get("alternativeNames") or []
+            popular_name = ""
+            if alternative_names and alternative_names[0]:
+                popular_name = alternative_names[0]
+            listings_json.append({
+                "program_number": program_number,
+                "program_title": data.get("title") or "",
+                "popular_name": popular_name,
+                # USAspending.gov API requires this added attribute
+                "identifier": program_number,
+            })
+            print("AL Count: " + str(len(listings_json)))
 
     # extract the hash for each program search results
     i = 0
@@ -404,13 +416,6 @@ def check_api_schemas():
         "https://sam.gov/api/prod/federalorganizations/"
             + "v1/organizations/cf361c0196b041b7afa31dadea8d8c33",
         "organization.json"
-    )
-
-    validate_api_schema_post(
-        "https://api.usaspending.gov/api/v2/autocomplete/cfda/",
-        {"search_text": "a", "limit": 10000},
-        {},
-        "autocomplete.json"
     )
 
     validate_api_schema_post(
