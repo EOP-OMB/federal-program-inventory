@@ -73,11 +73,11 @@ for aln in alns:
     title = fix_string_for_csv(detailed_aln_data['title'])
     assistance_types = fix_string_for_csv("|".join(assistance_types_list))
 
-    output.append(f'"{programNumber}","{title}","{agency}","{subagency}","{description}","{aln['modifiedDate']}","{aln['publishDate']}","{latestHistoricalIndex}","{assistance_types}"')
+    output.append(f'"{programNumber}","{title}","{agency}","{subagency}","{description}","{aln["modifiedDate"]}","{aln["publishDate"]}","{latestHistoricalIndex}","{assistance_types}"')
     aln_index += 1
 
 now = datetime.now()
-output_path = REPORTS_DIR / f"{now.strftime("%Y-%m-%d")}_all_alns.csv"
+output_path = REPORTS_DIR / f"{now.strftime('%Y-%m-%d')}_all_alns.csv"
 with open(output_path, 'w') as file:
     file.write('\n'.join(output))
 
