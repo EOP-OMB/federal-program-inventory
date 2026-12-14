@@ -5,6 +5,9 @@ services:
       - discovery.type=single-node
       - xpack.security.enabled=false  # Disable security features
       - xpack.security.transport.ssl.enabled=false  # Disable transport SSL
+      - "ES_JAVA_OPTS=-Xms4g -Xmx4g"
+    mem_limit: 8g
+    mem_reservation: 4g
     ports:
       - "9200:9200"         # Expose Elasticsearch on port 9200
     volumes:
@@ -13,7 +16,8 @@ services:
       test: ["CMD", "curl", "-f", "http://localhost:9200/_cluster/health"]
       interval: 10s
       timeout: 5s
-      retries: 5
+      retries: 12
+      start_period: 90s
     networks:
       - internal
 
@@ -25,7 +29,7 @@ services:
       elasticsearch:
         condition: service_healthy
     healthcheck:
-      test: ["CMD", "curl", "-X", "GET", "http://localhost:8000/", "-H", "accept: application/json"]
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/')"]
       interval: 10s
       timeout: 5s
       retries: 5
@@ -50,12 +54,6 @@ services:
         condition: service_healthy   # Wait for `api` to be healthy
     networks:
       - internal
-    healthcheck:
-      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:8080"]
-      interval: 5s
-      timeout: 3s
-      retries: 10
-      start_period: 10s
 
   indexer:
     build:
@@ -69,6 +67,9 @@ services:
     depends_on:
       elasticsearch:
         condition: service_healthy
+    environment:
+      - ES_HOST=elasticsearch
+      - ES_PORT=9200
     command: ["python", "-u", "index_programs.py"]
     networks:
       - internal
@@ -81,13 +82,14 @@ services:
       - test
     depends_on:
       website:
-        condition: service_healthy
+        condition: service_started
     networks:
       - internal
     environment:
       - WEBSITE_URL=http://website:8080
       - TEST_ENV=${TEST_ENV:-false}
       - CYPRESS_baseUrl=http://website:8080
+      - CYPRESS_SKIP_SCREENSHOT_COMPARISON=${SKIP_SCREENSHOT_COMPARISON:-false}
     volumes:
       - ./cypress:/app/cypress
       - ./website/pages:/app/website-pages:ro
