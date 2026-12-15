@@ -3,14 +3,14 @@ agencies: '[{"title":"Environmental Protection Agency","total_num_programs":75,"
   of Energy","total_num_programs":11,"total_obs":2093646910.23},{"title":"Department
   of the Interior","total_num_programs":27,"total_obs":1702299057.65},{"title":"Department
   of Commerce","total_num_programs":8,"total_obs":190564857.55},{"title":"Department
-  of Agriculture","total_num_programs":10,"total_obs":121622815.36},{"title":"Department
+  of Agriculture","total_num_programs":11,"total_obs":125005712.37},{"title":"Department
   of Transportation","total_num_programs":14,"total_obs":48355398.38},{"title":"Department
   of Defense","total_num_programs":2,"total_obs":39826938.95},{"title":"Department
   of Health and Human Services","total_num_programs":2,"total_obs":22689629.41}]'
 applicant_types: '[{"title":"U.S. State Government (including the District of Columbia)","total_num_programs":70},{"title":"Federally
   Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":63},{"title":"U.S.
   Territory (or Possession) Government (including freely-associated states)","total_num_programs":55},{"title":"State","total_num_programs":46},{"title":"Nonprofit
-  Organization","total_num_programs":42},{"title":"Other","total_num_programs":25},{"title":"Local","total_num_programs":21},{"title":"State
+  Organization","total_num_programs":42},{"title":"Other","total_num_programs":26},{"title":"Local","total_num_programs":21},{"title":"State
   (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":19},{"title":"Public
   nonprofit institution/organization (includes institutions of higher education and
   hospitals)","total_num_programs":18},{"title":"Municipality or Township government
@@ -48,11 +48,18 @@ applicant_types: '[{"title":"U.S. State Government (including the District of Co
 categories_subcategories:
 - permalink: /category/agricultural
   subcategories:
-  - permalink: /category/agricultural/agricultural-resources-and-services
-    title: Agricultural Resources and Services
+  - permalink: /category/agricultural/agricultural-research-and-services
+    title: Agricultural Research and Services
   - permalink: /category/agricultural/farm-income-stabilization
     title: Farm Income Stabilization
   title: Agricultural
+- permalink: /category/arts-and-humanities
+  subcategories:
+  - permalink: /category/arts-and-humanities/preservation
+    title: Preservation
+  - permalink: /category/arts-and-humanities/promotion-and-appreciation
+    title: Promotion and Appreciation
+  title: Arts and Humanities
 - permalink: /category/business-and-commerce
   subcategories:
   - permalink: /category/business-and-commerce/business-development
@@ -60,27 +67,18 @@ categories_subcategories:
   - permalink: /category/business-and-commerce/economic-development
     title: Economic Development
   title: Business and Commerce
-- permalink: /category/community-development
+- permalink: /category/community-and-regional-development
   subcategories:
-  - permalink: /category/community-development/community--area--and-regional-development
+  - permalink: /category/community-and-regional-development/community--area--and-regional-development
     title: Community, Area, and Regional Development
-  title: Community Development
+  - permalink: /category/community-and-regional-development/community--area--and-regional-infrastructure
+    title: Community, Area, and Regional Infrastructure
+  title: Community and Regional Development
 - permalink: /category/consumer-protection
   subcategories:
-  - permalink: /category/consumer-protection/consumer-and-occupational-health-and-safety
-    title: Consumer and Occupational Health and Safety
+  - permalink: /category/consumer-protection/consumer-safety
+    title: Consumer Safety
   title: Consumer Protection
-- permalink: /category/cultural-affairs
-  subcategories:
-  - permalink: /category/cultural-affairs/access-and-appreciation
-    title: Access and Appreciation
-  - permalink: /category/cultural-affairs/artistic-talent-development
-    title: Artistic Talent Development
-  - permalink: /category/cultural-affairs/cultural-heritage-and-traditions
-    title: Cultural Heritage and Traditions
-  - permalink: /category/cultural-affairs/cultural-institutions
-    title: Cultural Institutions
-  title: Cultural Affairs
 - permalink: /category/disaster-prevention-and-relief
   subcategories:
   - permalink: /category/disaster-prevention-and-relief/disaster-readiness--response--and-relief
@@ -88,19 +86,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -183,8 +181,10 @@ categories_subcategories:
   title: Law, Justice, and Legal Services
 - permalink: /category/national-defense
   subcategories:
-  - permalink: /category/national-defense/defense-capability
-    title: Defense Capability
+  - permalink: /category/national-defense/defense-science-and-technology
+    title: Defense Science and Technology
+  - permalink: /category/national-defense/military-personnel-and-readiness
+    title: Military Personnel and Readiness
   title: National Defense
 - permalink: /category/natural-resources
   subcategories:
@@ -198,7 +198,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -381,7 +381,8 @@ programs: '[{"cfda":"66.458","permalink":"/program/66.458","title":"Clean Water 
   Investigations, and Special Purpose Activities of Federally-Recognized Indian Tribes
   Consistent With the Clean Air Act (CAA), Tribal Sovereignty and the Protection and
   Management of Air Quality","popular_name":"Tribal CAA 103 Project Grants","agency":"Environmental
-  Protection Agency","total_obs":3405784.0,"program_type":"assistance_listing"},{"cfda":"15.099","permalink":"/program/15.099","title":"Abandoned
+  Protection Agency","total_obs":3405784.0,"program_type":"assistance_listing"},{"cfda":"10.219","permalink":"/program/10.219","title":"Biotechnology
+  Risk Assessment Research","popular_name":"BRAG","agency":"Department of Agriculture","total_obs":3382897.01,"program_type":"assistance_listing"},{"cfda":"15.099","permalink":"/program/15.099","title":"Abandoned
   Hardrock Mine Reclamation (AHMR/AML) Grants","popular_name":"Hardrock Abandoned
   Mine Land Grants","agency":"Department of the Interior","total_obs":3239740.06,"program_type":"assistance_listing"},{"cfda":"66.037","permalink":"/program/66.037","title":"Internships,
   Training and Workshops for the Office of Air and Radiation","popular_name":null,"agency":"Environmental
@@ -520,6 +521,6 @@ programs: '[{"cfda":"66.458","permalink":"/program/66.458","title":"Clean Water 
 title: Pollution Control and Abatement
 total_num_agencies: 8
 total_num_applicant_types: 66
-total_num_programs: 149
-total_obs: 21417992837.52
+total_num_programs: 150
+total_obs: 21421375734.53
 ---

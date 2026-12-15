@@ -1,6 +1,22 @@
 ---
 layout: default
 title: FPI Taxonomy snapshots
+categories:
+- title: Education
+  sub_categories:
+  - title: K-12 Education
+- title: Health
+  sub_categories:
+  - title: Healthcare Access
+pfa_options:
+- title: Alpha Objective
+  category: Education
+  subcategory: K-12 Education
+  permalink: /gwo/GWO_ALPHA
+- title: Charlie Objective
+  category: Health
+  subcategory: Healthcare Access
+  permalink: /gwo/GWO_CHARLIE
 ---
 
 <section class="padding-x-2 padding-y-3">

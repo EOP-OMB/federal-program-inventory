@@ -1,36 +1,43 @@
 ---
-agencies: '[{"title":"Department of Agriculture","total_num_programs":53,"total_obs":134427773176.47998},{"title":"Department
+agencies: '[{"title":"Department of Agriculture","total_num_programs":56,"total_obs":134425238128.31998},{"title":"Department
   of Health and Human Services","total_num_programs":4,"total_obs":1015769975.38},{"title":"Department
-  of State","total_num_programs":1,"total_obs":63236066.66},{"title":"Department of
-  Homeland Security","total_num_programs":1,"total_obs":-134590333.26}]'
-applicant_types: '[{"title":"Department or Agency of a U.S. State Government","total_num_programs":26},{"title":"Department
-  or Agency of a U.S. Territorial Government","total_num_programs":22},{"title":"Federally
-  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":19},{"title":"Nonprofit
-  Organization","total_num_programs":18},{"title":"Other","total_num_programs":11},{"title":"Indian/Native
-  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":6},{"title":"U.S.
+  of Homeland Security","total_num_programs":1,"total_obs":-134590333.26}]'
+applicant_types: '[{"title":"Department or Agency of a U.S. State Government","total_num_programs":28},{"title":"Department
+  or Agency of a U.S. Territorial Government","total_num_programs":24},{"title":"Federally
+  Recognized Indian/Native American/Alaska Native Tribal Government","total_num_programs":21},{"title":"Nonprofit
+  Organization","total_num_programs":20},{"title":"Other","total_num_programs":12},{"title":"Indian/Native
+  American/Alaska Native Tribal Government (Other than Federally Recognized)","total_num_programs":7},{"title":"U.S.
   Territory (or Possession) Government (including freely-associated states)","total_num_programs":6},{"title":"For-Profit
-  Organization","total_num_programs":5},{"title":"U.S. State Government (including
-  the District of Columbia)","total_num_programs":5},{"title":"Local","total_num_programs":3},{"title":"School
-  District","total_num_programs":3},{"title":"State","total_num_programs":3},{"title":"U.S.
-  Federal Government","total_num_programs":3},{"title":"International Organization","total_num_programs":2},{"title":"Not-for-Profit
-  Organization","total_num_programs":2},{"title":"Small Business Person","total_num_programs":2},{"title":"County
+  Organization","total_num_programs":5},{"title":"School District","total_num_programs":5},{"title":"U.S.
+  State Government (including the District of Columbia)","total_num_programs":5},{"title":"Local","total_num_programs":3},{"title":"State","total_num_programs":3},{"title":"U.S.
+  Federal Government","total_num_programs":3},{"title":"Not-for-Profit Organization","total_num_programs":2},{"title":"Small
+  Business Person","total_num_programs":2},{"title":"Tribal","total_num_programs":2},{"title":"County
   Government (inclusive of boroughs in Alaska, parishes and other governmental entities
   with geographic regional control and authority)","total_num_programs":1},{"title":"Foreign
-  Government","total_num_programs":1},{"title":"Other Local Government Consortium,
+  Government","total_num_programs":1},{"title":"International Organization","total_num_programs":1},{"title":"Municipality
+  or Township government (inclusive of cities, towns, boroughs (except in Alaska),
+  and villages)","total_num_programs":1},{"title":"Other Local Government Consortium,
   Regional Organization (Intrastate), or Other Local Government Combination","total_num_programs":1},{"title":"Private
   nonprofit institution/organization (includes institutions of higher education and
   hospitals)","total_num_programs":1},{"title":"Public nonprofit institution/organization
   (includes institutions of higher education and hospitals)","total_num_programs":1},{"title":"Quasi-public
-  nonprofit institution/organization","total_num_programs":1},{"title":"Tribal","total_num_programs":1},{"title":"Unrestricted
+  nonprofit institution/organization","total_num_programs":1},{"title":"Unrestricted
   by Individual Type","total_num_programs":1}]'
 categories_subcategories:
 - permalink: /category/agricultural
   subcategories:
-  - permalink: /category/agricultural/agricultural-resources-and-services
-    title: Agricultural Resources and Services
+  - permalink: /category/agricultural/agricultural-research-and-services
+    title: Agricultural Research and Services
   - permalink: /category/agricultural/farm-income-stabilization
     title: Farm Income Stabilization
   title: Agricultural
+- permalink: /category/arts-and-humanities
+  subcategories:
+  - permalink: /category/arts-and-humanities/preservation
+    title: Preservation
+  - permalink: /category/arts-and-humanities/promotion-and-appreciation
+    title: Promotion and Appreciation
+  title: Arts and Humanities
 - permalink: /category/business-and-commerce
   subcategories:
   - permalink: /category/business-and-commerce/business-development
@@ -38,27 +45,18 @@ categories_subcategories:
   - permalink: /category/business-and-commerce/economic-development
     title: Economic Development
   title: Business and Commerce
-- permalink: /category/community-development
+- permalink: /category/community-and-regional-development
   subcategories:
-  - permalink: /category/community-development/community--area--and-regional-development
+  - permalink: /category/community-and-regional-development/community--area--and-regional-development
     title: Community, Area, and Regional Development
-  title: Community Development
+  - permalink: /category/community-and-regional-development/community--area--and-regional-infrastructure
+    title: Community, Area, and Regional Infrastructure
+  title: Community and Regional Development
 - permalink: /category/consumer-protection
   subcategories:
-  - permalink: /category/consumer-protection/consumer-and-occupational-health-and-safety
-    title: Consumer and Occupational Health and Safety
+  - permalink: /category/consumer-protection/consumer-safety
+    title: Consumer Safety
   title: Consumer Protection
-- permalink: /category/cultural-affairs
-  subcategories:
-  - permalink: /category/cultural-affairs/access-and-appreciation
-    title: Access and Appreciation
-  - permalink: /category/cultural-affairs/artistic-talent-development
-    title: Artistic Talent Development
-  - permalink: /category/cultural-affairs/cultural-heritage-and-traditions
-    title: Cultural Heritage and Traditions
-  - permalink: /category/cultural-affairs/cultural-institutions
-    title: Cultural Institutions
-  title: Cultural Affairs
 - permalink: /category/disaster-prevention-and-relief
   subcategories:
   - permalink: /category/disaster-prevention-and-relief/disaster-readiness--response--and-relief
@@ -66,19 +64,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -161,8 +159,10 @@ categories_subcategories:
   title: Law, Justice, and Legal Services
 - permalink: /category/national-defense
   subcategories:
-  - permalink: /category/national-defense/defense-capability
-    title: Defense Capability
+  - permalink: /category/national-defense/defense-science-and-technology
+    title: Defense Science and Technology
+  - permalink: /category/national-defense/military-personnel-and-readiness
+    title: Military Personnel and Readiness
   title: National Defense
 - permalink: /category/natural-resources
   subcategories:
@@ -176,7 +176,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -191,11 +191,11 @@ categories_subcategories:
   title: Transportation
 fiscal_year: '2025'
 permalink: /category/food-and-nutrition
-sub_cats: '[{"title":"Food and Nutrition Assistance","permalink":"/category/food-and-nutrition/food-and-nutrition-assistance","total_num_programs":59,"total_obs":135372188885.25998}]'
+sub_cats: '[{"title":"Food and Nutrition Assistance","permalink":"/category/food-and-nutrition/food-and-nutrition-assistance","total_num_programs":61,"total_obs":135306417770.43997}]'
 title: Food and Nutrition
-total_num_agencies: 4
-total_num_applicant_types: 25
-total_num_programs: 59
+total_num_agencies: 3
+total_num_applicant_types: 26
+total_num_programs: 61
 total_num_sub_cats: 1
-total_obs: 135372188885.25998
+total_obs: 135306417770.43997
 ---

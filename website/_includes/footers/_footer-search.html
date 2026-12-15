@@ -10,8 +10,7 @@
   let selectedCategorySubcategory = [];
   let selectedAssistanceTypes = [];
   let selectedApplicantTypes = [];
-  let selectedGwo = [];
-  let selectedPons = [];
+  let selectedPfa = [];
 
   // Initialize programs data
   let programs = [];
@@ -30,8 +29,7 @@
     categories: [],
     assistanceTypes: [],
     applicantTypes: [],
-    gwo: [],
-    pons: [],
+    pfa: [],
   };
 
   // Sort field mapping
@@ -50,8 +48,7 @@
       categories: [...selectedCategorySubcategory],
       assistanceTypes: [...selectedAssistanceTypes],
       applicantTypes: [...selectedApplicantTypes],
-      gwo: [...selectedGwo],
-      pons: [...selectedPons],
+      pfa: [...selectedPfa],
     };
   }
 
@@ -186,8 +183,7 @@
       categories: selectedCategorySubcategory,
       assistanceTypes: selectedAssistanceTypes,
       applicantTypes: selectedApplicantTypes,
-      gwo: selectedGwo,
-      pons: selectedPons,
+      pfa: selectedPfa,
     };
 
     if (currentState.query !== initialFilterState.query) return true;
@@ -209,8 +205,7 @@
         currentState.applicantTypes,
         initialFilterState.applicantTypes
       ) ||
-      !arraysEqual(currentState.gwo, initialFilterState.gwo) ||
-      !arraysEqual(currentState.pons, initialFilterState.pons)
+      !arraysEqual(currentState.pfa, initialFilterState.pfa)
     );
   }
 
@@ -231,8 +226,7 @@
         category: [],
         assistance: [],
         applicant: [],
-        gwo: [],
-        pon: [],
+        pfa: [],
       };
     }
 
@@ -280,12 +274,8 @@
         type: "applicant",
         title: getTitle(code),
       })),
-      gwo: (compressed.gwo || []).map((code) => ({
-        type: "gwo",
-        title: getTitle(code),
-      })),
-      pon: (compressed.pon || []).map((code) => ({
-        type: "pon",
+      pfa: (compressed.pfa || []).map((code) => ({
+        type: "pfa",
         title: getTitle(code),
       })),
     };
@@ -356,8 +346,7 @@
       category: [],
       assistance: [],
       applicant: [],
-      gwo: [],
-      pon: [],
+      pfa: [],
     };
 
     // Process agency filters
@@ -440,23 +429,13 @@
         });
       });
 
-    // Process GWO filters
+    // Process PFA filters
     document
-      .querySelectorAll('input[data-filter-type="gwo"]:checked')
+      .querySelectorAll('input[data-filter-type="pfa"]:checked')
       .forEach((checkbox) => {
-        filters.gwo.push({
-          type: "gwo",
-          title: checkbox.getAttribute("data-gwo-title"),
-        });
-      });
-
-    // Process PON filters
-    document
-      .querySelectorAll('input[data-filter-type="pon"]:checked')
-      .forEach((checkbox) => {
-        filters.pon.push({
-          type: "pon",
-          title: checkbox.getAttribute("data-pon-title"),
+        filters.pfa.push({
+          type: "pfa",
+          title: checkbox.getAttribute("data-pfa-title"),
         });
       });
 
@@ -518,8 +497,7 @@
     selectedCategorySubcategory = [];
     selectedAssistanceTypes = [];
     selectedApplicantTypes = [];
-    selectedGwo = [];
-    selectedPons = [];
+    selectedPfa = [];
 
     // Decode and process filters
     try {
@@ -622,14 +600,14 @@
           });
         }
 
-        // Process GWO
-        if (decodedData.gwo && Array.isArray(decodedData.gwo)) {
-          decodedData.gwo.forEach((code) => {
-            const gwoTitle = mapping[code];
-            if (gwoTitle) {
-              selectedGwo.push(gwoTitle);
+        // Process PFA
+        if (decodedData.pfa && Array.isArray(decodedData.pfa)) {
+          decodedData.pfa.forEach((code) => {
+            const pfaTitle = mapping[code];
+            if (pfaTitle) {
+              selectedPfa.push(pfaTitle);
               const checkbox = document.querySelector(
-                `input[data-filter-type="gwo"][data-gwo-title="${gwoTitle}"]`
+                `input[data-filter-type="pfa"][data-pfa-title="${pfaTitle}"]`
               );
               if (checkbox) {
                 checkbox.checked = true;
@@ -638,21 +616,6 @@
           });
         }
 
-        // Process PON
-        if (decodedData.pon && Array.isArray(decodedData.pon)) {
-          decodedData.pon.forEach((code) => {
-            const ponTitle = mapping[code];
-            if (ponTitle) {
-              selectedPons.push(ponTitle);
-              const checkbox = document.querySelector(
-                `input[data-filter-type="pon"][data-pon-title="${ponTitle}"]`
-              );
-              if (checkbox) {
-                checkbox.checked = true;
-              }
-            }
-          });
-        }
       }
     } catch (e) {
       console.error("Error decoding filters:", e);
@@ -1136,8 +1099,7 @@
       categorySubcategory: selectedCategorySubcategory,
       assistanceTypes: selectedAssistanceTypes,
       applicantTypes: selectedApplicantTypes,
-      gwo: selectedGwo,
-      pons: selectedPons,
+      pfa: selectedPfa,
     };
 console.log("DEBUG: Sending request body:", requestBody);
 
@@ -1391,27 +1353,17 @@ console.log("DEBUG: Sending request body:", requestBody);
           }
           break;
 
-        case "gwo":
-          const gwoTitle = input.getAttribute("data-gwo-title");
+        case "pfa":
+          const pfaTitle = input.getAttribute("data-pfa-title");
           if (isChecked) {
-            selectedGwo.push(gwoTitle);
+            selectedPfa.push(pfaTitle);
           } else {
-            selectedGwo = selectedGwo.filter(
-              (item) => item !== gwoTitle
+            selectedPfa = selectedPfa.filter(
+              (item) => item !== pfaTitle
             );
           }
           break;
 
-        case "pon":
-          const ponTitle = input.getAttribute("data-pon-title");
-          if (isChecked) {
-            selectedPons.push(ponTitle);
-          } else {
-            selectedPons = selectedPons.filter(
-              (item) => item !== ponTitle
-            );
-          }
-          break;
       }
     }
 
@@ -1576,8 +1528,7 @@ console.log("DEBUG: Sending request body:", requestBody);
     selectedCategorySubcategory = [];
     selectedAssistanceTypes = [];
     selectedApplicantTypes = [];
-    selectedGwo = [];
-    selectedPons = [];
+    selectedPfa = [];
 
     // Reset current query
     currentQuery = "";
@@ -1725,41 +1676,24 @@ console.log("DEBUG: Sending request body:", requestBody);
       }
     }
 
-    // Update Government-wide Objectives count
-    const gwoButton = document.querySelector(
-      '[data-content-id="gwo-section"]'
+    // Update Program Focus Areas count
+    const pfaButton = document.querySelector(
+      '[data-content-id="pfa-section"]'
     );
-    if (gwoButton) {
-      const gwoChecks = document.querySelectorAll(
-        'input[data-filter-type="gwo"]:checked'
+    if (pfaButton) {
+      const pfaChecks = document.querySelectorAll(
+        'input[data-filter-type="pfa"]:checked'
       );
-      const count = gwoChecks.length;
+      const count = pfaChecks.length;
 
-      const spanElement = gwoButton.querySelector("span");
+      const spanElement = pfaButton.querySelector("span");
       if (spanElement) {
-        const baseText = "Government-wide objectives";
+        const baseText = "Program focus areas";
         spanElement.textContent =
           count > 0 ? `${baseText} (${count})` : baseText;
       }
     }
 
-    // Update Program Outcomes count
-    const ponButton = document.querySelector(
-      '[data-content-id="pons-section"]'
-    );
-    if (ponButton) {
-      const ponChecks = document.querySelectorAll(
-        'input[data-filter-type="pon"]:checked'
-      );
-      const count = ponChecks.length;
-
-      const spanElement = ponButton.querySelector("span");
-      if (spanElement) {
-        const baseText = "Program outcomes";
-        spanElement.textContent =
-          count > 0 ? `${baseText} (${count})` : baseText;
-      }
-    }
   }
 
   function normalizeEligibleApplicantLabelBreaks() {
@@ -1864,8 +1798,7 @@ console.log("DEBUG: Sending request body:", requestBody);
     }
 
     document.addEventListener("DOMContentLoaded", () => {
-      initOutcomeSearchFilter("pon-filter-search", "pons-fieldset");
-      initOutcomeSearchFilter("gwo-filter-search", "gwo-fieldset");
+      initOutcomeSearchFilter("pfa-filter-search", "pfa-fieldset");
     });
   })();
 </script>

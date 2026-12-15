@@ -1,11 +1,12 @@
 ---
-agencies: '[{"title":"Department of Agriculture","total_num_programs":58,"total_obs":4586141965.43},{"title":"Department
+agencies: '[{"title":"Department of Agriculture","total_num_programs":59,"total_obs":4586141965.43},{"title":"Department
   of the Interior","total_num_programs":68,"total_obs":736238375.1100001},{"title":"Department
   of Commerce","total_num_programs":20,"total_obs":714255750.4699999},{"title":"Department
   of Defense","total_num_programs":7,"total_obs":145798905.81000003},{"title":"Department
   of the Treasury","total_num_programs":2,"total_obs":110000000.0},{"title":"Department
-  of Transportation","total_num_programs":3,"total_obs":0.0},{"title":"Department
-  of Health and Human Services","total_num_programs":1,"total_obs":0.0}]'
+  of State","total_num_programs":1,"total_obs":63236066.66},{"title":"Department of
+  Transportation","total_num_programs":3,"total_obs":0.0},{"title":"Department of
+  Health and Human Services","total_num_programs":1,"total_obs":0.0}]'
 applicant_types: '[{"title":"State","total_num_programs":63},{"title":"Federally Recognized
   Indian/Native American/Alaska Native Tribal Government","total_num_programs":42},{"title":"Local","total_num_programs":42},{"title":"Nonprofit
   Organization","total_num_programs":42},{"title":"Public nonprofit institution/organization
@@ -25,8 +26,9 @@ applicant_types: '[{"title":"State","total_num_programs":63},{"title":"Federally
   and villages)","total_num_programs":16},{"title":"Native American Organizations
   (includes Indian groups, cooperatives, corporations, partnerships, associations)","total_num_programs":16},{"title":"Other
   Local Government Consortium, Regional Organization (Intrastate), or Other Local
-  Government Combination","total_num_programs":16},{"title":"Other private institutions/organizations","total_num_programs":14},{"title":"Profit
-  organization","total_num_programs":14},{"title":"Not-for-Profit Organization","total_num_programs":13},{"title":"Other","total_num_programs":13},{"title":"Individual/Family","total_num_programs":11},{"title":"Other
+  Government Combination","total_num_programs":16},{"title":"Other","total_num_programs":14},{"title":"Other
+  private institutions/organizations","total_num_programs":14},{"title":"Profit organization","total_num_programs":14},{"title":"Not-for-Profit
+  Organization","total_num_programs":13},{"title":"Individual/Family","total_num_programs":11},{"title":"Other
   public institution/organization","total_num_programs":11},{"title":"For-Profit Organization","total_num_programs":9},{"title":"U.S.
   Federal Government","total_num_programs":9},{"title":"Anyone/general public","total_num_programs":8},{"title":"Other
   Special Disctrict Government","total_num_programs":7},{"title":"Quasi-public nonprofit
@@ -43,20 +45,27 @@ applicant_types: '[{"title":"State","total_num_programs":63},{"title":"Federally
   students, veterans)","total_num_programs":3},{"title":"U.S. Territories and possessions","total_num_programs":3},{"title":"U.S.
   Territories and possessions (includes institutions of higher education and hospitals)","total_num_programs":3},{"title":"Government
   - General","total_num_programs":2},{"title":"Indian/Native American Tribal Government
-  (Other than Federally Recognized)","total_num_programs":2},{"title":"Farmworker","total_num_programs":1},{"title":"Foreign
+  (Other than Federally Recognized)","total_num_programs":2},{"title":"International
+  Organization","total_num_programs":2},{"title":"Farmworker","total_num_programs":1},{"title":"Foreign
   Non-Government Nonprofit Organization","total_num_programs":1},{"title":"Foreign
-  Non-Governmental For-Profit Organization","total_num_programs":1},{"title":"International
-  Organization","total_num_programs":1},{"title":"School District Government","total_num_programs":1},{"title":"Small
-  Business Person","total_num_programs":1},{"title":"Sponsored organization","total_num_programs":1},{"title":"Tribally
-  Designated Housing Authority","total_num_programs":1}]'
+  Non-Governmental For-Profit Organization","total_num_programs":1},{"title":"School
+  District Government","total_num_programs":1},{"title":"Small Business Person","total_num_programs":1},{"title":"Sponsored
+  organization","total_num_programs":1},{"title":"Tribally Designated Housing Authority","total_num_programs":1}]'
 categories_subcategories:
 - permalink: /category/agricultural
   subcategories:
-  - permalink: /category/agricultural/agricultural-resources-and-services
-    title: Agricultural Resources and Services
+  - permalink: /category/agricultural/agricultural-research-and-services
+    title: Agricultural Research and Services
   - permalink: /category/agricultural/farm-income-stabilization
     title: Farm Income Stabilization
   title: Agricultural
+- permalink: /category/arts-and-humanities
+  subcategories:
+  - permalink: /category/arts-and-humanities/preservation
+    title: Preservation
+  - permalink: /category/arts-and-humanities/promotion-and-appreciation
+    title: Promotion and Appreciation
+  title: Arts and Humanities
 - permalink: /category/business-and-commerce
   subcategories:
   - permalink: /category/business-and-commerce/business-development
@@ -64,27 +73,18 @@ categories_subcategories:
   - permalink: /category/business-and-commerce/economic-development
     title: Economic Development
   title: Business and Commerce
-- permalink: /category/community-development
+- permalink: /category/community-and-regional-development
   subcategories:
-  - permalink: /category/community-development/community--area--and-regional-development
+  - permalink: /category/community-and-regional-development/community--area--and-regional-development
     title: Community, Area, and Regional Development
-  title: Community Development
+  - permalink: /category/community-and-regional-development/community--area--and-regional-infrastructure
+    title: Community, Area, and Regional Infrastructure
+  title: Community and Regional Development
 - permalink: /category/consumer-protection
   subcategories:
-  - permalink: /category/consumer-protection/consumer-and-occupational-health-and-safety
-    title: Consumer and Occupational Health and Safety
+  - permalink: /category/consumer-protection/consumer-safety
+    title: Consumer Safety
   title: Consumer Protection
-- permalink: /category/cultural-affairs
-  subcategories:
-  - permalink: /category/cultural-affairs/access-and-appreciation
-    title: Access and Appreciation
-  - permalink: /category/cultural-affairs/artistic-talent-development
-    title: Artistic Talent Development
-  - permalink: /category/cultural-affairs/cultural-heritage-and-traditions
-    title: Cultural Heritage and Traditions
-  - permalink: /category/cultural-affairs/cultural-institutions
-    title: Cultural Institutions
-  title: Cultural Affairs
 - permalink: /category/disaster-prevention-and-relief
   subcategories:
   - permalink: /category/disaster-prevention-and-relief/disaster-readiness--response--and-relief
@@ -92,19 +92,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -187,8 +187,10 @@ categories_subcategories:
   title: Law, Justice, and Legal Services
 - permalink: /category/national-defense
   subcategories:
-  - permalink: /category/national-defense/defense-capability
-    title: Defense Capability
+  - permalink: /category/national-defense/defense-science-and-technology
+    title: Defense Science and Technology
+  - permalink: /category/national-defense/military-personnel-and-readiness
+    title: Military Personnel and Readiness
   title: National Defense
 - permalink: /category/natural-resources
   subcategories:
@@ -202,7 +204,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -247,7 +249,9 @@ programs: '[{"cfda":"10.924","permalink":"/program/10.924","title":"Conservation
   Investment and Jobs Act Community Wildfire Defense Grants","popular_name":"Community
   Wildfire Defense Grant","agency":"Department of Agriculture","total_obs":95839997.73,"program_type":"assistance_listing"},{"cfda":"TC.054","permalink":"/program/TC.054","title":"Expensing
   of reforestation expenditures","popular_name":null,"agency":"Department of the Treasury","total_obs":70000000.0,"program_type":"tax_expenditure"},{"cfda":"15.634","permalink":"/program/15.634","title":"State
-  Wildlife Grants","popular_name":"SWG","agency":"Department of the Interior","total_obs":66674562.33,"program_type":"assistance_listing"},{"cfda":"15.669","permalink":"/program/15.669","title":"Collaborative
+  Wildlife Grants","popular_name":"SWG","agency":"Department of the Interior","total_obs":66674562.33,"program_type":"assistance_listing"},{"cfda":"19.087","permalink":"/program/19.087","title":"International
+  Fisheries Commissions","popular_name":"International Fisheries Commissions","agency":"Department
+  of State","total_obs":63236066.66,"program_type":"assistance_listing"},{"cfda":"15.669","permalink":"/program/15.669","title":"Collaborative
   Landscape Conservation","popular_name":"Cooperative Landscape Conservation Landscape","agency":"Department
   of the Interior","total_obs":58761034.92,"program_type":"assistance_listing"},{"cfda":"15.015","permalink":"/program/15.015","title":"Good
   Neighbor Authority","popular_name":null,"agency":"Department of the Interior","total_obs":46776810.52,"program_type":"assistance_listing"},{"cfda":"10.698","permalink":"/program/10.698","title":"State
@@ -418,7 +422,9 @@ programs: '[{"cfda":"10.924","permalink":"/program/10.924","title":"Conservation
   Project Funds - Congressionally Directed Spending","popular_name":null,"agency":"Department
   of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.941","permalink":"/program/10.941","title":"Conservation
   Innovation Grants (CIG) On-Farm Trial (OFT)","popular_name":"On-Farm Conservation
-  Innovation Grants OFT","agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"15.681","permalink":"/program/15.681","title":"Cooperative
+  Innovation Grants OFT","agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.938","permalink":"/program/10.938","title":"Conservation
+  Outreach, Education and Technical Assistance","popular_name":"Conservation Outreach","agency":"Department
+  of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"15.681","permalink":"/program/15.681","title":"Cooperative
   Agriculture","popular_name":null,"agency":"Department of the Interior","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.709","permalink":"/program/10.709","title":"Cost
   Reimbursable Agreements","popular_name":null,"agency":"Department of Agriculture","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.969","permalink":"/program/10.969","title":"FSA
   Conservation Reserve Program Transition Incentive Program: Outreach, Technical Assistance,
@@ -479,8 +485,8 @@ programs: '[{"cfda":"10.924","permalink":"/program/10.924","title":"Conservation
   Reduction Act Urban & Community Forestry Program","popular_name":null,"agency":"Department
   of Agriculture","total_obs":-46984250.27,"program_type":"assistance_listing"}]'
 title: Conservation and Land Management
-total_num_agencies: 7
+total_num_agencies: 8
 total_num_applicant_types: 72
-total_num_programs: 159
-total_obs: 6292434996.820003
+total_num_programs: 161
+total_obs: 6355671063.480002
 ---

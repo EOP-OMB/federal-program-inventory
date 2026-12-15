@@ -9,13 +9,10 @@ authorizations:
   url: https://home.treasury.gov/policy-issues/tax-policy/tax-expenditures
 beneficiary_types: []
 categories:
-- Education - Early Childhood Education and Childcare
+- Education - Early Learning and Childcare
 cfda: TC.119
 fiscal_year: '2025'
 grants_url: null
-gwo:
-  gwo: Strengthen Early Childhood Education and Childcare
-  permalink: /gwo/GWO_G1
 headline_amount: 20000000.0
 improper_payments:
 - agency: TREASURY
@@ -44,9 +41,9 @@ obligations: null
 other_program_spending: '[{"x":"2015","outlays":0.0,"forgone_revenue":0.0},{"x":"2016","outlays":0.0,"forgone_revenue":0.0},{"x":"2017","outlays":0.0,"forgone_revenue":0.0},{"x":"2018","outlays":0.0,"forgone_revenue":0.0},{"x":"2019","outlays":0.0,"forgone_revenue":0.0},{"x":"2020","outlays":0.0,"forgone_revenue":0.0},{"x":"2021","outlays":0.0,"forgone_revenue":0.0},{"x":"2022","outlays":0.0,"forgone_revenue":20000000.0},{"x":"2023","outlays":0.0,"forgone_revenue":20000000.0},{"x":"2024","outlays":0.0,"forgone_revenue":20000000.0},{"x":"2025","outlays":0.0,"forgone_revenue":20000000.0},{"x":"2026","outlays":0.0,"forgone_revenue":20000000.0}]'
 outlays: null
 permalink: /program/TC.119.html
-pons:
-- permalink: /pon/PON_1G
-  pon: Increase Access to Affordable Childcare
+pfa:
+  permalink: /pfa/GWO_G1
+  pfa: Early Learning and Childcare
 popular_name: ''
 program_type: tax_expenditure
 results: []

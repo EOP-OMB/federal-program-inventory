@@ -1,7 +1,5 @@
 ---
-gwo_count: 123
-layout: about-terms
+layout: redirect
 permalink: /about/terms
-pon_count: 343
-title: FPI Data, Terms & Concepts
+redirect_to: "/about/fpi#terms"
 ---

@@ -146,10 +146,10 @@
   }
 
   /* Ensure table doesn't overflow on tablet */
-  .taxonomy-gwo-section {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
+  // .taxonomy-pfa-section {
+  //   overflow-x: auto;
+  //   -webkit-overflow-scrolling: touch;
+  // }
 
 }
 
@@ -158,6 +158,10 @@
   /* Search controls: add separation between filter reset and sorting on mobile */
   #clear-filters-button {
     margin-bottom: 2rem;
+  }
+
+  .fpi-story:not(.fpi-story--timeline) .fpi-story__stage {
+    display: none;
   }
 
   /* Search metrics: show second program count on a new line in mobile view */
@@ -372,7 +376,7 @@
     background-color: #f5f5f5;
   }
 
-  #taxonomy-gwo-table {
+  #taxonomy-pfa-table {
     font-size: 0.7em;
     table-layout: fixed;
     -webkit-overflow-scrolling: touch;
@@ -392,7 +396,7 @@
     }
   }
 
-  /* GWO/PON related programs table: fit all three columns on mobile */
+  /* PFA related programs table: fit all three columns on mobile */
   #related-programs {
     width: 100%;
     overflow-x: auto;
@@ -518,7 +522,7 @@
 
   /* Stack filters vertically on mobile */
   .taxonomy-filters-section,
-  .taxonomy-gwo-section {
+  .taxonomy-pfa-section {
     padding: 0 0.5rem;
   }
 
@@ -608,6 +612,14 @@
     align-items: stretch;
   }
 
+  .taxonomy-selected-filters {
+    margin-top: 0.75rem;
+  }
+
+  .taxonomy-filter-chip {
+    font-size: 0.8125rem;
+  }
+
   .taxonomy-update-button,
   .taxonomy-clear-button {
     width: 100%;
@@ -681,6 +693,28 @@
   /* Grid gaps for smallest screens */
   .grid-gap {
     gap: 0.5rem;
+  }
+
+  /* Let USWDS stacked styles match #sub-categories-table. */
+  #taxonomy-pfa-table.usa-table--stacked {
+    font-size: inherit;
+    overflow-x: visible;
+    table-layout: auto;
+
+    th,
+    td {
+      max-width: none;
+      overflow-wrap: normal;
+      padding: 0.5rem 1rem;
+      text-wrap-mode: wrap;
+      width: auto;
+      word-break: normal;
+    }
+
+    th:first-child,
+    td:first-child {
+      width: auto;
+    }
   }
 
   /* ===== TAXONOMY COMPONENT EXTRA SMALL MOBILE STYLES ===== */

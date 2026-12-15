@@ -1,19 +1,19 @@
 ---
 agencies: '[{"title":"Department of Agriculture","total_num_programs":12,"total_obs":1540763815.1399996},{"title":"Department
-  of the Interior","total_num_programs":48,"total_obs":825163303.6099999},{"title":"Environmental
+  of the Interior","total_num_programs":49,"total_obs":825163303.6099999},{"title":"Environmental
   Protection Agency","total_num_programs":21,"total_obs":592547847.0},{"title":"Department
   of Commerce","total_num_programs":7,"total_obs":118808369.0},{"title":"Department
   of Defense","total_num_programs":1,"total_obs":100000.0}]'
-applicant_types: '[{"title":"State","total_num_programs":36},{"title":"Federally Recognized
+applicant_types: '[{"title":"State","total_num_programs":37},{"title":"Federally Recognized
   Indian Tribal Governments","total_num_programs":22},{"title":"Federally Recognized
   Indian/Native American/Alaska Native Tribal Government","total_num_programs":22},{"title":"Local","total_num_programs":21},{"title":"Local
   (includes State-designated Indian Tribes, excludes institutions of higher education
-  and hospitals","total_num_programs":19},{"title":"U.S. State Government (including
-  the District of Columbia)","total_num_programs":19},{"title":"Public nonprofit institution/organization
-  (includes institutions of higher education and hospitals)","total_num_programs":18},{"title":"State
-  (includes District of Columbia, public institutions of higher education and hospitals)","total_num_programs":16},{"title":"Private
+  and hospitals","total_num_programs":19},{"title":"Public nonprofit institution/organization
+  (includes institutions of higher education and hospitals)","total_num_programs":19},{"title":"U.S.
+  State Government (including the District of Columbia)","total_num_programs":19},{"title":"Private
   nonprofit institution/organization (includes institutions of higher education and
-  hospitals)","total_num_programs":15},{"title":"Other","total_num_programs":14},{"title":"Native
+  hospitals)","total_num_programs":16},{"title":"State (includes District of Columbia,
+  public institutions of higher education and hospitals)","total_num_programs":16},{"title":"Other","total_num_programs":14},{"title":"Native
   American Organizations (includes Indian groups, cooperatives, corporations, partnerships,
   associations)","total_num_programs":13},{"title":"Nonprofit Organization","total_num_programs":12},{"title":"Interstate
   Organization","total_num_programs":11},{"title":"Special District Government","total_num_programs":10},{"title":"City
@@ -49,11 +49,18 @@ applicant_types: '[{"title":"State","total_num_programs":36},{"title":"Federally
 categories_subcategories:
 - permalink: /category/agricultural
   subcategories:
-  - permalink: /category/agricultural/agricultural-resources-and-services
-    title: Agricultural Resources and Services
+  - permalink: /category/agricultural/agricultural-research-and-services
+    title: Agricultural Research and Services
   - permalink: /category/agricultural/farm-income-stabilization
     title: Farm Income Stabilization
   title: Agricultural
+- permalink: /category/arts-and-humanities
+  subcategories:
+  - permalink: /category/arts-and-humanities/preservation
+    title: Preservation
+  - permalink: /category/arts-and-humanities/promotion-and-appreciation
+    title: Promotion and Appreciation
+  title: Arts and Humanities
 - permalink: /category/business-and-commerce
   subcategories:
   - permalink: /category/business-and-commerce/business-development
@@ -61,27 +68,18 @@ categories_subcategories:
   - permalink: /category/business-and-commerce/economic-development
     title: Economic Development
   title: Business and Commerce
-- permalink: /category/community-development
+- permalink: /category/community-and-regional-development
   subcategories:
-  - permalink: /category/community-development/community--area--and-regional-development
+  - permalink: /category/community-and-regional-development/community--area--and-regional-development
     title: Community, Area, and Regional Development
-  title: Community Development
+  - permalink: /category/community-and-regional-development/community--area--and-regional-infrastructure
+    title: Community, Area, and Regional Infrastructure
+  title: Community and Regional Development
 - permalink: /category/consumer-protection
   subcategories:
-  - permalink: /category/consumer-protection/consumer-and-occupational-health-and-safety
-    title: Consumer and Occupational Health and Safety
+  - permalink: /category/consumer-protection/consumer-safety
+    title: Consumer Safety
   title: Consumer Protection
-- permalink: /category/cultural-affairs
-  subcategories:
-  - permalink: /category/cultural-affairs/access-and-appreciation
-    title: Access and Appreciation
-  - permalink: /category/cultural-affairs/artistic-talent-development
-    title: Artistic Talent Development
-  - permalink: /category/cultural-affairs/cultural-heritage-and-traditions
-    title: Cultural Heritage and Traditions
-  - permalink: /category/cultural-affairs/cultural-institutions
-    title: Cultural Institutions
-  title: Cultural Affairs
 - permalink: /category/disaster-prevention-and-relief
   subcategories:
   - permalink: /category/disaster-prevention-and-relief/disaster-readiness--response--and-relief
@@ -89,19 +87,19 @@ categories_subcategories:
   title: Disaster Prevention and Relief
 - permalink: /category/education
   subcategories:
-  - permalink: /category/education/early-childhood-education-and-childcare
-    title: Early Childhood Education and Childcare
+  - permalink: /category/education/early-learning-and-childcare
+    title: Early Learning and Childcare
   - permalink: /category/education/educational-environments
     title: Educational Environments
   - permalink: /category/education/k-12-education
     title: K–12 Education
   - permalink: /category/education/post-secondary-education
     title: Post–Secondary Education
-  - permalink: /category/education/stem-education
-    title: STEM Education
   title: Education
 - permalink: /category/employment-and-labor
   subcategories:
+  - permalink: /category/employment-and-labor/occupational-health-and-safety
+    title: Occupational Health and Safety
   - permalink: /category/employment-and-labor/workforce-development
     title: Workforce Development
   title: Employment and Labor
@@ -184,8 +182,10 @@ categories_subcategories:
   title: Law, Justice, and Legal Services
 - permalink: /category/national-defense
   subcategories:
-  - permalink: /category/national-defense/defense-capability
-    title: Defense Capability
+  - permalink: /category/national-defense/defense-science-and-technology
+    title: Defense Science and Technology
+  - permalink: /category/national-defense/military-personnel-and-readiness
+    title: Military Personnel and Readiness
   title: National Defense
 - permalink: /category/natural-resources
   subcategories:
@@ -199,7 +199,7 @@ categories_subcategories:
 - permalink: /category/science-and-technology
   subcategories:
   - permalink: /category/science-and-technology/general-science-and-basic-research
-    title: General science and basic research
+    title: General Science and Basic Research
   title: Science and Technology
 - permalink: /category/transportation
   subcategories:
@@ -342,7 +342,9 @@ programs: '[{"cfda":"10.912","permalink":"/program/10.912","title":"Environmenta
   Recovery, Crab Rationalization and Shellfish Programs","popular_name":null,"agency":"Department
   of Commerce","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"15.556","permalink":"/program/15.556","title":"Crow
   Tribe Water Rights Settlement","popular_name":"Crow Tribe Water Rights Settlement
-  Act of 2010","agency":"Department of the Interior","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"11.062","permalink":"/program/11.062","title":"Electronic
+  Act of 2010","agency":"Department of the Interior","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"15.569","permalink":"/program/15.569","title":"Educational
+  Outreach","popular_name":"Water Education Foundation Outreach","agency":"Department
+  of the Interior","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"11.062","permalink":"/program/11.062","title":"Electronic
   and At-Sea Monitoring Programs","popular_name":"Electronic and At-Sea Monitoring
   Programs","agency":"Department of Commerce","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"15.585","permalink":"/program/15.585","title":"Emergency
   Drought Relief for Tribes","popular_name":"EDRT","agency":"Department of the Interior","total_obs":0.0,"program_type":"assistance_listing"},{"cfda":"10.928","permalink":"/program/10.928","title":"Emergency
@@ -384,6 +386,6 @@ programs: '[{"cfda":"10.912","permalink":"/program/10.912","title":"Environmenta
 title: Water Resources
 total_num_agencies: 5
 total_num_applicant_types: 69
-total_num_programs: 89
+total_num_programs: 90
 total_obs: 3077383334.7500005
 ---

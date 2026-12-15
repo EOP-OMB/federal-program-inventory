@@ -1,3 +1,6 @@
-fastapi
-uvicorn
+fastapi==0.165.1
+uvicorn==0.55.0
+# 1.46.0 accepts only the logger name positionally. FastAPI 0.165.1 still
+# passes the version and logger provider as positional arguments.
+opentelemetry-api>=1.44.0,<1.46.0
 elasticsearch==8.19
