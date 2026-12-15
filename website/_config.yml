@@ -58,6 +58,13 @@ defaults:
       type: "subcategory"
     values:
       layout: "subcategory"
+  -
+    scope:
+      path: ""
+      type: "pfa"
+    values:
+      layout: "pfa"
+  -
 
 # Build collections
 # NOTE: The markdown files in these folders are auto-generated. See README.md for how to generate the markdown files.
@@ -67,6 +74,8 @@ collections:
   program:
     output: true
   subcategory:
+    output: true
+  pfa:
     output: true
 
 # Plugins

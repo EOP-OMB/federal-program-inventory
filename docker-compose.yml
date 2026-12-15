@@ -1,10 +1,13 @@
 services:
   elasticsearch:
-    image: docker.elastic.co/elasticsearch/elasticsearch:8.15.0
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.19.7
     environment:
       - discovery.type=single-node
       - xpack.security.enabled=false  # Disable security features
       - xpack.security.transport.ssl.enabled=false  # Disable transport SSL
+      - "ES_JAVA_OPTS=-Xms4g -Xmx4g"
+    mem_limit: 8g
+    mem_reservation: 4g
     ports:
       - "9200:9200"         # Expose Elasticsearch on port 9200
     volumes:
@@ -13,7 +16,8 @@ services:
       test: ["CMD", "curl", "-f", "http://localhost:9200/_cluster/health"]
       interval: 10s
       timeout: 5s
-      retries: 5
+      retries: 12
+      start_period: 90s
     networks:
       - internal
 
@@ -25,7 +29,7 @@ services:
       elasticsearch:
         condition: service_healthy
     healthcheck:
-      test: ["CMD", "curl", "-X", "GET", "http://localhost:8000/", "-H", "accept: application/json"]
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/')"]
       interval: 10s
       timeout: 5s
       retries: 5
@@ -39,26 +43,76 @@ services:
   website:
     build:
       context: ./website
+      dockerfile: Dockerfile
+      args:
+        TEST_ENV: ${TEST_ENV:-false}
+        USE_LOCAL_API: ${USE_LOCAL_API:-false}
     ports:
       - "8080:8080"         
-    # depends_on:
-    #   api:
-    #     condition: service_healthy   # Wait for `api` to be healthy
+    depends_on:
+      api:
+        condition: service_healthy   # Wait for `api` to be healthy
     networks:
       - internal
 
   indexer:
-    build: ./indexer
+    build:
+      context: ./indexer
+      dockerfile: Dockerfile
+      args:
+        TEST_ENV: ${TEST_ENV:-false}
     volumes:
       - ./website/data:/app/data
-      - ./indexer:/app/indexer
     working_dir: /app/indexer
     depends_on:
       elasticsearch:
         condition: service_healthy
+    environment:
+      - ES_HOST=elasticsearch
+      - ES_PORT=9200
     command: ["python", "-u", "index_programs.py"]
     networks:
       - internal
+
+  cypress:
+    build:
+      context: ./cypress
+      dockerfile: Dockerfile
+    profiles:
+      - test
+    depends_on:
+      website:
+        condition: service_started
+    networks:
+      - internal
+    environment:
+      - WEBSITE_URL=http://website:8080
+      - TEST_ENV=${TEST_ENV:-false}
+      - CYPRESS_baseUrl=http://website:8080
+      - CYPRESS_SKIP_SCREENSHOT_COMPARISON=${SKIP_SCREENSHOT_COMPARISON:-false}
+    volumes:
+      - ./cypress:/app/cypress
+      - ./website/pages:/app/website-pages:ro
+      - ./cypress/md:/app/cypress-md:ro
+      - ./cypress/cypress-image-diff-screenshots:/app/cypress-image-diff-screenshots
+    entrypoint: ["/app/entrypoint.sh"]
+
+  data-pipeline-tests:
+    build:
+      context: ./tests
+      dockerfile: Dockerfile
+    profiles:
+      - test
+    networks:
+      - internal
+    environment:
+      - TEST_ENV=${TEST_ENV:-false}
+      - "TRANSFORMED_DB_FILE_PATH=:memory:"
+    volumes:
+      - ./tests:/app
+      - ./data_processing:/data_processing:ro
+      - ./website:/website:ro
+    entrypoint: ["/app/entrypoint.sh"]
 
 volumes:
   esdata:

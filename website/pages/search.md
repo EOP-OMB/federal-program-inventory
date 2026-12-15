@@ -1,41 +1,77 @@
 ---
 applicant_types:
+- title: Active-Duty Service Person (including dependents
+- title: Airport Authority
 - title: Alaska Native and Native Hawaiian Serving Institutions
 - title: Anyone/general public
+- title: Builder/Contractor/Developer
 - title: City or Township Government
 - title: County Government
+- title: County Government (inclusive of boroughs in Alaska, parishes and other governmental
+    entities with geographic regional control and authority)
+- title: Department or Agency of a U.S. State Government
+- title: Department or Agency of a U.S. Territorial Government
+- title: Farmworker
 - title: Federal
-- title: Federally Recognized lndian Tribal Governments
+- title: Federally Recognized Indian Tribal Governments
+- title: Federally Recognized Indian/Native American/Alaska Native Tribal Government
+- title: For-Profit Organization
 - title: For-Profit Organization (Other than Small Business)
+- title: Foreign Government
+- title: Foreign Non-Government Nonprofit Organization
+- title: Foreign Non-Government Not-for-Profit Organization
+- title: Foreign Non-Governmental For-Profit Organization
 - title: Government - General
 - title: Hispanic-serving Institution
 - title: Historically Black Colleges and Universities (HBCUs)
+- title: Homeowner
 - title: Independent School District
 - title: Indian/Native American Tribal Government (Other than Federally Recognized)
 - title: Indian/Native American Tribally Designated Organization
+- title: Indian/Native American/Alaska Native Tribal Government (Other than Federally
+    Recognized)
 - title: Individual/Family
+- title: International Organization
 - title: Interstate
+- title: Interstate Organization
 - title: Intrastate
-- title: Local (includes State-designated lndian Tribes, excludes institutions of
+- title: Land/Property Owner
+- title: Local
+- title: Local (includes State-designated Indian Tribes, excludes institutions of
     higher education and hospitals
 - title: Minority group
-- title: Native American Organizations (includes lndian groups, cooperatives, corporations,
+- title: Municipality or Township government (inclusive of cities, towns, boroughs
+    (except in Alaska), and villages)
+- title: Native American Organizations (includes Indian groups, cooperatives, corporations,
     partnerships, associations)
 - title: Non-Government - General
 - title: Non-domestic (non-US) Entity
+- title: Nonprofit Organization
 - title: Nonprofit with 501C3 IRS Status (Other than Institution of Higher Education)
 - title: Nonprofit without 501C3 IRS Status (Other than Institution of Higher Education)
+- title: Not-for-Profit Organization
+- title: Other
 - title: Other (specify)
+- title: Other Local Government Consortium, Regional Organization (Intrastate), or
+    Other Local Government Combination
+- title: Other Special Disctrict Government
 - title: Other private institutions/organizations
 - title: Other public institution/organization
+- title: Planning Commission
+- title: Port Authority
 - title: Private nonprofit institution/organization (includes institutions of higher
     education and hospitals)
 - title: Profit organization
+- title: Public Housing Authority
 - title: Public nonprofit institution/organization (includes institutions of higher
     education and hospitals)
 - title: Public/Indian Housing Authority
 - title: Quasi-public nonprofit institution/organization
 - title: Regional Organization
+- title: Reservist (including dependents)
+- title: School District
+- title: School District Government
+- title: Small Business Person
 - title: Small business (less than 500 employees)
 - title: Special District Government
 - title: Specialized group (e.g. health professionals, students, veterans)
@@ -43,29 +79,41 @@ applicant_types:
 - title: State
 - title: State (includes District of Columbia, public institutions of higher education
     and hospitals)
+- title: Territorial
+- title: Transit Authority
+- title: Tribal
 - title: Tribally Controlled Colleges and Universities (TCCUs)
+- title: Tribally Designated Housing Authority
+- title: U.S. Federal Government
+- title: U.S. State Government (including the District of Columbia)
 - title: U.S. Territories and possessions
 - title: U.S. Territories and possessions (includes institutions of higher education
     and hospitals)
+- title: U.S. Territory (or Possession) Government (including freely-associated states)
+- title: Unrestricted by Entity Type
+- title: Unrestricted by Individual Type
+- title: Veteran (including dependents)
+- title: Water Delivery Authority
 assistance_types:
 - title: Advisory Services and Counseling
 - title: Direct Loans
 - title: Direct Payments for a Specified Use
 - title: Direct Payments with Unrestricted Use
 - title: Dissemination of Technical Information
+- title: Financial
 - title: Formula Grants
 - title: Guaranteed / Insured Loans
 - title: Insurance
-- title: Interest
-- title: Investigation of Complaints
+- title: Non-Financial
 - title: Project Grants
 - title: Provision of Specialized Services
 - title: Salaries and Expenses
 - title: Sale, Exchange, or Donation of Property or Goods
-- title: Tax Expenditures
 - title: Training
 - title: Use of Property, Facilities, or Equipment
 beneficiary_types:
+- title: Active-Duty Service Person (including dependents
+- title: Adult (20 to 64)
 - title: Alcoholic
 - title: American Indian
 - title: Anyone/general public
@@ -75,305 +123,215 @@ beneficiary_types:
 - title: Builder/Contractor/Developer
 - title: Child (6-15)
 - title: Consumer
+- title: County Government (inclusive of boroughs in Alaska, parishes and other governmental
+    entities with geographic regional control and authority)
+- title: Department or Agency of a U.S. State Government
+- title: Department or Agency of a U.S. Territorial Government
 - title: Disabled (e.g. Deaf, Blind, Physically Disabled)
 - title: Drug Addict
+- title: Early Childhood Education
 - title: Education (0-8)
 - title: Education (13+)
 - title: Education (9-12)
 - title: Education Professional
 - title: Engineer/Architect
 - title: Farmer/Rancher/Agriculture Producer
+- title: Farmworker
 - title: Federal
 - title: Federally Recognized Indian Tribal Governments
+- title: Federally Recognized Indian/Native American/Alaska Native Tribal Government
+- title: For-Profit Organization
+- title: Foreign Government
+- title: Foreign Non-Government Nonprofit Organization
+- title: Foreign Non-Government Not-for-Profit Organization
+- title: Foreign Non-Governmental For-Profit Organization
 - title: Graduate Student
+- title: Graduate and Professional Higher Education
 - title: Health Professional
 - title: Homeowner
+- title: Indian/Native American/Alaska Native Tribal Government (Other than Federally
+    Recognized)
 - title: Individual/Family
 - title: Industrialist/ Business person
+- title: Industrialist/Business Person
 - title: Infant (0-5)
+- title: Infant and Toddler (0-3)
+- title: International Organization
 - title: Interstate
+- title: Interstate Organization
 - title: Intrastate
 - title: Juvenile Delinquent
 - title: Land/Property Owner
 - title: Local
+- title: Longshore and Harbor Worker
 - title: Low Income
+- title: Lower Secondary Education
 - title: Major Metropolis (over 250,000)
 - title: Mentally Disabled
 - title: Migrant
+- title: Miner
 - title: Minority group
 - title: Moderate Income
+- title: Municipality or Township government (inclusive of cities, towns, boroughs
+    (except in Alaska), and villages)
 - title: Native American Organizations
+- title: Non-university Higher Education
+- title: Nonprofit Organization
+- title: Not-for-Profit Organization
+- title: Other
+- title: Other Local Government Consortium, Regional Organization (Intrastate), or
+    Other Local Government Combination
 - title: Other Non-White
+- title: Other Special Disctrict Government
 - title: Other Urban
 - title: Other private institution/organization
 - title: Other public institution/organization
 - title: Pension Recipient
 - title: Physically Afflicted (e.g. TB, Arthritis, Heart Disease)
+- title: Planning Commission
+- title: Pre-Teen (10-12)
 - title: Preschool
+- title: Primary Education
 - title: Private nonprofit institution/organization
 - title: Profit organization
+- title: Public Housing Authority
 - title: Public nonprofit institution/organization
 - title: Quasi-public nonprofit organization
+- title: Refugee
 - title: Refugee/Alien
+- title: Reservist (including dependents)
+- title: Resident/Citizen of a U.S. Territory
 - title: Rural
 - title: School
+- title: School District
+- title: School District Government
+- title: Scientist/Researcher
 - title: Scientist/Researchers
 - title: Senior Citizen (60+)
+- title: Senior Citizen (65+)
 - title: Small Business Person
 - title: Small business
 - title: Spanish Origin
 - title: Specialized group (e.g. health professionals, students, veterans)
+- title: Specific Restrictions Determined at NOFO Level
 - title: Sponsored organization
 - title: State
 - title: Student/Trainee
 - title: Suburban
+- title: Teen (13-19)
+- title: Territorial
+- title: Trainee
+- title: Transit Authority
+- title: Tribal
+- title: Tribally Designated Housing Authority
 - title: U.S. Citizen
+- title: U.S. Federal Government
+- title: U.S. State Government (including the District of Columbia)
 - title: U.S. Territories
+- title: U.S. Territory (or Possession) Government (including freely-associated states)
 - title: Unemployed
+- title: University Higher Education
+- title: Unrestricted by Entity Type
+- title: Unrestricted by Individual Type
+- title: Upper Secondary Education
+- title: Veteran (including dependents)
 - title: Veteran/Service person/Reservist (including dependents
 - title: Welfare Recipient
 - title: Women
+- title: Young Child (4-9)
 - title: Youth (16-21)
 categories:
 - sub_categories:
-  - title: Forestry
-  - title: Marketing
-  - title: Production and Operation
-  - title: Research and Development
-  - title: Resource Conservation and Development
-  - title: Stabilization and Conservation Service
-  - title: Technical Assistance, Information and Services
+  - title: Agricultural Research and Services
+  - title: Farm Income Stabilization
   title: Agricultural
 - sub_categories:
-  - title: Commercial Fisheries
+  - title: Preservation
+  - title: Promotion and Appreciation
+  title: Arts and Humanities
+- sub_categories:
+  - title: Business Development
   - title: Economic Development
-  - title: Economic Injury and Natural Disaster
-  - title: International
-  - title: Maritime
-  - title: Minority Business Enterprise
-  - title: Small Business
-  - title: Special Technical Service
-  - title: Statistics
   title: Business and Commerce
 - sub_categories:
-  - title: Construction, Renewal and Operations
-  - title: Federal Surplus Property
-  - title: Fire Protection
-  - title: Historical Preservation
-  - title: Indian Action Services
-  - title: Land Acquisition
-  - title: Planning and Research
-  - title: Recreation
-  - title: Rural Community Development
-  - title: Site Acquisition
-  - title: Technical Assistance and Services
-  title: Community Development
+  - title: Community, Area, and Regional Development
+  - title: Community, Area, and Regional Infrastructure
+  title: Community and Regional Development
 - sub_categories:
-  - title: Complaint Investigation
-  - title: Information and Educational Services
-  - title: Regulation, Inspection, Enforcement
+  - title: Consumer Safety
   title: Consumer Protection
 - sub_categories:
-  - title: Promotion of the Arts
-  - title: Promotion of the Humanities
-  title: Cultural Affairs
-- sub_categories:
-  - title: Disaster Relief
-  - title: Emergency Health Services
-  - title: Emergency Preparedness, Civil Defense
-  - title: Flood Prevention and Control
+  - title: Disaster Readiness, Response, and Relief
   title: Disaster Prevention and Relief
 - sub_categories:
-  - title: Dental Education and Training
-  - title: Educational Equipment and Resources
-  - title: Educational Facilities
-  - title: Elementary and Secondary
-  - title: General Research and Evaluation
-  - title: Health Education and Training
-  - title: Higher Education - General
-  - title: Indian Education
-  - title: Libraries and Technical lnformation Services
-  - title: Medical Education and Training
-  - title: Nuclear Education and Training
-  - title: Nursing Education
-  - title: Resource Development and Support - Elementary, Secondary Education
-  - title: Resource Development and Support - General and Special Interest Organizations
-  - title: Resource Development and Support - Higher Education
-  - title: Resource Development and Support - Land and Equipment
-  - title: Resource Development and Support - School Aid
-  - title: Resource Development and Support - Sciences
-  - title: Resource Development and Support - Student Financial Aid
-  - title: Resource Development and Support - Vocational Education and Handicapped
-      Education
-  - title: Special Education
-  - title: Teacher Training
-  - title: Vocational Development
+  - title: Early Learning and Childcare
+  - title: Educational Environments
+  - title: K–12 Education
+  - title: Post–Secondary Education
   title: Education
 - sub_categories:
-  - title: Assistance and Services for the Unemployed
-  - title: Assistance to State and Local Governments
-  - title: Bonding and Certification
-  - title: Equal Employment Opportunity
-  - title: Facilities, Planning, Construction, and Equipment
-  - title: Federal Employment
-  - title: Job Training, Employment
-  - title: Labor Management Services
-  - title: Planning, Research, and Demonstration
-  - title: Program Development
-  - title: Statistical
-  title: Employment, Labor, and Training
+  - title: Occupational Health and Safety
+  - title: Workforce Development
+  title: Employment and Labor
 - sub_categories:
-  - title: Conservation
-  - title: Education and Training
-  - title: Facilities and Equipment
-  - title: General Information Services
-  - title: Research and Development
-  - title: Specialized Technical Services
+  - title: Energy Supply
   title: Energy
 - sub_categories:
-  - title: Air Pollution Control
-  - title: Pesticides Control
-  - title: Radiation Control
-  - title: Research, Education, Training
-  - title: Solid Waste Management
-  - title: Water Pollution Control
+  - title: Pollution Control and Abatement
   title: Environmental Quality
 - sub_categories:
-  - title: Food Inspection
-  - title: Food and Nutrition for Children
-  - title: Food and Nutrition for Individual and Families
-  - title: Research
+  - title: Food and Nutrition Assistance
   title: Food and Nutrition
 - sub_categories:
-  - title: Alcoholism, Drug Abuse and Mental Health - General
-  - title: Alcoholism, Drug Abuse and Mental Health - Law Enforcement
-  - title: Alcoholism, Drug Abuse and Mental Health - Planning
-  - title: Alcoholism, Drug Abuse and Mental Health - Research
-  - title: Communicable Diseases
-  - title: Education and Training
-  - title: Facility Loans and Insurance
-  - title: Facility Planning and Construction
-  - title: General Health and Medical
-  - title: Health Research - General
-  - title: Health Services Planning and Technical Assistance
-  - title: Indian Health
-  - title: Libraries, Information and Education Services
-  - title: Maternity, Infants, Children
-  - title: Mental Health
-  - title: Occupational Safety and Health
-  - title: Physical Fitness
-  - title: Prevention and Control
-  - title: Program Development
-  - title: Specialized Health Research and Training
-  - title: Veterans Health
+  - title: Debt Service
+  - title: Fees and Receipts
+  - title: General Property and Records Management
+  title: General Government
+- sub_categories:
+  - title: Child Welfare
+  - title: Health and Wellbeing
+  - title: Healthcare Access
+  - title: Healthcare Innovation
+  - title: Healthcare Quality and Delivery
+  - title: Veteran Health
   title: Health
 - sub_categories:
-  - title: Construction Rehabilitation
-  - title: Cooperatives, Rental
-  - title: Experimental and Development Projects
-  - title: Home Improvement
-  - title: Homebuying, Homeownership
-  - title: Indian Housing
-  - title: Land Acquisition
-  - title: Multifamily
-  - title: Planning
-  - title: Property and Mortgage Insurance
-  - title: Rural Housing
-  - title: Site Preparation for Housing
+  - title: Housing and Homelessness
   title: Housing
 - sub_categories:
-  - title: Disabled Veterans
-  - title: Disabled and Handicapped Services
-  - title: Emergency and Crisis Assistance
-  - title: Families and Child Welfare Services
-  - title: Indian Services
-  - title: Information and Referral Services
-  - title: Legal and Advocacy Services
-  - title: Nutrition
-  - title: Old Age Assistance
-  - title: Prevention
-  - title: Public Assistance
-  - title: Refugees, Alien Services
-  - title: Research, Demonstration
-  - title: Social Security and Insurance
-  - title: Specialized Family and Child Welfare Services
-  - title: Specialized Services
-  - title: Training Assistance
-  - title: Veterans Services
-  - title: Youth Services
+  - title: Burial Benefits
+  - title: Personal Financial Health
   title: Income Security and Social Services
 - sub_categories:
-  - title: Census Data
-  - title: General
-  - title: Libraries, Clearinghouses, Archives
-  - title: Library of Congress
-  title: Information and Statistics
+  - title: International Relations and Foreign Affairs
+  title: International Affairs
 - sub_categories:
-  - title: Interest on the Public Debt
-  title: Interest on the Public Debt
+  - title: Border Security
+  - title: Cybersecurity
+  - title: Domestic Threats and Hazards
+  - title: Law Enforcement Support
+  - title: Legal Services
+  - title: Tribal Independence and Autonomy
+  title: Law, Justice, and Legal Services
 - sub_categories:
-  - title: Law Enforcement - Crime Analysis and Data
-  - title: Law Enforcement - Narcotics and Dangerous Drugs
-  - title: Law Enforcement - Planning and Operations
-  - title: Law Enforcement - Research, Education, Training
-  - title: Legal Services - Claims Against Foreign Government
-  - title: Legal Services - Employment Rights
-  - title: Legal Services - General Services
-  - title: Legal Services - Housing Rights
-  - title: Legal Services - Labor Management
-  title: Law, Justice and Legal Services
+  - title: Defense Science and Technology
+  - title: Military Personnel and Readiness
+  title: National Defense
 - sub_categories:
-  - title: Community Sewage Treatment Assistance
-  - title: Community Water Supply Services
-  - title: Land Conservation
-  - title: Mineral Research
-  - title: Recreation
-  - title: Water Conservation and Research
-  - title: Wildlife Research and Preservation
+  - title: Conservation and Land Management
+  - title: Recreational Resources
+  - title: Water Resources
   title: Natural Resources
 - sub_categories:
-  - title: Economic Development
-  - title: Education
-  - title: Energy
-  - title: Health and Nutrition
-  - title: Housing
-  - title: Land Acquisition and Rehabilitation and Facilities Construction
-  - title: Planning and Technical Assistance
-  - title: Resources and Development
-  - title: Transportation
-  title: Regional Development
-- sub_categories:
-  - title: Information and Technical
-  - title: Research - General
-  - title: Research - Specialized
+  - title: General Science and Basic Research
   title: Science and Technology
 - sub_categories:
-  - title: Agriculture
-  - title: Commerce and Housing
-  - title: Community and Regional Development
-  - title: Education, Training, Employment, and Social Services
-  - title: Energy
-  - title: General Purpose Fiscal Assistance
-  - title: General Science, Space, and Technology
-  - title: Health
-  - title: Income Security
-  - title: Interest
-  - title: International Affairs
-  - title: National Defense
-  - title: Natural Resources and Environment
-  - title: Social Security
-  - title: Transportation
-  - title: Veterans Benefits and Services
-  title: Tax Expenditures
-- sub_categories:
   - title: Air Transportation
-  - title: Highways, Public Roads, and Bridges
-  - title: Rail Transportation
-  - title: Urban Mass Transit
-  - title: Water Navigation
+  - title: Ground Transportation
+  - title: Multi–modal Transportation
+  - title: Water Transportation
   title: Transportation
 cfo_agencies:
-- title: Agency for International Development
 - sub_categories:
   - title: Agricultural Marketing Service
   - title: Agricultural Research Service
@@ -407,7 +365,6 @@ cfo_agencies:
   title: Department of Commerce
 - sub_categories:
   - title: DEFENSE HUMAN RESOURCES ACTIVITY
-  - title: DEFENSE INTELLIGENCE AGENCY (DIA)
   - title: DEFENSE POW-MIA ACCOUNTING AGENCY (DPAA)
   - title: DEFENSE SECURITY COOPERATION AGENCY (DSCA)
   - title: Defense Advanced Research Projects Agency  (DARPA)
@@ -446,9 +403,9 @@ cfo_agencies:
   - title: Health Resources and Services Administration
   - title: Indian Health Service
   - title: National Institutes of Health
+  - title: OFFICE OF THE INSPECTOR GENERAL
   - title: Office Of The Assistant Secretary For Administration (ASA)
   - title: Office of Assistant Secretary for Health
-  - title: Office of the National Coordinator for Health Information Technology (ONC)
   - title: Office of the Secretary
   - title: Substance Abuse and Mental Health Services Administration
   - title: Unspecified
@@ -470,7 +427,6 @@ cfo_agencies:
   - title: Assistant Secretary for Housing -- Federal Housing Commissioner
   - title: Assistant Secretary for Policy Development and Research
   - title: Assistant Secretary for Public and Indian Housing
-  - title: Office of Community Planning and Development
   - title: Office of Lead Hazard Control and Healthy Homes
   title: Department of Housing and Urban Development
 - sub_categories:
@@ -484,7 +440,6 @@ cfo_agencies:
 - sub_categories:
   - title: Bureau of International Labor Affairs
   - title: Bureau of Labor Statistics
-  - title: Employee Benefits Security Administration
   - title: Employment Training Administration
   - title: Mine Safety and Health Administration
   - title: Occupational Safety and Health Administration
@@ -555,7 +510,7 @@ cfo_agencies:
 - title: Nuclear Regulatory Commission
 - title: Small Business Administration
 - title: Social Security Administration
-fiscal_year: '2024'
+fiscal_year: '2025'
 layout: search
 other_agencies:
 - title: Appalachian Regional Commission
@@ -569,7 +524,6 @@ other_agencies:
   - title: Denali Commission
   - title: Unspecified
   title: Denali Commission
-- title: Equal Employment Opportunity Commission
 - sub_categories:
   - title: Executive Office of the President
   - title: Unspecified
@@ -580,7 +534,6 @@ other_agencies:
   - title: Unspecified
   title: Federal Communications Commission
 - title: Federal Financial Institutions Examination Council Appraisal Subcommittee
-- title: Federal Permitting Improvement Steering Council
 - title: Gulf Coast Ecosystem Restoration Council
 - sub_categories:
   - title: Inter-American Foundation
@@ -602,6 +555,7 @@ other_agencies:
 - title: Office of the Director Of National Intelligence
 - title: Pension Benefit Guaranty Corporation
 - title: Railroad Retirement Board
+- title: SOUTHWEST BORDER REGIONAL COMMISSION
 - title: Southeast Crescent Regional Commission
 - sub_categories:
   - title: The Institute of Museum and Library Services
@@ -614,5 +568,110 @@ other_agencies:
   - title: United States International Development Finance Corporation
   title: United States International Development Finance Corporation
 permalink: /search.html
+pfa_options:
+- title: Adoption and Foster-care Programs
+- title: Agricultural Incentives and Support
+- title: Agriculture Production and Operation
+- title: Agriculture Research
+- title: America's Public Landscapes
+- title: American Job Creation and Growth
+- title: American Military Readiness
+- title: Arts Education and Programming
+- title: Aviation Safety
+- title: Chronic Disease and Risk Factors
+- title: Civic Engagement
+- title: Clean Air and Water Programs
+- title: Collection of Fees and Receipts
+- title: Combat Transnational Crime
+- title: Commercial Distribution Infrastructure
+- title: Community, Area, and Regional Economic Programs
+- title: Conduct Foreign Affairs
+- title: Conservation of Natural Habitats and Ecosystems
+- title: Conservation of Wildlife and Natural Resources
+- title: Consumer Regulation, Inspection, and Enforcement
+- title: Criminal Recidivism
+- title: Critical Infrastructure
+- title: Cultural Institution Engagement
+- title: Cyber Defense
+- title: Cyber Incident Response
+- title: Defense Research, Development, Test, and Evaluation
+- title: Development of Commercial Products and Technologies
+- title: Disaster Resilience and Response Readiness
+- title: Disaster and Emergency Relief Capabilities
+- title: Domestic Energy Production
+- title: Drinking Water
+- title: Drug and Healthcare Costs
+- title: Early Learning and Childcare
+- title: Education Workforce
+- title: Energy Grid Reliability (Infrastructure)
+- title: Energy Research and Development (R&D)
+- title: Environmental Hazard Mitigation
+- title: Environmental Research
+- title: Financial Independence
+- title: Food Supply and Distribution
+- title: Food and Nutrition Benefits
+- title: Foreign Information and Exchange
+- title: Forensic Sciences
+- title: Forest and Land Stewardship
+- title: Grow American Businesses
+- title: Health Education, Communication, and Outreach
+- title: Health System Care
+- title: Health and Medical Research
+- title: Health of People with Disabilities
+- title: Health of Veterans' and their Families
+- title: Healthcare Coverage
+- title: Healthcare Services
+- title: Healthcare System Capacity
+- title: Homeownership
+- title: Household Utility Services
+- title: Housing Programs
+- title: Humanities Education and Programming
+- title: Income Assistance
+- title: Infectious Diseases
+- title: International Development and Humanitarian Assistance
+- title: International Financial Activities
+- title: K-12 Programs
+- title: Law Enforcement Readiness
+- title: Law Enforcement and Criminal Justice Operations
+- title: Legal Services and Election Administration
+- title: Lending and Investment Opportunities
+- title: Management of Federal Assets and Property
+- title: Maternal, Infant, and Child Health
+- title: Mental and Behavioral Health
+- title: Military Training and Education
+- title: Patient Safety and Privacy
+- title: Payment of Interest on Treasury Debt securities
+- title: Physical Health and Wellness
+- title: Post-Secondary Programs
+- title: Preservation of Historic Sites and Artifacts
+- title: Prevention of Child Abuse and Neglect
+- title: Public Health Emergency Preparedness and Response
+- title: Public Roadways
+- title: Public Transit Safety
+- title: Public Transportation Infrastructure System
+- title: Rail Transportation
+- title: Refugee Resettlement, Citizenship, and Alien Programs
+- title: STEM Degrees, Certificates, Credentialing, and Training
+- title: STEM Education
+- title: STEM Workforce
+- title: Sanitation Services
+- title: School Safety and Facilities
+- title: Scientific Research and Knowledge
+- title: Senior Health and Wellbeing
+- title: Solid Waste Management Services
+- title: Substance Abuse Prevention and Recovery
+- title: Support for Victims of Crime
+- title: Surface Transportation Safety
+- title: Technical and Skills Training and Development
+- title: Telecommunication Networks and Systems
+- title: Trade Policy, Enforcement, and Compliance
+- title: Trade and Market Access for American Businesses
+- title: Tribal Self-Governance
+- title: U.S. Maritime Safety
+- title: Veterans Burial Benefits
+- title: Water Resource and Ecosystem Management
+- title: Wildfire Prevention
+- title: Workforce Transition and Participation
+- title: Workplace Safety and Health
 title: Program search
 ---
