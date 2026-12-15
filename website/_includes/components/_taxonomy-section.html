@@ -1,0 +1,222 @@
+{% assign taxonomy_categories = page.categories %}
+{% assign taxonomy_pfa_options = page.pfa_options %}
+{% unless taxonomy_pfa_options %}
+  {% for site_page in site.pages %}
+    {% if site_page.permalink == "/about/taxonomy" or site_page.url == "/about/taxonomy" or site_page.url == "/about/taxonomy/" %}
+      {% assign taxonomy_categories = site_page.categories %}
+      {% assign taxonomy_pfa_options = site_page.pfa_options %}
+    {% endif %}
+  {% endfor %}
+{% endunless %}
+<div class="taxonomy-intro">
+  <div class="taxonomy-intro__copy">
+    <div class="usa-prose">
+      <p>
+        The FPI Taxonomy is a classification system designed to provide a more systematic framework for logically organizing and
+        comparing Federal programs and the information associated with those programs. Components of the classification system
+        include Categories, Sub-Categories, and Program Focus Areas.
+      </p>
+    </div>
+    <div class="usa-prose">
+      <p>
+        The taxonomy makes it easier to find programs that contribute to a common, shared purpose while improving public
+        understanding about what Federal programs currently operate, and how programs link to budget, performance, and other
+        information. These linkages also provide important context for agency activities. Each program in the FPI is mapped to
+        the Program Focus Area to which they are best aligned based on the program’s authorizing purpose.
+      </p>
+    </div>
+  </div>
+
+  <div class="taxonomy-intro__filters">
+  <div class="taxonomy-filter-panels" id="taxonomy-filter-panels">
+    <div class="taxonomy-filter-column">
+      <nav class="usa-sidenav">
+        <ul class="usa-sidenav__sublist">
+          <li class="usa-sidenav__item">
+            <div class="taxonomy-filter-divider"></div>
+            <button type="button" class="usa-sidenav__button taxonomy-filter-toggle" aria-expanded="false"
+              aria-controls="taxonomy-categories-section" data-content-id="taxonomy-categories-section">
+              <span class="taxonomy-filter-toggle-label">Categories | Subcategories <span id="taxonomy-filter-count" class="font-body-xs text-bold"></span></span>
+              <div class="taxonomy-filter-toggle-icon-wrap">
+                <svg class="usa-icon" aria-hidden="true" focusable="false" role="img" width="24" height="24">
+                  <use xlink:href="/assets/img/sprite.svg#expand_more"></use>
+                </svg>
+              </div>
+            </button>
+            <div class="usa-sidenav__submenu taxonomy-filter-submenu" id="taxonomy-categories-section" hidden>
+              <div class="padding-x-2 padding-bottom-5 taxonomy-filter-search-wrap">
+                <label class="usa-sr-only" for="taxonomy-filter-search">Enter keyword</label>
+                <div class="position-relative">
+                  <input class="usa-input border-right-1px" id="taxonomy-filter-search" type="search"
+                    placeholder="Enter keyword" autocomplete="off" />
+                </div>
+              </div>
+              <fieldset class="usa-fieldset taxonomy-filter-fieldset" id="taxonomy-categories-fieldset">
+                {% for category in taxonomy_categories %}
+                <div class="taxonomy-filter-option-row">
+                  <div class="taxonomy-filter-option-spacer">
+                    {% if category.sub_categories and category.sub_categories.size > 0 %}
+                    <button type="button" class="toggle expandable-button taxonomy-children-toggle"
+                      data-content-id="taxonomy-children-for-category-{{ forloop.index }}" aria-expanded="false"
+                      aria-label="Toggle sub-items">
+                      <svg class="usa-icon" aria-hidden="true" focusable="false" role="img" width="24" height="24">
+                        <use xlink:href="/assets/img/sprite.svg#navigate_next"></use>
+                      </svg>
+                    </button>
+                    {% else %}
+                    <span class="toggle expandable-button" aria-hidden="true">
+                      <svg class="usa-icon opacity-0" aria-hidden="true" focusable="false" role="img" width="24"
+                        height="24">
+                        <use xlink:href="/assets/img/sprite.svg#navigate_next"></use>
+                      </svg>
+                    </span>
+                    {% endif %}
+                  </div>
+                  <div class="usa-checkbox flex-fill">
+                    <input class="usa-checkbox__input parent-checkbox taxonomy-filter-checkbox"
+                      id="taxonomy-category-{{ forloop.index }}" type="checkbox" data-filter-type="category"
+                      data-category-title="{{ category.title | escape }}"
+                      data-children-id="taxonomy-children-for-category-{{ forloop.index }}" />
+                    <label class="usa-checkbox__label taxonomy-filter-option-label"
+                      for="taxonomy-category-{{ forloop.index }}">
+                      {{ category.title }}
+                    </label>
+                  </div>
+                </div>
+
+                {% if category.sub_categories and category.sub_categories.size > 0 %}
+                <div id="taxonomy-children-for-category-{{ forloop.index }}" class="taxonomy-filter-children" hidden>
+                  {% for subcategory in category.sub_categories %}
+                  <div class="usa-checkbox">
+                    <input class="usa-checkbox__input child-checkbox taxonomy-filter-checkbox"
+                      id="taxonomy-category-{{ forloop.parentloop.index }}-{{ forloop.index }}" type="checkbox"
+                      data-filter-type="sub-category" data-category-title="{{ category.title | escape }}"
+                      data-subcategory-title="{{ subcategory.title | escape }}" />
+                    <label class="usa-checkbox__label taxonomy-filter-option-label"
+                      for="taxonomy-category-{{ forloop.parentloop.index }}-{{ forloop.index }}">
+                      {{ subcategory.title }}
+                    </label>
+                  </div>
+                  {% endfor %}
+                </div>
+                {% endif %}
+                {% endfor %}
+              </fieldset>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="taxonomy-filter-action-column">
+      <button type="button" class="usa-button usa-button--outline taxonomy-clear-button" id="taxonomy-clear-button">
+        Clear filters
+      </button>
+    </div>
+  </div>
+  </div>
+</div>
+
+<div class="taxonomy-filters-section">
+  <section class="taxonomy-selected-filters" id="taxonomy-selected-filters" hidden>
+    <h3 class="taxonomy-selected-filters-heading" id="taxonomy-selected-filters-heading">Selected filters</h3>
+    <ul class="taxonomy-selected-filters-list" id="taxonomy-selected-filters-list"
+      aria-labelledby="taxonomy-selected-filters-heading"></ul>
+  </section>
+</div>
+
+<div class="taxonomy-pfa-section">
+  <table class="usa-table usa-table--striped usa-table--stacked width-full" id="taxonomy-pfa-table">
+    <caption class="usa-sr-only">Program focus areas, categories, and subcategories</caption>
+    <thead>
+      <tr>
+        {% assign table_headers = "title|Program Focus Area,category|Category,subcategory|Subcategory" | split: "," %}
+        {% for header in table_headers %}
+        {% assign header_parts = header | split: "|" %}
+        <th data-column="{{ header_parts[0] }}" scope="col" class="taxonomy-sortable-header"{% if forloop.first %} aria-sort="ascending"{% endif %}>
+          <span class="header-text">
+            {{ header_parts[1] }}
+            <svg viewBox="0 0 10 10" class="taxonomy-sort-indicator width-105 height-105 {% if forloop.first %}text-ink{% else %}text-base-light{% endif %} margin-left-1" style="transform: rotate({% if forloop.first %}0deg{% else %}180deg{% endif %}); transition: transform 0.2s;" aria-hidden="true">
+              <path d="M5 1 L9 8 L1 8 Z" fill="currentColor"></path>
+            </svg>
+          </span>
+        </th>
+        {% endfor %}
+      </tr>
+    </thead>
+    <tbody id="taxonomy-pfa-table-body">
+      {% for pfa_item in taxonomy_pfa_options %}
+      <tr>
+        <td data-label="Program Focus Area">
+          {% if pfa_item.permalink %}
+            <a href="{{ pfa_item.permalink }}">{{ pfa_item.title }}</a>
+          {% else %}
+            <span>0</span>
+          {% endif %}
+        </td>
+        <td data-label="Category">{{ pfa_item.category }}</td>
+        <td data-label="Subcategory">{{ pfa_item.subcategory }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <div class="usa-sr-only" aria-live="polite"></div>
+
+  <div class="grid-row grid-gap flex-align-center taxonomy-pagination-wrap">
+    <div class="grid-col-fill">
+      <span class="font-heading-sm" id="taxonomy-pagination-info">
+        Showing <span class="text-bold" id="taxonomy-results-start">1</span> to
+        <span class="text-bold" id="taxonomy-results-end">10</span> of
+        <span class="text-bold" id="taxonomy-results-total">0</span> results
+      </span>
+    </div>
+    <div class="grid-col-auto">
+      <nav aria-label="Taxonomy table pagination" class="usa-pagination" id="taxonomy-pagination">
+        <ul class="usa-pagination__list">
+          <li class="usa-pagination__item usa-pagination__arrow">
+            <a href="javascript:void(0);" class="usa-pagination__link usa-pagination__previous-page"
+              aria-label="Previous page">
+              <svg class="usa-icon" aria-hidden="true" role="img">
+                <use xlink:href="/assets/img/sprite.svg#navigate_before"></use>
+              </svg>
+              <span class="usa-pagination__link-text">Previous</span>
+            </a>
+          </li>
+          <li class="usa-pagination__item usa-pagination__arrow">
+            <a href="javascript:void(0);" class="usa-pagination__link usa-pagination__next-page" aria-label="Next page">
+              <span class="usa-pagination__link-text">Next </span>
+              <svg class="usa-icon" aria-hidden="true" role="img">
+                <use xlink:href="/assets/img/sprite.svg#navigate_next"></use>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+<div id="taxonomy-program-pfa-source" class="taxonomy-hidden-source" aria-hidden="true">
+  {% for program in site.program %}
+  {% if program.pfa and program.pfa.pfa and program.categories %}
+  {% for category_entry in program.categories %}
+  {% assign category_parts = category_entry | split: ' - ' %}
+  {% assign category_name = category_parts[0] | strip %}
+  {% assign subcategory_name = category_parts[1] | default: '' | strip %}
+  <span data-category="{{ category_name | escape }}" data-subcategory="{{ subcategory_name | escape }}"
+    data-pfa="{{ program.pfa.pfa | escape }}"></span>
+  {% endfor %}
+  {% endif %}
+  {% endfor %}
+</div>
+
+<div id="taxonomy-pfa-definition-source" class="taxonomy-hidden-source" aria-hidden="true">
+  {% for pfa_item in taxonomy_pfa_options %}
+  {% if pfa_item.title %}
+  <span data-pfa="{{ pfa_item.title | escape }}"
+    data-category="{{ pfa_item.category | escape }}"
+    data-subcategory="{{ pfa_item.subcategory | escape }}"
+    data-permalink="{{ pfa_item.permalink | escape }}"></span>
+  {% endif %}
+  {% endfor %}
+</div>

@@ -11,31 +11,49 @@ router = APIRouter(
 
 # Constants
 INDEX_NAME = "programs"
+# Boosts define strict relevancy tiers: title > popularName > agency > pfa > objectives/cfda.
 SEARCH_FIELDS = {
-    "title": {"boost": 2},
+    "title": {"boost": 4},
+    "popularName": {"boost": 3},
+    "agency.title": {"boost": 2, "nested_path": "agency"},
+    "pfa": {"boost": 2},
     "objectives": {"boost": 1},
     "cfda": {"boost": 1},
-    "popularName": {"boost": 1}
 }
 VALID_SORT_FIELDS = {
     "cfda": "cfda.keyword",
     "title": "title.keyword",
     "objectives": "objectives.keyword",
     "popularName": "popularName.keyword",
-    "obligations": "obligations"
+    "obligations": "obligations",
+    "relevancy": "_score"
 }
 
 def build_multi_match_query(query: str) -> Dict[str, Any]:
-    """Build elasticsearch multi-match query with field boosts."""
-    return {
-        "multi_match": {
-            "query": query,
-            "fields": [f"{field}^{config['boost']}" for field, config in SEARCH_FIELDS.items()],
-            "type": "best_fields",
-            "operator": "and",
-            "fuzziness": "AUTO"
-        }
-    }
+    """Build elasticsearch query with strict field-priority scoring, including nested agency."""
+    queries: List[Dict[str, Any]] = []
+
+    for field, config in SEARCH_FIELDS.items():
+        nested_path = config.get("nested_path")
+        if nested_path:
+            match_clause: Dict[str, Any] = {
+                "nested": {
+                    "path": nested_path,
+                    "query": {"match_phrase": {field: query}},
+                }
+            }
+        else:
+            match_clause = {"match_phrase": {field: query}}
+
+        queries.append({
+            "constant_score": {
+                "filter": match_clause,
+                "boost": config["boost"],
+            }
+        })
+
+    # Only the highest-tier matching field contributes to the score.
+    return {"dis_max": {"queries": queries, "tie_breaker": 0.0}}
 
 def build_nested_filter(path: str, conditions: List[Dict[str, Any]]) -> Dict[str, Any]:
     """Build a nested filter query with multiple conditions."""
@@ -200,6 +218,14 @@ def build_category_filter(category_strings: List[str]) -> Dict[str, Any]:
             category_conditions.append({"term": {"categories.title.keyword": category}})
     return build_nested_filter("categories", category_conditions)
 
+def build_pfa_filter(pfa_values: List[str]) -> Dict[str, Any]:
+    """Build a program focus area filter query."""
+    if not pfa_values:
+        return {}
+    return {
+        "terms": {"pfa": pfa_values}
+    }
+
 def build_aggregations() -> Dict[str, Any]:
     """Build aggregations for faceted search."""
     return {
@@ -248,7 +274,8 @@ def build_aggregations() -> Dict[str, Any]:
             }
         },
         "assistance_types": {"terms": {"field": "assistanceTypes", "size": 1000}},
-        "applicant_types": {"terms": {"field": "applicantTypes", "size": 1000}}
+        "applicant_types": {"terms": {"field": "applicantTypes", "size": 1000}},
+        "pfa": {"terms": {"field": "pfa", "size": 1000}}
     }
 
 def parse_parent_child(value_string: str) -> tuple[str, Optional[str]]:
@@ -271,6 +298,7 @@ def search_programs(
     categorySubcategory = request.categorySubcategory
     assistanceTypes = request.assistanceTypes
     applicantTypes = request.applicantTypes
+    pfa = request.pfa
     page = request.page
     page_size = request.page_size
     sort_field = request.sort_field
@@ -308,13 +336,21 @@ def search_programs(
         if applicantTypes:
             filter_conditions.append({"terms": {"applicantTypes": applicantTypes}})
         
+        pfa_filter = build_pfa_filter(pfa or [])
+        if pfa_filter:
+            filter_conditions.append(pfa_filter)
+        
         if filter_conditions:
             search_query["bool"]["filter"] = filter_conditions
 
         # Build complete elasticsearch query
+        sort_clauses = [{VALID_SORT_FIELDS[sort_field]: {"order": sort_order}}]
+        if sort_field == "relevancy":
+            sort_clauses.append({"obligations": {"order": "desc"}})
+
         es_query = {
             "query": search_query,
-            "sort": [{VALID_SORT_FIELDS[sort_field]: {"order": sort_order}}],
+            "sort": sort_clauses,
             "from": (page - 1) * page_size,
             "size": page_size,
             "aggs": build_aggregations()
@@ -371,6 +407,10 @@ def search_programs(
             applicant_types=[
                 FacetBucket(key=bucket["key"], doc_count=bucket["doc_count"])
                 for bucket in response["aggregations"]["applicant_types"]["buckets"]
+            ],
+            pfa=[
+                FacetBucket(key=bucket["key"], doc_count=bucket["doc_count"])
+                for bucket in response["aggregations"]["pfa"]["buckets"]
             ]
         )
 

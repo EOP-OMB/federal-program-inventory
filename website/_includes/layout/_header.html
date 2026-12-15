@@ -1,0 +1,43 @@
+<header class="usa-header usa-header--basic" role="banner">
+  <div class="usa-nav-container">
+    <div class="usa-navbar">
+      <div class="usa-logo display-flex" id="basic-logo">
+        <a href="/" title="Federal Program Inventory" class="display-flex" style="align-items: flex-end; line-height: 64px;">
+          <img src="/assets/img/OMBlogo.svg" alt="OMB Logo" class="homepage-fpi-logo"/>
+          <h1 class="text-bold font-body-xl margin-0 display-none tablet:display-block">
+            FPI
+          </h1>
+          <span class="font-heading-xs home-link">
+            Federal Program Inventory
+          </span>
+        </a>
+      </div>
+      <button type="button" class="usa-menu-btn">Menu</button>
+    </div>
+    
+    <nav role="navigation" class="usa-nav">
+      <button type="button" class="usa-nav__close">
+        <img src="/assets/img/usa-icons/close.svg" role="img" alt="Close"/>
+      </button>
+
+      <ul class="usa-nav__primary usa-accordion">
+        <li class="usa-nav__primary-item">
+          <a href="/search" class="usa-nav__link">
+            <span>Program search</span>
+          </a>
+        </li>
+        <li class="usa-nav__primary-item">
+          <a href="/category" class="usa-nav__link">
+            <span>Explore FY {{ site.data.constants_global_dates.LAST_COMPLETED_FISCAL_YEAR }} spending</span>
+          </a>
+        </li>
+        <li class="usa-nav__primary-item">
+          <a href="/about/fpi" class="usa-nav__link">
+            <span>About the FPI</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
